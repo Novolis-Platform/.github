@@ -1,20 +1,47 @@
 {
-  "generatedAt": "2026-12-04 22:08 UTC",
+  "generatedAt": "2026-12-04 22:56 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 31,
+  "mergeSuccesses": 34,
   "packageCount": 561,
-  "failedCount": 31,
+  "failedCount": 28,
   "releasedRepoCount": 1,
   "failures": [
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
+      "when": "2026-12-04 22:52 UTC",
+      "title": "Recover completed Release downloads on GitHub without rebuilding",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47441999279",
+      "error": "Restore failed for src/SketchStudio/SketchStudio.Linux.slnx"
+    },
+    {
+      "repo": "novolis-io",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 22:20 UTC",
+      "title": "Backfill the missing IO Git companion from its published source revision",
+      "url": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47437147533",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-testing",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 22:09 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47435436940",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-apps",
+      "workflow": "release.yml",
+      "conclusion": "failure",
       "when": "2026-12-04 22:02 UTC",
-      "title": "Ship chapter-based writing, reference and print preview journeys in B\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434311312",
-      "error": "Restore failed for src/BooksWriterStudio/BooksWriterStudio.Linux.slnx"
+      "title": "Release",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434349241",
+      "error": ""
     },
     {
       "repo": "novolis-avalonia",
@@ -23,15 +50,6 @@
       "when": "2026-12-04 22:01 UTC",
       "title": "Support writing-surface chrome and caret-aware navigation in the Mark\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47434223302",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-manuscript",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 22:01 UTC",
-      "title": "Expose print previews and reader-watermarked chapter export",
-      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47434263399",
       "error": "Process completed with exit code 1."
     },
     {
@@ -51,15 +69,6 @@
       "title": "chore: re-run merge CI against seeded 2027.0.* GitHub Packages.",
       "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47359188364",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "release.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:47 UTC",
-      "title": "Release",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872",
-      "error": "Tarball publish failed"
     },
     {
       "repo": "novolis-registry",
@@ -86,15 +95,6 @@
       "when": "2026-12-04 13:30 UTC",
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47344517655",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-time",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:30 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47344472587",
       "error": "Process completed with exit code 1."
     },
     {
@@ -125,21 +125,12 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-wirefish",
+      "repo": "novolis-utilities",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-workflow-engine",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
+      "url": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47336852588",
       "error": "Process completed with exit code 1."
     },
     {
@@ -152,57 +143,21 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-utilities",
+      "repo": "novolis-workflow-engine",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47336852588",
+      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-testing",
+      "repo": "novolis-wirefish",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47336831289",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-storage",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47336807422",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-simulation",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-simulation/actions/runs/47336792468",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-messaging",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-raylib",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47336728896",
+      "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
       "error": "Process completed with exit code 1."
     },
     {
@@ -215,12 +170,30 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-machinelearning",
+      "repo": "novolis-simulation",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 12:41 UTC",
+      "when": "2026-12-04 12:42 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47336651286",
+      "url": "https://github.com/Novolis-Platform/novolis-simulation/actions/runs/47336792468",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-storage",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47336807422",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-messaging",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
       "error": "Process completed with exit code 1."
     },
     {
@@ -296,29 +269,39 @@
       "channel": "55 release assets",
       "assets": [
         {
-          "name": "AssetStudio-2026.1.0.102-win-x64.zip",
-          "size": 77024767,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/AssetStudio-2026.1.0.102-win-x64.zip"
-        },
-        {
           "name": "AssetStudioSetup-2026.1.0.102-win-x64.exe",
           "size": 52805358,
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/AssetStudioSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "BooksMobile-2026.1.0.102-android.apk",
-          "size": 56729499,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksMobile-2026.1.0.102-android.apk"
+          "name": "Novolis.QueryStudio-2026.1.0.102-win-x64.zip",
+          "size": 78999747,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.QueryStudio-2026.1.0.102-win-x64.zip"
         },
         {
-          "name": "BooksWriterStudio-2026.1.0.102-win-x64.zip",
-          "size": 90220228,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksWriterStudio-2026.1.0.102-win-x64.zip"
+          "name": "NovolisMaps-2026.1.0.102-android.apk",
+          "size": 35083437,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisMaps-2026.1.0.102-android.apk"
         },
         {
-          "name": "BooksWriterStudioSetup-2026.1.0.102-win-x64.exe",
-          "size": 60653907,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksWriterStudioSetup-2026.1.0.102-win-x64.exe"
+          "name": "AssetStudio-2026.1.0.102-win-x64.zip",
+          "size": 77024767,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/AssetStudio-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "QueryStudioSetup-2026.1.0.102-win-x64.exe",
+          "size": 54478901,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/QueryStudioSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "Novolis.nMule-2026.1.0.102-win-x64.zip",
+          "size": 93963122,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.nMule-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "nMuleSetup-2026.1.0.102-win-x64.exe",
+          "size": 64011286,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/nMuleSetup-2026.1.0.102-win-x64.exe"
         },
         {
           "name": "CadStudio-2026.1.0.102-win-x64.zip",
@@ -331,34 +314,54 @@
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/CadStudioSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "FrankMoat-2026.1.0.102-android.apk",
-          "size": 42518538,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoat-2026.1.0.102-android.apk"
+          "name": "nMule-2026.1.0.102-android.apk",
+          "size": 29623112,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/nMule-2026.1.0.102-android.apk"
         },
         {
-          "name": "FrankMoat.Desktop-2026.1.0.102-win-x64.zip",
-          "size": 78630034,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoat.Desktop-2026.1.0.102-win-x64.zip"
+          "name": "SketchStudio-2026.1.0.102-android.apk",
+          "size": 34951816,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SketchStudio-2026.1.0.102-android.apk"
         },
         {
-          "name": "FrankMoatSetup-2026.1.0.102-win-x64.exe",
-          "size": 53881028,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoatSetup-2026.1.0.102-win-x64.exe"
+          "name": "NovolisPdfReader-2026.1.0.102-android.apk",
+          "size": 41176666,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisPdfReader-2026.1.0.102-android.apk"
         },
         {
-          "name": "HttpStudioSetup-2026.1.0.102-win-x64.exe",
-          "size": 52537020,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/HttpStudioSetup-2026.1.0.102-win-x64.exe"
+          "name": "PresenceLedgerSetup-2026.1.0.102-win-x64.exe",
+          "size": 56491730,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedgerSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "LiveStudioSetup-2026.1.0.102-win-x64.exe",
-          "size": 108176380,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/LiveStudioSetup-2026.1.0.102-win-x64.exe"
+          "name": "PresenceLedger-2026.1.0.102-win-x64.zip",
+          "size": 83921469,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedger-2026.1.0.102-win-x64.zip"
         },
         {
-          "name": "Merglyph-2026.1.0.102-android.apk",
-          "size": 45763152,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Merglyph-2026.1.0.102-android.apk"
+          "name": "ReadAloud-2026.1.0.102-win-x64.zip",
+          "size": 103268221,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloud-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "ReadAloudSetup-2026.1.0.102-win-x64.exe",
+          "size": 69067893,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloudSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "NovolisNdjsonViewer-2026.1.0.102-android.apk",
+          "size": 29184895,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisNdjsonViewer-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "Novolis.Torrent-2026.1.0.102-win-x64.zip",
+          "size": 94127632,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Torrent-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "NovolisTorrentSetup-2026.1.0.102-win-x64.exe",
+          "size": 64161442,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisTorrentSetup-2026.1.0.102-win-x64.exe"
         },
         {
           "name": "Merglyph-2026.1.0.102-win-x64.zip",
@@ -371,66 +374,6 @@
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/MerglyphSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "nMule-2026.1.0.102-android.apk",
-          "size": 29623112,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/nMule-2026.1.0.102-android.apk"
-        },
-        {
-          "name": "nMuleSetup-2026.1.0.102-win-x64.exe",
-          "size": 64011286,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/nMuleSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "Novolis.Audio.Live.Studio-2026.1.0.102-win-x64.zip",
-          "size": 158053806,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Audio.Live.Studio-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.HttpStudio-2026.1.0.102-win-x64.zip",
-          "size": 76131488,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.HttpStudio-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.nMule-2026.1.0.102-win-x64.zip",
-          "size": 93963122,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.nMule-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.QueryStudio-2026.1.0.102-win-x64.zip",
-          "size": 78999747,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.QueryStudio-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.Reach.Client.Windows-2026.1.0.102-win-x64.zip",
-          "size": 112456923,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Reach.Client.Windows-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.RoboSharpStudio-2026.1.0.102-win-x64.zip",
-          "size": 75419903,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.RoboSharpStudio-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.Sudoku-2026.1.0.102-win-x64.zip",
-          "size": 76594505,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Sudoku-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.Torrent-2026.1.0.102-win-x64.zip",
-          "size": 94127632,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Torrent-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "Novolis.Update.json",
-          "size": 29084,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Update.json"
-        },
-        {
-          "name": "NovolisMaps-2026.1.0.102-android.apk",
-          "size": 35083437,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisMaps-2026.1.0.102-android.apk"
-        },
-        {
           "name": "NovolisMaps-2026.1.0.102-win-x64.zip",
           "size": 83531558,
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisMaps-2026.1.0.102-win-x64.zip"
@@ -441,14 +384,54 @@
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisMapsSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "NovolisNdjsonViewer-2026.1.0.102-android.apk",
-          "size": 29184895,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisNdjsonViewer-2026.1.0.102-android.apk"
+          "name": "Sudoku-2026.1.0.102-android.apk",
+          "size": 27736749,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Sudoku-2026.1.0.102-android.apk"
         },
         {
-          "name": "NovolisPdfReader-2026.1.0.102-android.apk",
-          "size": 41176666,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisPdfReader-2026.1.0.102-android.apk"
+          "name": "ReadAloud-2026.1.0.102-android.apk",
+          "size": 48797298,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloud-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "BooksWriterStudio-2026.1.0.102-win-x64.zip",
+          "size": 90220228,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksWriterStudio-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "BooksWriterStudioSetup-2026.1.0.102-win-x64.exe",
+          "size": 60653907,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksWriterStudioSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "Novolis.HttpStudio-2026.1.0.102-win-x64.zip",
+          "size": 76131488,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.HttpStudio-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "HttpStudioSetup-2026.1.0.102-win-x64.exe",
+          "size": 52537020,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/HttpStudioSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "FrankMoat.Desktop-2026.1.0.102-win-x64.zip",
+          "size": 78630034,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoat.Desktop-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "FrankMoatSetup-2026.1.0.102-win-x64.exe",
+          "size": 53881028,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoatSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "Novolis.Reach.Client.Windows-2026.1.0.102-win-x64.zip",
+          "size": 112456923,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Reach.Client.Windows-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "ReachSetup-2026.1.0.102-win-x64.exe",
+          "size": 74844483,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReachSetup-2026.1.0.102-win-x64.exe"
         },
         {
           "name": "NovolisPdfReader-2026.1.0.102-win-x64.zip",
@@ -466,89 +449,14 @@
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisQuietVideo-2026.1.0.102-android.apk"
         },
         {
-          "name": "NovolisTorrent-2026.1.0.102-android.apk",
-          "size": 30796011,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisTorrent-2026.1.0.102-android.apk"
+          "name": "BooksMobile-2026.1.0.102-android.apk",
+          "size": 56729499,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/BooksMobile-2026.1.0.102-android.apk"
         },
         {
-          "name": "NovolisTorrentSetup-2026.1.0.102-win-x64.exe",
-          "size": 64161442,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisTorrentSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "PresenceLedger-2026.1.0.102-android.apk",
-          "size": 36100297,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedger-2026.1.0.102-android.apk"
-        },
-        {
-          "name": "PresenceLedger-2026.1.0.102-win-x64.zip",
-          "size": 83921469,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedger-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "PresenceLedgerSetup-2026.1.0.102-win-x64.exe",
-          "size": 56491730,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedgerSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "QueryStudioSetup-2026.1.0.102-win-x64.exe",
-          "size": 54478901,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/QueryStudioSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "Reach-2026.1.0.102-android.apk",
-          "size": 32955332,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Reach-2026.1.0.102-android.apk"
-        },
-        {
-          "name": "Reach-2026.1.0.102-linux-x64.tar.gz",
-          "size": 46429320,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Reach-2026.1.0.102-linux-x64.tar.gz"
-        },
-        {
-          "name": "ReachSetup-2026.1.0.102-win-x64.exe",
-          "size": 74844483,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReachSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "ReadAloud-2026.1.0.102-android.apk",
-          "size": 48797298,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloud-2026.1.0.102-android.apk"
-        },
-        {
-          "name": "ReadAloud-2026.1.0.102-win-x64.zip",
-          "size": 103268221,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloud-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "ReadAloudSetup-2026.1.0.102-win-x64.exe",
-          "size": 69067893,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/ReadAloudSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "RoboSharpStudioSetup-2026.1.0.102-win-x64.exe",
-          "size": 52183205,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/RoboSharpStudioSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "size": 5740,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SHA256SUMS.txt"
-        },
-        {
-          "name": "SinsOfACapitalismTycoon-2026.1.0.102-win-x64.zip",
-          "size": 79301132,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SinsOfACapitalismTycoon-2026.1.0.102-win-x64.zip"
-        },
-        {
-          "name": "SinsOfACapitalismTycoonSetup-2026.1.0.102-win-x64.exe",
-          "size": 54058661,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SinsOfACapitalismTycoonSetup-2026.1.0.102-win-x64.exe"
-        },
-        {
-          "name": "SketchStudio-2026.1.0.102-android.apk",
-          "size": 34951816,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SketchStudio-2026.1.0.102-android.apk"
+          "name": "Merglyph-2026.1.0.102-android.apk",
+          "size": 45763152,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Merglyph-2026.1.0.102-android.apk"
         },
         {
           "name": "SketchStudio-2026.1.0.102-win-x64.zip",
@@ -561,14 +469,79 @@
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SketchStudioSetup-2026.1.0.102-win-x64.exe"
         },
         {
-          "name": "Sudoku-2026.1.0.102-android.apk",
-          "size": 27736749,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Sudoku-2026.1.0.102-android.apk"
+          "name": "NovolisTorrent-2026.1.0.102-android.apk",
+          "size": 30796011,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/NovolisTorrent-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "Novolis.Audio.Live.Studio-2026.1.0.102-win-x64.zip",
+          "size": 158053806,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Audio.Live.Studio-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "LiveStudioSetup-2026.1.0.102-win-x64.exe",
+          "size": 108176380,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/LiveStudioSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "SinsOfACapitalismTycoon-2026.1.0.102-win-x64.zip",
+          "size": 79301132,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SinsOfACapitalismTycoon-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "SinsOfACapitalismTycoonSetup-2026.1.0.102-win-x64.exe",
+          "size": 54058661,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SinsOfACapitalismTycoonSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "Reach-2026.1.0.102-linux-x64.tar.gz",
+          "size": 46429320,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Reach-2026.1.0.102-linux-x64.tar.gz"
+        },
+        {
+          "name": "Novolis.Sudoku-2026.1.0.102-win-x64.zip",
+          "size": 76594505,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Sudoku-2026.1.0.102-win-x64.zip"
         },
         {
           "name": "SudokuSetup-2026.1.0.102-win-x64.exe",
           "size": 52629603,
           "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SudokuSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "Reach-2026.1.0.102-android.apk",
+          "size": 32955332,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Reach-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "Novolis.RoboSharpStudio-2026.1.0.102-win-x64.zip",
+          "size": 75419903,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.RoboSharpStudio-2026.1.0.102-win-x64.zip"
+        },
+        {
+          "name": "RoboSharpStudioSetup-2026.1.0.102-win-x64.exe",
+          "size": 52183205,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/RoboSharpStudioSetup-2026.1.0.102-win-x64.exe"
+        },
+        {
+          "name": "PresenceLedger-2026.1.0.102-android.apk",
+          "size": 36100297,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/PresenceLedger-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "FrankMoat-2026.1.0.102-android.apk",
+          "size": 42518538,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/FrankMoat-2026.1.0.102-android.apk"
+        },
+        {
+          "name": "Novolis.Update.json",
+          "size": 29084,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/Novolis.Update.json"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 5740,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2026.1.0.102/SHA256SUMS.txt"
         }
       ]
     }
@@ -603,15 +576,15 @@
     {
       "name": "novolis-analyzers",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.4",
-      "nugetVersion": "2027.0.0.4",
-      "releaseTag": "v2027.0.0",
-      "releasePublished": "2026-12-04 12:44 UTC",
-      "releaseUrl": "https://github.com/Novolis-Platform/novolis-analyzers/releases/tag/v2027.0.0",
+      "gprVersion": "2027.0.1.5",
+      "nugetVersion": "2027.0.1.5",
+      "releaseTag": "v2027.0.1",
+      "releasePublished": "2026-12-04 22:40 UTC",
+      "releaseUrl": "https://github.com/Novolis-Platform/novolis-analyzers/releases/tag/v2027.0.1",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47332832284",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47440284632",
       "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47336997333"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47440290397"
     },
     {
       "name": "novolis-apps",
@@ -622,33 +595,33 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434311312",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47441999279",
       "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434349241"
     },
     {
       "name": "novolis-aspire",
       "packageCount": 1,
-      "gprVersion": "2027.0.0.32",
-      "nugetVersion": "2027.0.0.32",
+      "gprVersion": "2027.0.1.33",
+      "nugetVersion": "2027.0.1.33",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-aspire/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47344502463",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47440139469",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47359367878"
     },
     {
       "name": "novolis-astro",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.29",
-      "nugetVersion": "2026.1.1.29",
+      "gprVersion": "2027.0.1.30",
+      "nugetVersion": "2027.0.1.30",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-astro/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-astro/actions/runs/47332860537",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-astro/actions/runs/47440147209",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-astro/actions/runs/47359550667"
     },
@@ -720,47 +693,47 @@
     {
       "name": "novolis-civics",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.29",
-      "nugetVersion": "2027.0.0.29",
+      "gprVersion": "2027.0.1.30",
+      "nugetVersion": "2027.0.1.30",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-civics/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47344464173",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47441479029",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47359338707"
     },
     {
       "name": "novolis-codegen",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.55",
+      "gprVersion": "2027.0.1.56",
+      "nugetVersion": "2027.0.1.56",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-codegen/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47344424662",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47440154192",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47359319323"
     },
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.280",
-      "nugetVersion": "2026.1.2.43",
+      "gprVersion": "2027.0.1.44",
+      "nugetVersion": "2027.0.1.44",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-commands/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-commands/actions/runs/47332936692",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-commands/actions/runs/47440162288",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-commands/actions/runs/47359560320"
     },
     {
       "name": "novolis-documents",
       "packageCount": 3,
-      "gprVersion": "2027.0.0.54",
-      "nugetVersion": "2026.1.2.48",
+      "gprVersion": "2027.0.1.55",
+      "nugetVersion": "2027.0.0.54",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
@@ -772,13 +745,13 @@
     {
       "name": "novolis-economy",
       "packageCount": 14,
-      "gprVersion": "2027.0.0.59",
-      "nugetVersion": "2027.0.0.59",
+      "gprVersion": "2027.0.1.60",
+      "nugetVersion": "2027.0.1.60",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-economy/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47336582116",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47440171572",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47359314600"
     },
@@ -798,7 +771,7 @@
     {
       "name": "novolis-geopolitics",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.34",
+      "gprVersion": "2027.0.1.36",
       "nugetVersion": "2026.1.1.34",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -824,39 +797,39 @@
     {
       "name": "novolis-http",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.8",
+      "gprVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-http/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47344540869",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47440180089",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47359400064"
     },
     {
       "name": "novolis-inference",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.8",
+      "gprVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-inference/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47344549903",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47440187864",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47359404724"
     },
     {
       "name": "novolis-inspection",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.8",
+      "gprVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-inspection/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47344557236",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47440197791",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47359409702"
     },
@@ -881,8 +854,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47399399488",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47437147533",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -902,13 +875,13 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.8",
+      "gprVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-language/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47344533060",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47440205703",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47359391959"
     },
@@ -928,39 +901,39 @@
     {
       "name": "novolis-machinelearning",
       "packageCount": 8,
-      "gprVersion": "2026.1.2.47",
-      "nugetVersion": "2026.1.2.47",
+      "gprVersion": "2027.0.1.49",
+      "nugetVersion": "2027.0.1.49",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47336651286",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47441487232",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47359578991"
     },
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.280",
-      "nugetVersion": "2026.1.2.50",
+      "gprVersion": "2027.0.0.55",
+      "nugetVersion": "2027.0.0.55",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47434263399",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47437973495",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-mapping",
       "packageCount": 1,
-      "gprVersion": "2027.0.0.14",
-      "nugetVersion": "2027.0.0.14",
+      "gprVersion": "2027.0.1.15",
+      "nugetVersion": "2027.0.1.15",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-mapping/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mapping/actions/runs/47336666685",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mapping/actions/runs/47440214053",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-mapping/actions/runs/47359307971"
     },
@@ -980,13 +953,13 @@
     {
       "name": "novolis-math",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.280",
-      "nugetVersion": "2027.0.0.70",
+      "gprVersion": "2027.0.1.71",
+      "nugetVersion": "2027.0.1.71",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-math/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-math/actions/runs/47336465363",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-math/actions/runs/47440224026",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-math/actions/runs/47359280184"
     },
@@ -1032,26 +1005,26 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.25",
-      "nugetVersion": "2027.0.0.25",
+      "gprVersion": "2027.0.1.26",
+      "nugetVersion": "2027.0.1.26",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47344456665",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47441496318",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
     {
       "name": "novolis-msbuild",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.25",
-      "nugetVersion": "2027.0.0.25",
+      "gprVersion": "2027.0.1.26",
+      "nugetVersion": "2027.0.1.26",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-msbuild/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47413549524",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47440231860",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47359290935"
     },
@@ -1071,45 +1044,45 @@
     {
       "name": "novolis-pdf",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.28",
-      "nugetVersion": "2027.0.0.28",
+      "gprVersion": "2027.0.1.29",
+      "nugetVersion": "2027.0.1.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-pdf/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47344479212",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47441503425",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47359350821"
     },
     {
       "name": "novolis-physics",
       "packageCount": 12,
-      "gprVersion": "2027.0.0.57",
-      "nugetVersion": "2027.0.0.57",
+      "gprVersion": "2027.0.1.58",
+      "nugetVersion": "2027.0.1.58",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-physics/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47336718528",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47441511261",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47359285803"
     },
     {
       "name": "novolis-raylib",
       "packageCount": 15,
-      "gprVersion": "2027.0.0.280",
-      "nugetVersion": "2026.1.2.119",
+      "gprVersion": "2027.0.1.121",
+      "nugetVersion": "2027.0.1.121",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47336728896",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47441519998",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47359479051"
     },
     {
       "name": "novolis-registry",
-      "packageCount": 5,
+      "packageCount": 6,
       "gprVersion": "2026.1.2.19",
       "nugetVersion": "2026.1.2.19",
       "releaseTag": "v2027.0.0",
@@ -1136,26 +1109,26 @@
     {
       "name": "novolis-scheduling",
       "packageCount": 2,
-      "gprVersion": "2027.0.0.14",
-      "nugetVersion": "2027.0.0.14",
+      "gprVersion": "2027.0.1.15",
+      "nugetVersion": "2027.0.1.15",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-scheduling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47336754901",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47440239295",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47359301515"
     },
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "2027.0.0.1",
-      "nugetVersion": "2027.0.0.8",
+      "gprVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-scripting/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47344565276",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47440249505",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47359416029"
     },
@@ -1188,13 +1161,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.32",
-      "nugetVersion": "2027.0.0.32",
+      "gprVersion": "2027.0.1.33",
+      "nugetVersion": "2027.0.1.33",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47336784634",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47441527485",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
@@ -1214,13 +1187,13 @@
     {
       "name": "novolis-smoketest",
       "packageCount": 1,
-      "gprVersion": "2027.0.0.29",
-      "nugetVersion": "2027.0.0.29",
+      "gprVersion": "2027.0.1.30",
+      "nugetVersion": "2027.0.1.30",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-smoketest/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-smoketest/actions/runs/47344582272",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-smoketest/actions/runs/47440256849",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-smoketest/actions/runs/47359428144"
     },
@@ -1253,13 +1226,13 @@
     {
       "name": "novolis-templates",
       "packageCount": 1,
-      "gprVersion": "2027.0.0.37",
-      "nugetVersion": "2027.0.0.37",
+      "gprVersion": "2027.0.1.38",
+      "nugetVersion": "2027.0.1.38",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-templates/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-templates/actions/runs/47336823630",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-templates/actions/runs/47440267813",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-templates/actions/runs/47359588971"
     },
@@ -1272,20 +1245,20 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-testing/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47336831289",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47435436940",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47359460273"
     },
     {
       "name": "novolis-time",
       "packageCount": 8,
-      "gprVersion": "2026.1.2.19",
-      "nugetVersion": "2026.1.2.19",
+      "gprVersion": "2027.0.1.22",
+      "nugetVersion": "2027.0.1.22",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-time/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47344472587",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47441535419",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47359344549"
     },
@@ -1331,13 +1304,13 @@
     {
       "name": "novolis-video",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.33",
-      "nugetVersion": "2027.0.0.33",
+      "gprVersion": "2027.0.1.34",
+      "nugetVersion": "2027.0.1.34",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-video/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47344433476",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47440275911",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47359325342"
     },
@@ -1356,8 +1329,8 @@
     },
     {
       "name": "novolis-windows",
-      "packageCount": 6,
-      "gprVersion": "2026.1.2.22",
+      "packageCount": 5,
+      "gprVersion": "2027.0.1.24",
       "nugetVersion": "2026.1.2.22",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
