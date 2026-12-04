@@ -1,12 +1,30 @@
 {
-  "generatedAt": "2026-12-04 19:49 UTC",
+  "generatedAt": "2026-12-04 20:30 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 31,
+  "mergeSuccesses": 30,
   "packageCount": 561,
-  "failedCount": 31,
+  "failedCount": 32,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 20:25 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47418524027",
+      "error": "Build failed for src/Reach/Reach.Client.Windows/Reach.Client.Windows.csproj"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 19:57 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47413581500",
+      "error": "Process completed with exit code 1."
+    },
     {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
@@ -15,15 +33,6 @@
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47411568765",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 19:44 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47411409549",
-      "error": "Build failed for src/Reach/Reach.Client.Windows/Reach.Client.Windows.csproj"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -71,6 +80,15 @@
       "error": "Process completed with exit code 1."
     },
     {
+      "repo": "novolis-markup",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:30 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47344494627",
+      "error": "Process completed with exit code 1."
+    },
+    {
       "repo": "novolis-documents",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -86,15 +104,6 @@
       "when": "2026-12-04 13:30 UTC",
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47344472587",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-markup",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:30 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47344494627",
       "error": "Process completed with exit code 1."
     },
     {
@@ -125,33 +134,6 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-wirefish",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-workflow-engine",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-transports",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47336846483",
-      "error": "Process completed with exit code 1."
-    },
-    {
       "repo": "novolis-utilities",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -170,30 +152,30 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-storage",
+      "repo": "novolis-transports",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
+      "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47336807422",
+      "url": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47336846483",
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-simulation",
+      "repo": "novolis-workflow-engine",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
+      "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-simulation/actions/runs/47336792468",
+      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-messaging",
+      "repo": "novolis-wirefish",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
+      "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
+      "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
       "error": "Process completed with exit code 1."
     },
     {
@@ -212,6 +194,33 @@
       "when": "2026-12-04 12:42 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/47336776496",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-simulation",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-simulation/actions/runs/47336792468",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-storage",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47336807422",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-messaging",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
       "error": "Process completed with exit code 1."
     },
     {
@@ -622,7 +631,7 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47411409549",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47418524027",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
     },
@@ -668,13 +677,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.273",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2027.0.0.273",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47399405866",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47413581500",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -694,7 +703,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 9,
-      "gprVersion": "2026.1.1.61",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.1.61",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -746,7 +755,7 @@
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2026.1.2.43",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.2.43",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -876,7 +885,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.0.79",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2027.0.0.79",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -967,7 +976,7 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.2.75",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -980,7 +989,7 @@
     {
       "name": "novolis-math",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2027.0.0.70",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -993,7 +1002,7 @@
     {
       "name": "novolis-maui",
       "packageCount": 12,
-      "gprVersion": "2026.1.2.74",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.2.74",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1045,13 +1054,13 @@
     {
       "name": "novolis-msbuild",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.24",
-      "nugetVersion": "2027.0.0.24",
+      "gprVersion": "2027.0.0.25",
+      "nugetVersion": "2027.0.0.25",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-msbuild/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47336473608",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47413549524",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47359290935"
     },
@@ -1097,7 +1106,7 @@
     {
       "name": "novolis-raylib",
       "packageCount": 15,
-      "gprVersion": "2026.1.2.119",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.2.119",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1305,7 +1314,7 @@
     {
       "name": "novolis-transports",
       "packageCount": 23,
-      "gprVersion": "2026.1.12.87",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.12.87",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1409,7 +1418,7 @@
     {
       "name": "novolis-workspaces",
       "packageCount": 25,
-      "gprVersion": "2027.0.0.53",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2027.0.0.53",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
