@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 16:28 UTC",
+  "generatedAt": "2026-12-04 18:40 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 29,
@@ -17,6 +17,15 @@
       "error": "Build failed for src/nMule/nMule.csproj"
     },
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 16:20 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47374790329",
+      "error": "No overload for method \u0027Open\u0027 takes 2 arguments"
+    },
+    {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -24,15 +33,6 @@
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47374772084",
       "error": "\u0027EnumerateExecutableBodies\u0027 has a readability complexity score of 35 (threshold 20), primarily from 22 local declarations, 11 switch points, and 2 iteration cost"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 15:21 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47363955132",
-      "error": "Process completed with exit code 1."
     },
     {
       "repo": "novolis-mobile-experience",
@@ -692,7 +692,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47363955132",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47374790329",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -894,13 +894,13 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.0.9100",
+      "gprVersion": "2027.0.0.79",
       "nugetVersion": "2027.0.0.78",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47363939436",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47399399488",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
