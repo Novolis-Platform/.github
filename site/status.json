@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04 14:50 UTC",
+  "generatedAt": "2026-12-04 14:53 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 25,
-  "packageCount": 556,
+  "packageCount": 557,
   "failedCount": 37,
   "releasedRepoCount": 1,
   "failures": [
@@ -11,9 +11,9 @@
       "repo": "novolis-workspaces",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 14:48 UTC",
-      "title": "Add Novolis.Work.Abstractions and Ledger adapter for provider-free wo\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47357840067",
+      "when": "2026-12-04 14:50 UTC",
+      "title": "Skip forest impact map tests when governance checkout is absent.",
+      "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47358133997",
       "error": "Process completed with exit code 2."
     },
     {
@@ -696,7 +696,7 @@
     {
       "name": "novolis-astro",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.29",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.1.29",
       "releaseTag": "",
       "releasePublished": "",
@@ -722,7 +722,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.6.263",
       "releaseTag": "0.1",
       "releasePublished": "2026-06-06 21:55 UTC",
@@ -735,7 +735,7 @@
     {
       "name": "novolis-blazor",
       "packageCount": 3,
-      "gprVersion": "2026.1.2.12",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.2.12",
       "releaseTag": "",
       "releasePublished": "",
@@ -747,8 +747,8 @@
     },
     {
       "name": "novolis-cad",
-      "packageCount": 9,
-      "gprVersion": "2026.1.1.61",
+      "packageCount": 10,
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.1.61",
       "releaseTag": "",
       "releasePublished": "",
@@ -761,7 +761,7 @@
     {
       "name": "novolis-chat",
       "packageCount": 4,
-      "gprVersion": "2026.1.2.17",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.2.17",
       "releaseTag": "",
       "releasePublished": "",
@@ -800,7 +800,7 @@
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2026.1.2.43",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.2.43",
       "releaseTag": "",
       "releasePublished": "",
@@ -852,7 +852,7 @@
     {
       "name": "novolis-geopolitics",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.34",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.1.34",
       "releaseTag": "",
       "releasePublished": "",
@@ -982,7 +982,7 @@
     {
       "name": "novolis-machinelearning",
       "packageCount": 8,
-      "gprVersion": "2026.1.2.47",
+      "gprVersion": "2027.0.0.9004",
       "nugetVersion": "2026.1.2.47",
       "releaseTag": "",
       "releasePublished": "",
@@ -1469,7 +1469,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47357840067",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47358133997",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     }
