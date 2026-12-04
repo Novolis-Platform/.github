@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04 23:15 UTC",
+  "generatedAt": "2026-12-04 23:17 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 40,
-  "packageCount": 561,
-  "failedCount": 22,
+  "mergeSuccesses": 41,
+  "packageCount": 562,
+  "failedCount": 21,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -98,6 +98,15 @@
       "error": "Process completed with exit code 1."
     },
     {
+      "repo": "novolis-workflow-engine",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:43 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
+      "error": "Process completed with exit code 1."
+    },
+    {
       "repo": "novolis-utilities",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -116,21 +125,21 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-workflow-engine",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
-      "error": "Process completed with exit code 1."
-    },
-    {
       "repo": "novolis-wirefish",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-messaging",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:42 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
       "error": "Process completed with exit code 1."
     },
     {
@@ -149,15 +158,6 @@
       "when": "2026-12-04 12:42 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47336807422",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-messaging",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:42 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47336689577",
       "error": "Process completed with exit code 1."
     },
     {
@@ -185,15 +185,6 @@
       "when": "2026-12-04 12:41 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47336532231",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-blazor",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:41 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-blazor/actions/runs/47336524677",
       "error": "Process completed with exit code 1."
     },
     {
@@ -470,15 +461,15 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-blazor/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-blazor/actions/runs/47336524677",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-blazor/actions/runs/47445076747",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-cad",
-      "packageCount": 9,
-      "gprVersion": "2027.0.0.280",
+      "packageCount": 10,
+      "gprVersion": "2027.0.1.63",
       "nugetVersion": "2026.1.1.61",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
