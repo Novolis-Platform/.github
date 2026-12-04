@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 13:22 UTC",
+  "generatedAt": "2026-12-04 13:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 24,
@@ -8,21 +8,30 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:23 UTC",
+      "title": "Clarify novolis-work coverage checks are optional, not agent gates.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47343282468",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:20 UTC",
+      "title": "Add Repo Studio Work tab over the forest ledger libraries.",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47342826801",
+      "error": "Process completed with exit code 1."
+    },
+    {
       "repo": "novolis-workspaces",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 13:18 UTC",
       "title": "Add Ledger.DotNet package-map impact for work items.",
       "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47342400085",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:18 UTC",
-      "title": "Add novolis-work impact over the package dependency graph.",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47342401387",
       "error": "Process completed with exit code 1."
     },
     {
@@ -122,15 +131,6 @@
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47336927923",
       "error": "Process completed with exit code 1."
     },
     {
@@ -949,7 +949,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47336927923",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47342826801",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1352,7 +1352,7 @@
       "releasePublished": "2026-12-04 12:44 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47342401387",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47343282468",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47336994865"
     },
