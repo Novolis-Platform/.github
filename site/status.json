@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 16:25 UTC",
+  "generatedAt": "2026-12-04 16:28 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 29,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 16:20 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47374800838",
+      "error": "Build failed for src/nMule/nMule.csproj"
+    },
+    {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47374772084",
       "error": "\u0027EnumerateExecutableBodies\u0027 has a readability complexity score of 35 (threshold 20), primarily from 22 local declarations, 11 switch points, and 2 iteration cost"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 15:25 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47364668644",
-      "error": "Build failed for src/AssetStudio/AssetStudio.csproj"
     },
     {
       "repo": "novolis-avalonia",
@@ -640,7 +640,7 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47364668644",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47374800838",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
     },
@@ -1142,7 +1142,7 @@
       "name": "novolis-rendering",
       "packageCount": 20,
       "gprVersion": "2027.0.0.119",
-      "nugetVersion": "2026.1.1.104",
+      "nugetVersion": "2027.0.0.119",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-rendering/releases/tag/v2027.0.0",
