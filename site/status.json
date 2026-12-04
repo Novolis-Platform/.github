@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04 12:24 UTC",
+  "generatedAt": "2026-12-04 12:25 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 49,
+  "mergeSuccesses": 48,
   "packageCount": 552,
-  "failedCount": 12,
+  "failedCount": 13,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -59,6 +59,15 @@
       "when": "2026-12-04 12:18 UTC",
       "title": "Retarget the forest to .NET 11 and bump package minors for release.",
       "url": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47333010926",
+      "error": "The deployment target \u002723\u0027 is not supported (the minimum is \u002724.0\u0027). Please increase the $(SupportedOSPlatformVersion) property value in your project file."
+    },
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:18 UTC",
+      "title": "Retarget the forest to .NET 11 and bump package minors for release.",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47333020854",
       "error": "The deployment target \u002723\u0027 is not supported (the minimum is \u002724.0\u0027). Please increase the $(SupportedOSPlatformVersion) property value in your project file."
     },
     {
@@ -723,8 +732,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/42870196201",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47333020854",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
