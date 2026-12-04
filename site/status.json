@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 18:40 UTC",
+  "generatedAt": "2026-12-04 18:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 29,
@@ -673,7 +673,7 @@
     {
       "name": "novolis-audio",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.9100",
+      "gprVersion": "2027.0.0.108",
       "nugetVersion": "2026.1.10.104",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -686,7 +686,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.9100",
+      "gprVersion": "2027.0.0.273",
       "nugetVersion": "2026.1.6.263",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
