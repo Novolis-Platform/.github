@@ -12,7 +12,7 @@ param(
     [string] $OutputDir = '',
     [string] $CorpusDir = '',
     [string] $DocsCli = '',
-    [string] $ToolVersion = '2026.1.*',
+    [string] $ToolVersion = '2027.0.*',
     [switch] $SkipCollect,
     [switch] $SkipToolInstall
 )

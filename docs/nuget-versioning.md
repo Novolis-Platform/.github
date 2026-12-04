@@ -5,7 +5,7 @@
 Example:
 
 ```text
-2026.1.2.351
+2027.0.0.351
 ```
 
 Every GitHub Package and nuget.org package uses this **four-part numeric** version. No prerelease labels (`-ci`), no `+metadata` text.
@@ -26,8 +26,8 @@ Legacy JSON names (`sdkYear`, `apiBreak`, `feature`) are still read by CI script
 Same version everywhere:
 
 ```text
-2026.1.2.351
-2026.1.2.366
+2027.0.0.351
+2027.0.0.366
 ```
 
 `BUILD` distinguishes every CI run on the same `YEAR.MAJOR.MINOR` line.
@@ -35,11 +35,11 @@ Same version everywhere:
 ### Assembly metadata
 
 ```xml
-<Version>2026.1.2.351</Version>
-<PackageVersion>2026.1.2.351</PackageVersion>
+<Version>2027.0.0.351</Version>
+<PackageVersion>2027.0.0.351</PackageVersion>
 <AssemblyVersion>2026.1.0.0</AssemblyVersion>
-<FileVersion>2026.1.2.351</FileVersion>
-<InformationalVersion>2026.1.2.351</InformationalVersion>
+<FileVersion>2027.0.0.351</FileVersion>
+<InformationalVersion>2027.0.0.351</InformationalVersion>
 ```
 
 ## Version bump heuristics
@@ -93,7 +93,7 @@ Example (deliberate breaking-API generation only — **do not** bump `major` to 
 2026.2.0   ← only after setting "major": 2 in build/version.json (forbidden for routine releases)
 ```
 
-Until that approval exists, every `novolis-*` package repo must keep `"major": 1` and `"minor": 1` (platform line **`2026.1.1`**, packages **`2026.1.2.{run}`**). A mistaken `major: 2` publishes **`2026.2.*`**, which is not the current platform line.
+Until that approval exists, every `novolis-*` package repo must keep `"major": 1` and `"minor": 1` (platform line **`2026.1.1`**, packages **`2027.0.0.{run}`**). A mistaken `major: 2` publishes **`2026.2.*`**, which is not the current platform line.
 
 ### Increment `YEAR`
 
@@ -297,15 +297,15 @@ Current:
 CI build `351`:
 
 ```text
-GitHub Packages / nuget.org: 2026.1.2.351
+GitHub Packages / nuget.org: 2027.0.0.351
 AssemblyVersion:             2026.1.0.0
-FileVersion:                 2026.1.2.351
+FileVersion:                 2027.0.0.351
 ```
 
 CI build `366` (same MINOR line):
 
 ```text
-Package version: 2026.1.2.366
+Package version: 2027.0.0.366
 ```
 
 Next minor release bumps to:
@@ -367,9 +367,9 @@ Put approval only on `nuget-org`.
 Every publish uses the same numeric shape:
 
 ```text
-2026.1.2.351
-2026.1.2.352
-2026.1.2.366
+2027.0.0.351
+2027.0.0.352
+2027.0.0.366
 ```
 
 `BUILD` is always `github.run_number`. Bump `minor` or `major` in `build/version.json` only when you intend a new release line.
