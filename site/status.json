@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-04 15:34 UTC",
+  "generatedAt": "2026-12-04 16:23 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 28,
-  "packageCount": 563,
+  "packageCount": 568,
   "failedCount": 34,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 16:20 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47374772084",
+      "error": "\u0027EnumerateExecutableBodies\u0027 has a readability complexity score of 35 (threshold 20), primarily from 22 local declarations, 11 switch points, and 2 iteration cost"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -32,15 +41,6 @@
       "when": "2026-12-04 15:21 UTC",
       "title": "Merge",
       "url": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47363948563",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 15:21 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47363930326",
       "error": "Process completed with exit code 1."
     },
     {
@@ -617,7 +617,7 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.41",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -630,7 +630,7 @@
     {
       "name": "novolis-analyzers",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.4",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.4",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 12:44 UTC",
@@ -656,7 +656,7 @@
     {
       "name": "novolis-aspire",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.32",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -669,7 +669,7 @@
     {
       "name": "novolis-astro",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -682,7 +682,7 @@
     {
       "name": "novolis-audio",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.10.104",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -695,7 +695,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 45,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.6.263",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -708,7 +708,7 @@
     {
       "name": "novolis-blazor",
       "packageCount": 3,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.12",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -721,7 +721,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 10,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.61",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -734,7 +734,7 @@
     {
       "name": "novolis-chat",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.17",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -747,7 +747,7 @@
     {
       "name": "novolis-civics",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.29",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -760,7 +760,7 @@
     {
       "name": "novolis-codegen",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.55",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -773,7 +773,7 @@
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.43",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -786,7 +786,7 @@
     {
       "name": "novolis-documents",
       "packageCount": 3,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.48",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -799,7 +799,7 @@
     {
       "name": "novolis-economy",
       "packageCount": 14,
-      "gprVersion": "2027.0.0.59",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.59",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -812,7 +812,7 @@
     {
       "name": "novolis-gaming",
       "packageCount": 12,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.40",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -825,7 +825,7 @@
     {
       "name": "novolis-geopolitics",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.34",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -851,7 +851,7 @@
     {
       "name": "novolis-http",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.8",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -864,7 +864,7 @@
     {
       "name": "novolis-inference",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.8",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -877,7 +877,7 @@
     {
       "name": "novolis-inspection",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.8",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -890,7 +890,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.4",
       "releaseTag": "",
       "releasePublished": "",
@@ -903,8 +903,8 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.0.78",
-      "nugetVersion": "2026.1.1.71",
+      "gprVersion": "2027.0.0.9100",
+      "nugetVersion": "2027.0.0.78",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
@@ -929,7 +929,7 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.8",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -942,7 +942,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.7.35",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -955,7 +955,7 @@
     {
       "name": "novolis-machinelearning",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.47",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -968,7 +968,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.50",
       "releaseTag": "",
       "releasePublished": "",
@@ -981,7 +981,7 @@
     {
       "name": "novolis-mapping",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.14",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -994,7 +994,7 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.75",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1007,7 +1007,7 @@
     {
       "name": "novolis-math",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.70",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1020,7 +1020,7 @@
     {
       "name": "novolis-maui",
       "packageCount": 12,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.74",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1033,7 +1033,7 @@
     {
       "name": "novolis-messaging",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.9002",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.52",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1059,7 +1059,7 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.0.25",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.25",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1072,7 +1072,7 @@
     {
       "name": "novolis-msbuild",
       "packageCount": 5,
-      "gprVersion": "2027.0.0.24",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.24",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1098,7 +1098,7 @@
     {
       "name": "novolis-pdf",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.28",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.28",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1111,7 +1111,7 @@
     {
       "name": "novolis-physics",
       "packageCount": 12,
-      "gprVersion": "2027.0.0.57",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.57",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1124,7 +1124,7 @@
     {
       "name": "novolis-raylib",
       "packageCount": 15,
-      "gprVersion": "2027.0.0.9002",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.119",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1137,7 +1137,7 @@
     {
       "name": "novolis-registry",
       "packageCount": 5,
-      "gprVersion": "2026.1.2.19",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.19",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1150,7 +1150,7 @@
     {
       "name": "novolis-rendering",
       "packageCount": 20,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.119",
       "nugetVersion": "2026.1.1.104",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1163,7 +1163,7 @@
     {
       "name": "novolis-scheduling",
       "packageCount": 2,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.14",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1176,7 +1176,7 @@
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.8",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1189,8 +1189,8 @@
     {
       "name": "novolis-security",
       "packageCount": 26,
-      "gprVersion": "2027.0.0.65",
-      "nugetVersion": "2026.1.1.56",
+      "gprVersion": "2027.0.0.9100",
+      "nugetVersion": "2027.0.0.65",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-security/releases/tag/v2027.0.0",
@@ -1202,7 +1202,7 @@
     {
       "name": "novolis-ship",
       "packageCount": 6,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.32",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1215,7 +1215,7 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.32",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1228,7 +1228,7 @@
     {
       "name": "novolis-simulation",
       "packageCount": 18,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.65",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1241,7 +1241,7 @@
     {
       "name": "novolis-smoketest",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1254,7 +1254,7 @@
     {
       "name": "novolis-storage",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.9002",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.60",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1280,7 +1280,7 @@
     {
       "name": "novolis-templates",
       "packageCount": 1,
-      "gprVersion": "2027.0.0.37",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -1293,7 +1293,7 @@
     {
       "name": "novolis-testing",
       "packageCount": 11,
-      "gprVersion": "2027.0.0.9003",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.62",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1306,7 +1306,7 @@
     {
       "name": "novolis-time",
       "packageCount": 8,
-      "gprVersion": "2026.1.2.19",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.19",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1318,21 +1318,21 @@
     },
     {
       "name": "novolis-tools",
-      "packageCount": 26,
-      "gprVersion": "2026.1.1.103",
+      "packageCount": 31,
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.1.4",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 12:44 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47363930326",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47374772084",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47336994865"
     },
     {
       "name": "novolis-transports",
       "packageCount": 23,
-      "gprVersion": "2027.0.0.9002",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.12.87",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1358,7 +1358,7 @@
     {
       "name": "novolis-video",
       "packageCount": 7,
-      "gprVersion": "2027.0.0.33",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.33",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1371,7 +1371,7 @@
     {
       "name": "novolis-visual",
       "packageCount": 10,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1384,7 +1384,7 @@
     {
       "name": "novolis-windows",
       "packageCount": 6,
-      "gprVersion": "2026.1.2.22",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.22",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1410,7 +1410,7 @@
     {
       "name": "novolis-workflow-engine",
       "packageCount": 13,
-      "gprVersion": "2027.0.0.9004",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2026.1.2.26",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -1436,7 +1436,7 @@
     {
       "name": "novolis-workspaces",
       "packageCount": 25,
-      "gprVersion": "2027.0.0.53",
+      "gprVersion": "2027.0.0.9100",
       "nugetVersion": "2027.0.0.53",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
