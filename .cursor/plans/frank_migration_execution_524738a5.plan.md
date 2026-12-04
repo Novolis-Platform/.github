@@ -46,7 +46,7 @@ isProject: false
 
 **Target repos (`D:\novolis\`):** reserved scaffolds — no `src/` yet. Example: [novolis-messaging/.novolis/packages.json](D:/novolis/novolis-messaging/.novolis/packages.json) assumes a single `Novolis.Messaging` project under `src/`, which does not yet match the **two-package** messaging plan.
 
-**Frank sources:** net10.0; layout documented below from `bootstrap/scratch/frank-eval` clones.
+**Frank sources:** net11.0; layout documented below from `bootstrap/scratch/frank-eval` clones.
 
 **Sequencing:** Pilot Channels → PulseFlow (strip Reflection) → Testing → transports → storage → security.
 

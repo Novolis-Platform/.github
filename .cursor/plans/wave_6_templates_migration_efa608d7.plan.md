@@ -173,7 +173,7 @@ dotnet new uninstall Novolis.Templates
 ## Success criteria
 
 - `dotnet pack` produces `Novolis.Templates` `0.1.0-preview.1` with 7 templates
-- `dotnet new install` + at least two templates instantiate and `dotnet build` on `net10.0`
+- `dotnet new install` + at least two templates instantiate and `dotnet build` on `net11.0`
 - No `Frank.*` in packed template content (namespaces, package IDs, template.json)
 - No xUnit in migrated template test projects
 - Governance brief + naming doc + roadmap updated

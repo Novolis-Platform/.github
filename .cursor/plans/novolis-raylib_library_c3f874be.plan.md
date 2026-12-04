@@ -143,7 +143,7 @@ novolis-raylib/
 └── .github/workflows/ci.yml
 ```
 
-**TFM:** `net10.0` (or org-standard LTS) for all product packages; `net10.0` executable for CodeGen CLI.
+**TFM:** `net11.0` (or org-standard LTS) for all product packages; `net11.0` executable for CodeGen CLI.
 
 **Central package management:** `Directory.Packages.props` with pinned `Microsoft.CodeAnalysis.CSharp`, `TUnit`, `Microsoft.Extensions.Hosting`.
 

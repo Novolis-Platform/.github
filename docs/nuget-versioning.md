@@ -5,14 +5,14 @@
 Example:
 
 ```text
-2026.1.1.351
+2026.1.2.351
 ```
 
 Every GitHub Package and nuget.org package uses this **four-part numeric** version. No prerelease labels (`-ci`), no `+metadata` text.
 
 | Segment | JSON field | Rule |
 | ------- | ---------- | ---- |
-| `YEAR` | `year` | Platform generation year (e.g. `2026` = .NET 10 baseline) |
+| `YEAR` | `year` | Platform generation year (e.g. `2026` = .NET 11 baseline) |
 | `MAJOR` | `major` | Breaking public API generation; bump only for deliberate breakage |
 | `MINOR` | `minor` | Release line; bump manually before an intentional release |
 | `BUILD` | *(CI only)* | `github.run_number`; never committed |
@@ -26,8 +26,8 @@ Legacy JSON names (`sdkYear`, `apiBreak`, `feature`) are still read by CI script
 Same version everywhere:
 
 ```text
-2026.1.1.351
-2026.1.1.366
+2026.1.2.351
+2026.1.2.366
 ```
 
 `BUILD` distinguishes every CI run on the same `YEAR.MAJOR.MINOR` line.
@@ -35,11 +35,11 @@ Same version everywhere:
 ### Assembly metadata
 
 ```xml
-<Version>2026.1.1.351</Version>
-<PackageVersion>2026.1.1.351</PackageVersion>
+<Version>2026.1.2.351</Version>
+<PackageVersion>2026.1.2.351</PackageVersion>
 <AssemblyVersion>2026.1.0.0</AssemblyVersion>
-<FileVersion>2026.1.1.351</FileVersion>
-<InformationalVersion>2026.1.1.351</InformationalVersion>
+<FileVersion>2026.1.2.351</FileVersion>
+<InformationalVersion>2026.1.2.351</InformationalVersion>
 ```
 
 ## Version bump heuristics
@@ -93,7 +93,7 @@ Example (deliberate breaking-API generation only — **do not** bump `major` to 
 2026.2.0   ← only after setting "major": 2 in build/version.json (forbidden for routine releases)
 ```
 
-Until that approval exists, every `novolis-*` package repo must keep `"major": 1` and `"minor": 1` (platform line **`2026.1.1`**, packages **`2026.1.1.{run}`**). A mistaken `major: 2` publishes **`2026.2.*`**, which is not the current platform line.
+Until that approval exists, every `novolis-*` package repo must keep `"major": 1` and `"minor": 1` (platform line **`2026.1.1`**, packages **`2026.1.2.{run}`**). A mistaken `major: 2` publishes **`2026.2.*`**, which is not the current platform line.
 
 ### Increment `YEAR`
 
@@ -102,7 +102,7 @@ When the project intentionally moves to the next settled .NET baseline.
 Example:
 
 ```text
-2026.x.x = .NET 10 baseline
+2026.x.x = .NET 11 baseline
 2027.x.x = .NET 11/12 chosen baseline, depending on policy
 ```
 
@@ -110,7 +110,7 @@ I would not blindly map every calendar year to every .NET version. Make `SDKYEAR
 
 ## Required repo structure
 
-Your repos already point in the right direction: RoboSharp has `Directory.Build.props`, `Directory.Build.targets`, `Directory.Packages.props`, `.github`, `eng`, `src`, `tests`, and `.slnx` structure; it also targets .NET 10 in its README and `global.json` flow. ([GitHub][2]) PulseFlow is older/archived, but useful as package infrastructure inspiration: it has `Directory.Build.props`, `Directory.Build.targets`, `.github/workflows`, README/package metadata, license, icon, and NuGet-facing docs. ([GitHub][3])
+Your repos already point in the right direction: RoboSharp has `Directory.Build.props`, `Directory.Build.targets`, `Directory.Packages.props`, `.github`, `eng`, `src`, `tests`, and `.slnx` structure; it also targets .NET 11 in its README and `global.json` flow. ([GitHub][2]) PulseFlow is older/archived, but useful as package infrastructure inspiration: it has `Directory.Build.props`, `Directory.Build.targets`, `.github/workflows`, README/package metadata, license, icon, and NuGet-facing docs. ([GitHub][3])
 
 Recommended standard:
 
@@ -140,7 +140,7 @@ Recommended standard:
   "year": 2026,
   "major": 1,
   "minor": 1,
-  "dotnetBaseline": "net10.0",
+  "dotnetBaseline": "net11.0",
   "publicPackage": true
 }
 ```
@@ -253,7 +253,7 @@ In `Directory.Build.props`:
 ```xml
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -297,15 +297,15 @@ Current:
 CI build `351`:
 
 ```text
-GitHub Packages / nuget.org: 2026.1.1.351
+GitHub Packages / nuget.org: 2026.1.2.351
 AssemblyVersion:             2026.1.0.0
-FileVersion:                 2026.1.1.351
+FileVersion:                 2026.1.2.351
 ```
 
 CI build `366` (same MINOR line):
 
 ```text
-Package version: 2026.1.1.366
+Package version: 2026.1.2.366
 ```
 
 Next minor release bumps to:
@@ -367,9 +367,9 @@ Put approval only on `nuget-org`.
 Every publish uses the same numeric shape:
 
 ```text
-2026.1.1.351
-2026.1.1.352
-2026.1.1.366
+2026.1.2.351
+2026.1.2.352
+2026.1.2.366
 ```
 
 `BUILD` is always `github.run_number`. Bump `minor` or `major` in `build/version.json` only when you intend a new release line.

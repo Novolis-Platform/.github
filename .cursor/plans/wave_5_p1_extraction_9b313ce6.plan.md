@@ -198,7 +198,7 @@ Fix analyzer diagnostic IDs if Frank used `FRANK####` prefixes — rename to `NO
 
 ## Success criteria
 
-- Both solutions build with 0 errors on `net10.0`
+- Both solutions build with 0 errors on `net11.0`
 - CodeGen tests pass for Reflection + Dump; Mermaid has at least one TUnit test (build diagram string)
 - Analyzers solution builds; CodeLength has a passing TUnit test; AutoMapper may remain skipped but compiles
 - `Novolis.Testing.TUnit` no longer contains duplicated Dump sources; depends on `Novolis.CodeGen.Reflection.Dump`
