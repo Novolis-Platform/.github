@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 19:47 UTC",
+  "generatedAt": "2026-12-04 19:49 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 31,
@@ -20,10 +20,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 18:36 UTC",
-      "title": "Fix nMule CsWinRT menu tree cast and ReadAloud credential summary ass\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47399447362",
-      "error": "Build failed for src/ReadAloud/ReadAloud.Android/ReadAloud.Android.csproj"
+      "when": "2026-12-04 19:44 UTC",
+      "title": "Merge",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47411409549",
+      "error": "Build failed for src/Reach/Reach.Client.Windows/Reach.Client.Windows.csproj"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -622,7 +622,7 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47399447362",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47411409549",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
     },
