@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 14:44 UTC",
+  "generatedAt": "2026-12-04 14:50 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 25,
@@ -7,6 +7,15 @@
   "failedCount": 37,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-workspaces",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 14:48 UTC",
+      "title": "Add Novolis.Work.Abstractions and Ledger adapter for provider-free wo\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47357840067",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -44,6 +53,15 @@
       "error": "Process completed with exit code 1."
     },
     {
+      "repo": "novolis-mobile-experience",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:30 UTC",
+      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
+      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47344348303",
+      "error": "Process completed with exit code 1."
+    },
+    {
       "repo": "novolis-windows",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -71,21 +89,12 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-mobile-experience",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:30 UTC",
-      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
-      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47344348303",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-security",
+      "repo": "novolis-markup",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 13:30 UTC",
       "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-security/actions/runs/47344440619",
+      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47344494627",
       "error": "Process completed with exit code 1."
     },
     {
@@ -98,48 +107,12 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-markup",
+      "repo": "novolis-security",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 13:30 UTC",
       "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47344494627",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:29 UTC",
-      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47344303179",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-audio",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:29 UTC",
-      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
-      "url": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47344286479",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:29 UTC",
-      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47344295077",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-io",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:29 UTC",
-      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
-      "url": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47344312297",
+      "url": "https://github.com/Novolis-Platform/novolis-security/actions/runs/47344440619",
       "error": "Process completed with exit code 1."
     },
     {
@@ -152,12 +125,39 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-workspaces",
+      "repo": "novolis-lab",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 13:18 UTC",
-      "title": "Add Ledger.DotNet package-map impact for work items.",
-      "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47342400085",
+      "when": "2026-12-04 13:29 UTC",
+      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47344303179",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:29 UTC",
+      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47344295077",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-audio",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:29 UTC",
+      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
+      "url": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47344286479",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-io",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 13:29 UTC",
+      "title": "Fix .NET 11 / 2027.0 merge blockers (Android 24, goldens, docs, CI).",
+      "url": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47344312297",
       "error": "Process completed with exit code 1."
     },
     {
@@ -179,30 +179,12 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-workflow-engine",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
-      "error": "Process completed with exit code 1."
-    },
-    {
       "repo": "novolis-transports",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47336846483",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-testing",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 12:43 UTC",
-      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
-      "url": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47336831289",
       "error": "Process completed with exit code 1."
     },
     {
@@ -215,12 +197,30 @@
       "error": "Process completed with exit code 1."
     },
     {
+      "repo": "novolis-workflow-engine",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:43 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47336890544",
+      "error": "Process completed with exit code 1."
+    },
+    {
       "repo": "novolis-wirefish",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2026-12-04 12:43 UTC",
       "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
       "url": "https://github.com/Novolis-Platform/novolis-wirefish/actions/runs/47336882467",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-testing",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:43 UTC",
+      "title": "Move platform version line to 2027.0.0 and float 2027.0.*",
+      "url": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47336831289",
       "error": "Process completed with exit code 1."
     },
     {
@@ -1469,7 +1469,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47342400085",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47357840067",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     }
