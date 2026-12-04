@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-03 07:04 UTC",
+  "generatedAt": "2026-12-04 12:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 54,
   "packageCount": 552,
-  "failedCount": 6,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-civics",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 12:17 UTC",
+      "title": "Retarget the forest to .NET 11 and bump package minors for release.",
+      "url": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47332920539",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -365,20 +374,20 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2026.1.1.40",
+      "gprVersion": "2026.1.2.41",
       "nugetVersion": "2026.1.1.40",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/42764760634",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47332824338",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-analyzers",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.50",
+      "gprVersion": "2026.1.2.51",
       "nugetVersion": "2026.1.1.2",
       "releaseTag": "v2026.1.1.2",
       "releasePublished": "2026-10-01 23:48 UTC",
@@ -404,26 +413,26 @@
     {
       "name": "novolis-aspire",
       "packageCount": 1,
-      "gprVersion": "2026.1.1.30",
+      "gprVersion": "2026.1.2.31",
       "nugetVersion": "2026.1.1.30",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/39172690241",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47332852671",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-astro",
       "packageCount": 7,
-      "gprVersion": "2026.1.0.28",
+      "gprVersion": "2026.1.1.29",
       "nugetVersion": "2026.1.0.28",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-astro/actions/runs/39172694291",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-astro/actions/runs/47332860537",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -456,20 +465,20 @@
     {
       "name": "novolis-blazor",
       "packageCount": 3,
-      "gprVersion": "2026.1.1.11",
+      "gprVersion": "2026.1.2.12",
       "nugetVersion": "2026.1.1.11",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-blazor/actions/runs/42694374918",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-blazor/actions/runs/47332892233",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-cad",
       "packageCount": 9,
-      "gprVersion": "2026.1.0.60",
+      "gprVersion": "2026.1.1.61",
       "nugetVersion": "2026.1.0.60",
       "releaseTag": "",
       "releasePublished": "",
@@ -482,7 +491,7 @@
     {
       "name": "novolis-chat",
       "packageCount": 4,
-      "gprVersion": "2026.1.2.16",
+      "gprVersion": "2026.1.2.17",
       "nugetVersion": "2026.1.2.16",
       "releaseTag": "",
       "releasePublished": "",
@@ -500,15 +509,15 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/39173339885",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47332920539",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-codegen",
       "packageCount": 8,
-      "gprVersion": "2026.1.2.53",
+      "gprVersion": "2026.1.2.54",
       "nugetVersion": "2026.1.2.53",
       "releaseTag": "",
       "releasePublished": "",
@@ -521,20 +530,20 @@
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.42",
+      "gprVersion": "2026.1.2.43",
       "nugetVersion": "2026.1.1.42",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-commands/actions/runs/39172742488",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-commands/actions/runs/47332936692",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-documents",
       "packageCount": 3,
-      "gprVersion": "2026.1.1.47",
+      "gprVersion": "2026.1.2.48",
       "nugetVersion": "2026.1.1.47",
       "releaseTag": "",
       "releasePublished": "",
@@ -547,7 +556,7 @@
     {
       "name": "novolis-economy",
       "packageCount": 14,
-      "gprVersion": "2026.1.0.57",
+      "gprVersion": "2026.1.1.58",
       "nugetVersion": "2026.1.0.57",
       "releaseTag": "",
       "releasePublished": "",
@@ -560,7 +569,7 @@
     {
       "name": "novolis-gaming",
       "packageCount": 12,
-      "gprVersion": "2026.1.1.39",
+      "gprVersion": "2026.1.2.40",
       "nugetVersion": "2026.1.1.39",
       "releaseTag": "2026.1.1.0",
       "releasePublished": "2026-05-25 17:44 UTC",
@@ -573,7 +582,7 @@
     {
       "name": "novolis-geopolitics",
       "packageCount": 7,
-      "gprVersion": "2026.1.0.33",
+      "gprVersion": "2026.1.1.34",
       "nugetVersion": "2026.1.0.33",
       "releaseTag": "",
       "releasePublished": "",
@@ -599,7 +608,7 @@
     {
       "name": "novolis-http",
       "packageCount": 4,
-      "gprVersion": "2026.1.1.6",
+      "gprVersion": "2026.1.2.7",
       "nugetVersion": "2026.1.1.6",
       "releaseTag": "",
       "releasePublished": "",
@@ -612,7 +621,7 @@
     {
       "name": "novolis-inference",
       "packageCount": 7,
-      "gprVersion": "2026.1.1.6",
+      "gprVersion": "2026.1.2.7",
       "nugetVersion": "2026.1.1.6",
       "releaseTag": "",
       "releasePublished": "",
@@ -625,7 +634,7 @@
     {
       "name": "novolis-inspection",
       "packageCount": 5,
-      "gprVersion": "2026.1.1.6",
+      "gprVersion": "2026.1.2.7",
       "nugetVersion": "2026.1.1.6",
       "releaseTag": "",
       "releasePublished": "",
@@ -677,7 +686,7 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "2026.1.1.6",
+      "gprVersion": "2026.1.2.7",
       "nugetVersion": "2026.1.1.6",
       "releaseTag": "",
       "releasePublished": "",
@@ -690,7 +699,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2026.1.6.34",
+      "gprVersion": "2026.1.7.35",
       "nugetVersion": "2026.1.6.34",
       "releaseTag": "",
       "releasePublished": "",
@@ -716,7 +725,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2026.1.1.103",
+      "gprVersion": "2026.1.2.50",
       "nugetVersion": "2026.1.1.49",
       "releaseTag": "",
       "releasePublished": "",
@@ -729,7 +738,7 @@
     {
       "name": "novolis-mapping",
       "packageCount": 1,
-      "gprVersion": "2026.1.1.12",
+      "gprVersion": "2026.1.2.13",
       "nugetVersion": "2026.1.1.12",
       "releaseTag": "",
       "releasePublished": "",
@@ -742,7 +751,7 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2026.1.1.74",
+      "gprVersion": "2026.1.2.75",
       "nugetVersion": "2026.1.1.74",
       "releaseTag": "v0.1.0-preview.1",
       "releasePublished": "2026-05-17 02:11 UTC",
@@ -755,7 +764,7 @@
     {
       "name": "novolis-math",
       "packageCount": 4,
-      "gprVersion": "2026.1.1.68",
+      "gprVersion": "2026.1.2.69",
       "nugetVersion": "2026.1.1.68",
       "releaseTag": "v2026.1.1",
       "releasePublished": "2026-07-28 19:30 UTC",
@@ -768,7 +777,7 @@
     {
       "name": "novolis-maui",
       "packageCount": 12,
-      "gprVersion": "2026.1.1.73",
+      "gprVersion": "2026.1.2.74",
       "nugetVersion": "2026.1.1.73",
       "releaseTag": "",
       "releasePublished": "",
@@ -820,7 +829,7 @@
     {
       "name": "novolis-msbuild",
       "packageCount": 5,
-      "gprVersion": "2026.1.1.22",
+      "gprVersion": "2026.1.2.23",
       "nugetVersion": "2026.1.1.22",
       "releaseTag": "",
       "releasePublished": "",
