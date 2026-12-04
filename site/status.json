@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 20:46 UTC",
+  "generatedAt": "2026-12-04 20:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 30,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 20:38 UTC",
+      "when": "2026-12-04 20:49 UTC",
       "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47420668333",
-      "error": "Build failed for src/NovolisMaps/NovolisMaps.Desktop/NovolisMaps.Desktop.csproj"
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47422428992",
+      "error": "Build failed for src/Sudoku/Sudoku.Desktop/Sudoku.Desktop.csproj"
     },
     {
       "repo": "novolis-avalonia",
@@ -631,7 +631,7 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47420668333",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47422428992",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
     },
@@ -924,7 +924,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.0.1",
+      "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.7.35",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1313,7 +1313,7 @@
     },
     {
       "name": "novolis-transports",
-      "packageCount": 22,
+      "packageCount": 23,
       "gprVersion": "2027.0.0.280",
       "nugetVersion": "2026.1.12.87",
       "releaseTag": "v2027.0.0",
@@ -1352,7 +1352,7 @@
     },
     {
       "name": "novolis-visual",
-      "packageCount": 11,
+      "packageCount": 10,
       "gprVersion": "2026.1.2.8",
       "nugetVersion": "",
       "releaseTag": "v2027.0.0",
