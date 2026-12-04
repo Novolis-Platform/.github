@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 20:57 UTC",
+  "generatedAt": "2026-12-04 22:04 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 30,
@@ -11,18 +11,36 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 20:49 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47422428992",
-      "error": "Build failed for src/Sudoku/Sudoku.Desktop/Sudoku.Desktop.csproj"
+      "when": "2026-12-04 22:02 UTC",
+      "title": "Ship chapter-based writing, reference and print preview journeys in B\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434311312",
+      "error": "Restore failed for src/BooksWriterStudio/BooksWriterStudio.Linux.slnx"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-04 19:57 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47413581500",
+      "when": "2026-12-04 22:01 UTC",
+      "title": "Support writing-surface chrome and caret-aware navigation in the Mark\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47434223302",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-documents",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 22:01 UTC",
+      "title": "Render paginated documents as preview images",
+      "url": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47434223098",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-manuscript",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-04 22:01 UTC",
+      "title": "Expose print previews and reader-watermarked chapter export",
+      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47434263399",
       "error": "Process completed with exit code 1."
     },
     {
@@ -89,15 +107,6 @@
       "error": "Process completed with exit code 1."
     },
     {
-      "repo": "novolis-documents",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:30 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47344486590",
-      "error": "Process completed with exit code 1."
-    },
-    {
       "repo": "novolis-time",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -122,15 +131,6 @@
       "when": "2026-12-04 13:17 UTC",
       "title": "Shrink PDF phone chrome and reload MAUI HTML WebViews.",
       "url": "https://github.com/Novolis-Platform/novolis-maui/actions/runs/47342309440",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-manuscript",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 13:09 UTC",
-      "title": "Treat non-fatal Markdown fence warnings as non-blocking for print.",
-      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47340954973",
       "error": "Process completed with exit code 1."
     },
     {
@@ -631,7 +631,7 @@
       "releasePublished": "2026-11-10 06:10 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2026.1.0.102",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47422428992",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47434311312",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47347186872"
     },
@@ -683,7 +683,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47413581500",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47434223302",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -774,7 +774,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47344486590",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47434223098",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -956,7 +956,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47340954973",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/47434263399",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
