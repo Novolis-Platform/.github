@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05 12:54 UTC",
+  "generatedAt": "2026-12-05 12:56 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 48,
+  "mergeSuccesses": 49,
   "packageCount": 573,
-  "failedCount": 14,
+  "failedCount": 13,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -114,15 +114,6 @@
       "title": "Release",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154",
       "error": "Installer publish failed"
-    },
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 04:08 UTC",
-      "title": "Drop a redundant Microsoft.Extensions package reference.",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47477037599",
-      "error": "Unable to optimize assemblies for performance: a valid runtime package was not found. Either set the PublishReadyToRun property to false, or use a supported runtime identifier when\u2026"
     },
     {
       "repo": "novolis-messaging",
@@ -483,7 +474,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-audio/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47484380931",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47521658028",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47359486092"
     },
@@ -517,7 +508,7 @@
       "name": "novolis-cad",
       "packageCount": 10,
       "gprVersion": "2027.0.1.65",
-      "nugetVersion": "2027.0.1.64",
+      "nugetVersion": "2027.0.1.65",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -529,8 +520,8 @@
     {
       "name": "novolis-chat",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.20",
-      "nugetVersion": "2027.0.1.19",
+      "gprVersion": "",
+      "nugetVersion": "2027.0.1.20",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-chat/releases/tag/v2027.0.0",
@@ -543,7 +534,7 @@
       "name": "novolis-civics",
       "packageCount": 4,
       "gprVersion": "2027.0.1.32",
-      "nugetVersion": "2027.0.1.31",
+      "nugetVersion": "2027.0.1.32",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-civics/releases/tag/v2027.0.0",
@@ -568,8 +559,8 @@
     {
       "name": "novolis-commands",
       "packageCount": 7,
-      "gprVersion": "2027.0.1.46",
-      "nugetVersion": "2027.0.1.45",
+      "gprVersion": "",
+      "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-commands/releases/tag/v2027.0.0",
@@ -608,7 +599,7 @@
       "name": "novolis-gaming",
       "packageCount": 12,
       "gprVersion": "2027.0.1.43",
-      "nugetVersion": "2027.0.1.42",
+      "nugetVersion": "2027.0.1.43",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-gaming/releases/tag/v2027.0.0",
@@ -685,7 +676,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.1.7",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.7",
       "releaseTag": "",
       "releasePublished": "",
@@ -716,8 +707,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47477037599",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47521708651",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -737,7 +728,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.46",
+      "gprVersion": "2027.0.1.40",
       "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -816,7 +807,7 @@
       "name": "novolis-maui",
       "packageCount": 12,
       "gprVersion": "2027.0.1.80",
-      "nugetVersion": "2027.0.1.79",
+      "nugetVersion": "2027.0.1.80",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-maui/releases/tag/v2027.0.0",
