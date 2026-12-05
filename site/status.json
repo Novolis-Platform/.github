@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05 12:53 UTC",
+  "generatedAt": "2026-12-05 12:54 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 46,
+  "mergeSuccesses": 48,
   "packageCount": 573,
-  "failedCount": 16,
+  "failedCount": 14,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -87,24 +87,6 @@
       "title": "Allow the Books Mobile GitHub app to write issues, and read star cata\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47521649716",
       "error": "AppsManifest.Unit failed"
-    },
-    {
-      "repo": "novolis-transports",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 06:10 UTC",
-      "title": "Continue splitting torrent piece IO.",
-      "url": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47487528861",
-      "error": "The name \u0027AccumulatePieceBytes\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-workspaces",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 06:10 UTC",
-      "title": "Split the filesystem timeline into smaller helpers.",
-      "url": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47487533223",
-      "error": "The name \u0027CreateNodeAndAdvanceHead\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-geopolitics",
@@ -431,7 +413,7 @@
       "name": "novolis-agent",
       "packageCount": 3,
       "gprVersion": "2027.0.1.46",
-      "nugetVersion": "2027.0.1.45",
+      "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
@@ -483,7 +465,7 @@
       "name": "novolis-astro",
       "packageCount": 7,
       "gprVersion": "2027.0.1.31",
-      "nugetVersion": "2027.0.1.30",
+      "nugetVersion": "2027.0.1.31",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-astro/releases/tag/v2027.0.0",
@@ -756,7 +738,7 @@
       "name": "novolis-logging",
       "packageCount": 8,
       "gprVersion": "2027.0.1.46",
-      "nugetVersion": "2027.0.1.45",
+      "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-logging/releases/tag/v2027.0.0",
@@ -943,7 +925,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47477053066",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47521747697",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47359479051"
     },
@@ -1150,8 +1132,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-transports/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47487528861",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47521765443",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47359466448"
     },
@@ -1177,7 +1159,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-video/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47486858646",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47521770617",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-video/actions/runs/47359325342"
     },
@@ -1254,8 +1236,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-workspaces/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47487533223",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47521783064",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47359566078"
     }
