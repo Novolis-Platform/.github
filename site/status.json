@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-05 02:49 UTC",
+  "generatedAt": "2026-12-05 02:51 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 54,
+  "mergeSuccesses": 53,
   "packageCount": 566,
-  "failedCount": 8,
+  "failedCount": 9,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-visual",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 02:47 UTC",
+      "title": "Publish Asset Studio authoring from the visual repository.",
+      "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
+      "error": "One or more package pushes failed"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -554,7 +563,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.84",
+      "gprVersion": "2027.0.1.85",
       "nugetVersion": "2027.0.1.84",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -950,7 +959,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-testing/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47451687492",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47469634346",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-testing/actions/runs/47359460273"
     },
@@ -1027,8 +1036,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47443718685",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
