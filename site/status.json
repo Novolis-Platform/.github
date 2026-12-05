@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 03:24 UTC",
+  "generatedAt": "2026-12-05 03:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 54,
@@ -970,7 +970,7 @@
     {
       "name": "novolis-tools",
       "packageCount": 26,
-      "gprVersion": "2026.1.1.103",
+      "gprVersion": "2027.0.1.11",
       "nugetVersion": "2026.1.1.4",
       "releaseTag": "v2027.0.1",
       "releasePublished": "2026-12-05 03:20 UTC",
@@ -1028,7 +1028,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47443718685",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
