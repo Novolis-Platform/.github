@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-05 01:26 UTC",
+  "generatedAt": "2026-12-05 01:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 48,
+  "mergeSuccesses": 47,
   "packageCount": 565,
-  "failedCount": 14,
+  "failedCount": 15,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 01:41 UTC",
+      "title": "Move studio interactions into shell screens and link a pushed commit \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47462924776",
+      "error": "Restore failed for src/BooksWriterStudio/BooksWriterStudio.Linux.slnx"
+    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -353,8 +362,8 @@
       "releaseTag": "v2027.0.0.105",
       "releasePublished": "2026-12-05 00:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.0.105",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47449177587",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47462924776",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47451174201"
     },
