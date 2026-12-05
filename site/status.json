@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 01:13 UTC",
+  "generatedAt": "2026-12-05 01:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 48,
@@ -7,6 +7,15 @@
   "failedCount": 14,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 01:22 UTC",
+      "title": "Add Avalonia work board and commit choice bound to the work tracker.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47460961549",
+      "error": "Process completed with exit code 1."
+    },
     {
       "repo": "novolis-messaging",
       "workflow": "merge.yml",
@@ -41,15 +50,6 @@
       "when": "2026-12-04 23:51 UTC",
       "title": "Let the MAUI map property select its viewport type",
       "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47449990515",
-      "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 23:40 UTC",
-      "title": "Separate Avalonia map input, painting, and tile loading",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47448682152",
       "error": "Process completed with exit code 1."
     },
     {
@@ -406,7 +406,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47448682152",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47460961549",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -1142,12 +1142,12 @@
       "name": "novolis-workspaces",
       "packageCount": 25,
       "gprVersion": "2027.0.1.56",
-      "nugetVersion": "2027.0.1.55",
+      "nugetVersion": "2027.0.1.56",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-workspaces/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47454500012",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47459424609",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47359566078"
     }
