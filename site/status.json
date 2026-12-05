@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 05:35 UTC",
+  "generatedAt": "2026-12-05 05:37 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 50,
@@ -33,6 +33,15 @@
       "title": "Move geopolitics resolution steps into focused helper types.",
       "url": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47484407716",
       "error": "The name \u0027MinRelationFor\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-mobile-experience",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Split mobile update and provisioning checks into smaller steps.",
+      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484429956",
+      "error": "A static local function cannot contain a reference to \u0027this\u0027 or \u0027base\u0027."
     },
     {
       "repo": "novolis-physics",
@@ -71,6 +80,15 @@
       "error": "AppsManifest.Unit failed"
     },
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:32 UTC",
+      "title": "Split sketch, asset studio, and agent input into smaller helpers.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47484384373",
+      "error": "\u0027Control\u0027 does not contain a definition for \u0027FindAncestorOfType\u0027 and no accessible extension method \u0027FindAncestorOfType\u0027 accepting a first argument of type \u0027Control\u0027 could be found\u2026"
+    },
+    {
       "repo": "novolis-apps",
       "workflow": "release.yml",
       "conclusion": "failure",
@@ -78,15 +96,6 @@
       "title": "Release",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154",
       "error": "Installer publish failed"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 04:08 UTC",
-      "title": "Split the sketch flood fill and drop redundant framework package refe\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47477019365",
-      "error": "Process completed with exit code 1."
     },
     {
       "repo": "novolis-lab",
@@ -105,15 +114,6 @@
       "title": "Drop redundant Microsoft.Extensions package references.",
       "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47477049497",
       "error": "Process completed with exit code 128."
-    },
-    {
-      "repo": "novolis-mobile-experience",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-04 14:55 UTC",
-      "title": "chore: re-run merge CI against seeded 2027.0.* GitHub Packages.",
-      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47359188364",
-      "error": "Process completed with exit code 1."
     }
   ],
   "releases": [
@@ -459,7 +459,7 @@
     {
       "name": "novolis-audio",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.112",
+      "gprVersion": "2027.0.1.113",
       "nugetVersion": "2027.0.1.112",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -478,7 +478,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47477019365",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47484384373",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -504,7 +504,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47445084302",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47484388236",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -543,7 +543,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-codegen/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47440154192",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47484395532",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47359319323"
     },
@@ -634,7 +634,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-http/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47477030536",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47484410431",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-http/actions/runs/47359400064"
     },
@@ -686,7 +686,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47477033699",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47484418203",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -712,7 +712,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-language/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47440205703",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47484421901",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-language/actions/runs/47359391959"
     },
@@ -738,7 +738,7 @@
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47441487232",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47484425334",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47359578991"
     },
@@ -829,7 +829,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47359188364",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484429956",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -855,7 +855,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-msbuild/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47440231860",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47484434531",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-msbuild/actions/runs/47359290935"
     },
@@ -881,7 +881,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-pdf/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47441503425",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47484436911",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47359350821"
     },
@@ -946,7 +946,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-scheduling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47477059720",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47484444335",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-scheduling/actions/runs/47359301515"
     },
@@ -959,7 +959,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-scripting/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47440249505",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47484448267",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-scripting/actions/runs/47359416029"
     },
@@ -1037,7 +1037,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-storage/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47477067446",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47484455197",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47359442734"
     },
@@ -1102,7 +1102,7 @@
       "releasePublished": "2026-12-05 03:20 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.1",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47477076431",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47484458589",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47472743169"
     },
@@ -1128,7 +1128,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47474858682",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47484461558",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/39344393795"
     },
@@ -1167,7 +1167,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-windows/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-windows/actions/runs/47442323650",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-windows/actions/runs/47484468869",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-windows/actions/runs/47359374212"
     },
@@ -1219,7 +1219,7 @@
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-workspaces/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47459424609",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47484472209",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-workspaces/actions/runs/47359566078"
     }
