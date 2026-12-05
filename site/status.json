@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05 14:46 UTC",
+  "generatedAt": "2026-12-05 14:48 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 51,
+  "mergeSuccesses": 55,
   "packageCount": 573,
-  "failedCount": 11,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -26,15 +26,6 @@
       "error": "Process completed with exit code 2."
     },
     {
-      "repo": "novolis-pdf",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 12:50 UTC",
-      "title": "Split PDF parsing and text extraction into smaller helpers.",
-      "url": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47521737832",
-      "error": "The type or namespace name \u0027PdfResolvedPage\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
       "repo": "novolis-workflow-engine",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -53,24 +44,6 @@
       "error": "The name \u0027Layout\u0027 does not exist in the current context"
     },
     {
-      "repo": "novolis-economy",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 12:49 UTC",
-      "title": "Split economy simulation phases and firm agents into smaller helpers.",
-      "url": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47521699286",
-      "error": "The type or namespace name \u0027FacilityId\u0027 does not exist in the namespace \u0027Novolis.Economy.Production\u0027 (are you missing an assembly reference?)"
-    },
-    {
-      "repo": "novolis-machinelearning",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 12:49 UTC",
-      "title": "Split SharpMind text training into smaller steps.",
-      "url": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47521716450",
-      "error": "The type or namespace name \u0027ITrainingModel\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -78,15 +51,6 @@
       "title": "Split slate desktop options and the experience view into smaller help\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47521730093",
       "error": "Unable to optimize assemblies for performance: a valid runtime package was not found. Either set the PublishReadyToRun property to false, or use a supported runtime identifier when\u2026"
-    },
-    {
-      "repo": "novolis-geopolitics",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 05:33 UTC",
-      "title": "Move geopolitics resolution steps into focused helper types.",
-      "url": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47484407716",
-      "error": "The name \u0027MinRelationFor\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-analyzers",
@@ -450,7 +414,7 @@
     {
       "name": "novolis-audio",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.114",
+      "gprVersion": "2027.0.1.115",
       "nugetVersion": "2027.0.1.114",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -463,7 +427,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.278",
+      "gprVersion": "2027.0.1.287",
       "nugetVersion": "2027.0.1.278",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -495,7 +459,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47521675460",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47532210147",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -572,8 +536,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-economy/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47521699286",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47532210437",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47359314600"
     },
@@ -598,8 +562,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47484407716",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47532210192",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47359555197"
     },
@@ -728,8 +692,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47521716450",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47532215591",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-machinelearning/actions/runs/47359578991"
     },
@@ -871,8 +835,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-pdf/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47521737832",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47532214433",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-pdf/actions/runs/47359350821"
     },
@@ -898,7 +862,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47521747697",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47532214981",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47359479051"
     },
@@ -924,7 +888,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-rendering/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47477056283",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47532218963",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47359470835"
     },
