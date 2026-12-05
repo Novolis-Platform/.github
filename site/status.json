@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 00:01 UTC",
+  "generatedAt": "2026-12-05 00:02 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 47,
@@ -831,13 +831,13 @@
     {
       "name": "novolis-registry",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.22",
+      "gprVersion": "2027.0.1.23",
       "nugetVersion": "2027.0.1.22",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-registry/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-registry/actions/runs/47450088283",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-registry/actions/runs/47451067696",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-registry/actions/runs/47359386375"
     },
