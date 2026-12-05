@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-05 03:18 UTC",
+  "generatedAt": "2026-12-05 03:24 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 53,
+  "mergeSuccesses": 54,
   "packageCount": 567,
-  "failedCount": 9,
+  "failedCount": 8,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 03:20 UTC",
+      "title": "Release platform line 2027.0.1",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47472736891",
+      "error": "Process completed with exit code 1."
+    },
     {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-05 03:07 UTC",
-      "title": "Consume Asset Studio authoring and the manuscript Edge TTS adapter as\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47471477310",
+      "when": "2026-12-05 03:20 UTC",
+      "title": "Release platform line 2027.0.1",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47472741291",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-visual",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 02:47 UTC",
-      "title": "Publish Asset Studio authoring from the visual repository.",
-      "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
-      "error": "One or more package pushes failed"
     },
     {
       "repo": "novolis-apps",
@@ -33,15 +33,6 @@
       "title": "Move studio interactions into shell screens and link a pushed commit \u2026",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47462924776",
       "error": "Restore failed for src/BooksWriterStudio/BooksWriterStudio.Linux.slnx"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 01:22 UTC",
-      "title": "Add Avalonia work board and commit choice bound to the work tracker.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47460961549",
-      "error": "Process completed with exit code 1."
     },
     {
       "repo": "novolis-apps",
@@ -361,7 +352,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47460961549",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47472736891",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -694,12 +685,12 @@
       "name": "novolis-messaging",
       "packageCount": 11,
       "gprVersion": "2027.0.1.59",
-      "nugetVersion": "2027.0.1.57",
+      "nugetVersion": "2027.0.1.59",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-messaging/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47469629484",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47470602725",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47359453828"
     },
@@ -981,13 +972,13 @@
       "packageCount": 26,
       "gprVersion": "2026.1.1.103",
       "nugetVersion": "2026.1.1.4",
-      "releaseTag": "v2027.0.0",
-      "releasePublished": "2026-12-04 12:44 UTC",
-      "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.0",
+      "releaseTag": "v2027.0.1",
+      "releasePublished": "2026-12-05 03:20 UTC",
+      "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.1",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47471477310",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47472741291",
       "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47336994865"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/47472743169"
     },
     {
       "name": "novolis-transports",
@@ -1036,8 +1027,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47443718685",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
