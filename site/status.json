@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 02:51 UTC",
+  "generatedAt": "2026-12-05 02:53 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 53,
@@ -511,7 +511,7 @@
     {
       "name": "novolis-http",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.9",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -569,7 +569,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47451692075",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47469626825",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -603,7 +603,7 @@
       "name": "novolis-logging",
       "packageCount": 8,
       "gprVersion": "2027.0.1.37",
-      "nugetVersion": "2026.1.7.35",
+      "nugetVersion": "2027.0.1.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-logging/releases/tag/v2027.0.0",
