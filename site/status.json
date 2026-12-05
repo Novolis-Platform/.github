@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05 05:38 UTC",
+  "generatedAt": "2026-12-05 05:40 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 50,
@@ -8,22 +8,40 @@
   "releasedRepoCount": 1,
   "failures": [
     {
-      "repo": "novolis-documents",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 05:33 UTC",
-      "title": "Move document pagination and Skia painting into focused helper types.",
-      "url": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47484399425",
-      "error": "Argument 1: cannot convert from \u0027Novolis.Documents.TableSection\u0027 to \u0027Novolis.Documents.ColumnsSection\u0027"
-    },
-    {
       "repo": "novolis-economy",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-05 05:33 UTC",
-      "title": "Move economy phase and logistics work into focused helper types.",
-      "url": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484403119",
-      "error": "The type or namespace name \u0027InventoryLot\u0027 could not be found (are you missing a using directive or an assembly reference?)"
+      "when": "2026-12-05 05:37 UTC",
+      "title": "Move hub-order fill and transport inventory work into helper types.",
+      "url": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484796199",
+      "error": "The name \u0027TransportInventoryPhaseEvents\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-mobile-experience",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:37 UTC",
+      "title": "Continue splitting mobile update checks into smaller steps.",
+      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484808719",
+      "error": "Unable to optimize assemblies for performance: a valid runtime package was not found. Either set the PublishReadyToRun property to false, or use a supported runtime identifier when\u2026"
+    },
+    {
+      "repo": "novolis-transports",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:37 UTC",
+      "title": "Split torrent info loading into a helper type.",
+      "url": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47484805003",
+      "error": "Operator \u0027==\u0027 cannot be applied to operands of type \u0027method group\u0027 and \u0027int\u0027"
+    },
+    {
+      "repo": "novolis-visual",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:37 UTC",
+      "title": "Continue splitting the rendering material adapter.",
+      "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484800811",
+      "error": "Type \u0027RenderingMaterialAdapter\u0027 already defines a member called \u0027LowerAppearance\u0027 with the same parameter types"
     },
     {
       "repo": "novolis-geopolitics",
@@ -35,15 +53,6 @@
       "error": "The name \u0027MinRelationFor\u0027 does not exist in the current context"
     },
     {
-      "repo": "novolis-mobile-experience",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 05:33 UTC",
-      "title": "Split mobile update and provisioning checks into smaller steps.",
-      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484429956",
-      "error": "A static local function cannot contain a reference to \u0027this\u0027 or \u0027base\u0027."
-    },
-    {
       "repo": "novolis-physics",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -51,15 +60,6 @@
       "title": "Split physics integrators and test output rendering into smaller help\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47484440669",
       "error": "Cannot use local variable \u0027finished\u0027 before it is declared"
-    },
-    {
-      "repo": "novolis-visual",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 05:33 UTC",
-      "title": "Split visual compile, presets, and rendering adapters into smaller he\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484465193",
-      "error": "Type \u0027RenderingMaterialAdapter\u0027 already defines a member called \u0027LowerAppearance\u0027 with the same parameter types"
     },
     {
       "repo": "novolis-analyzers",
@@ -395,7 +395,7 @@
       "name": "novolis-agent",
       "packageCount": 3,
       "gprVersion": "2027.0.1.45",
-      "nugetVersion": "2027.0.1.44",
+      "nugetVersion": "2027.0.1.45",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
@@ -563,13 +563,13 @@
     {
       "name": "novolis-documents",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.56",
+      "gprVersion": "2027.0.1.58",
       "nugetVersion": "2027.0.1.56",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47484399425",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47484816217",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -582,7 +582,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-economy/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484403119",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484796199",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47359314600"
     },
@@ -629,7 +629,7 @@
       "name": "novolis-http",
       "packageCount": 4,
       "gprVersion": "2027.0.1.11",
-      "nugetVersion": "2027.0.1.10",
+      "nugetVersion": "2027.0.1.11",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-http/releases/tag/v2027.0.0",
@@ -667,7 +667,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.1.7",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.7",
       "releaseTag": "",
       "releasePublished": "",
@@ -680,7 +680,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.88",
+      "gprVersion": "2027.0.1.89",
       "nugetVersion": "2027.0.1.87",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -707,7 +707,7 @@
       "name": "novolis-language",
       "packageCount": 5,
       "gprVersion": "2027.0.1.10",
-      "nugetVersion": "2027.0.1.9",
+      "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-language/releases/tag/v2027.0.0",
@@ -829,7 +829,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484429956",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47484808719",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -953,8 +953,8 @@
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.10",
-      "nugetVersion": "2027.0.1.9",
+      "gprVersion": "",
+      "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-scripting/releases/tag/v2027.0.0",
@@ -1114,8 +1114,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-transports/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47477080587",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47484805003",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-transports/actions/runs/47359466448"
     },
@@ -1154,7 +1154,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484465193",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484800811",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1162,7 +1162,7 @@
       "name": "novolis-windows",
       "packageCount": 6,
       "gprVersion": "2027.0.1.25",
-      "nugetVersion": "2027.0.1.24",
+      "nugetVersion": "2027.0.1.25",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-windows/releases/tag/v2027.0.0",
@@ -1214,7 +1214,7 @@
       "name": "novolis-workspaces",
       "packageCount": 25,
       "gprVersion": "2027.0.1.57",
-      "nugetVersion": "2027.0.1.56",
+      "nugetVersion": "2027.0.1.57",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-workspaces/releases/tag/v2027.0.0",
