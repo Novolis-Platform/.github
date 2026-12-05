@@ -1,12 +1,75 @@
 {
-  "generatedAt": "2026-12-05 04:28 UTC",
+  "generatedAt": "2026-12-05 05:35 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 50,
   "packageCount": 573,
-  "failedCount": 7,
+  "failedCount": 12,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-documents",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Move document pagination and Skia painting into focused helper types.",
+      "url": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47484399425",
+      "error": "Argument 1: cannot convert from \u0027Novolis.Documents.TableSection\u0027 to \u0027Novolis.Documents.ColumnsSection\u0027"
+    },
+    {
+      "repo": "novolis-economy",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Move economy phase and logistics work into focused helper types.",
+      "url": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484403119",
+      "error": "The type or namespace name \u0027InventoryLot\u0027 could not be found (are you missing a using directive or an assembly reference?)"
+    },
+    {
+      "repo": "novolis-geopolitics",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Move geopolitics resolution steps into focused helper types.",
+      "url": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47484407716",
+      "error": "The name \u0027MinRelationFor\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-physics",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Split physics integrators and test output rendering into smaller help\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47484440669",
+      "error": "Cannot use local variable \u0027finished\u0027 before it is declared"
+    },
+    {
+      "repo": "novolis-visual",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:33 UTC",
+      "title": "Split visual compile, presets, and rendering adapters into smaller he\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484465193",
+      "error": "Type \u0027RenderingMaterialAdapter\u0027 already defines a member called \u0027LowerAppearance\u0027 with the same parameter types"
+    },
+    {
+      "repo": "novolis-analyzers",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:32 UTC",
+      "title": "Add a 50-point readability cost for members of a partial type.",
+      "url": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47484368334",
+      "error": "Process completed with exit code 2."
+    },
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 05:32 UTC",
+      "title": "Split captain console, briefing, and node-file parsing into smaller h\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47484371585",
+      "error": "AppsManifest.Unit failed"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -15,15 +78,6 @@
       "title": "Release",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154",
       "error": "Installer publish failed"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 04:11 UTC",
-      "title": "Ship Frank Moat as a Windows desktop app only.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477257368",
-      "error": "AppsManifest.Unit failed"
     },
     {
       "repo": "novolis-avalonia",
@@ -51,15 +105,6 @@
       "title": "Drop redundant Microsoft.Extensions package references.",
       "url": "https://github.com/Novolis-Platform/novolis-messaging/actions/runs/47477049497",
       "error": "Process completed with exit code 128."
-    },
-    {
-      "repo": "novolis-analyzers",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 04:04 UTC",
-      "title": "Warn when a LibraryReference train is longer than six hops.",
-      "url": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47476675318",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-mobile-experience",
@@ -349,13 +394,13 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.44",
+      "gprVersion": "2027.0.1.45",
       "nugetVersion": "2027.0.1.44",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47470495923",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47484363794",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47359492181"
     },
@@ -368,7 +413,7 @@
       "releasePublished": "2026-12-04 22:40 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-analyzers/releases/tag/v2027.0.1",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47476675318",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47484368334",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47440290397"
     },
@@ -381,20 +426,20 @@
       "releasePublished": "2026-12-05 04:26 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.107",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477257368",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47484371585",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154"
     },
     {
       "name": "novolis-aspire",
       "packageCount": 1,
-      "gprVersion": "2027.0.1.33",
+      "gprVersion": "2027.0.1.34",
       "nugetVersion": "2027.0.1.33",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-aspire/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47440139469",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47484374881",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47359367878"
     },
@@ -453,7 +498,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 10,
-      "gprVersion": "2027.0.1.63",
+      "gprVersion": "2027.0.1.64",
       "nugetVersion": "2027.0.1.63",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -479,20 +524,20 @@
     {
       "name": "novolis-civics",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.30",
+      "gprVersion": "2027.0.1.31",
       "nugetVersion": "2027.0.1.30",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-civics/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47441479029",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47484391830",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47359338707"
     },
     {
       "name": "novolis-codegen",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.56",
+      "gprVersion": "2027.0.1.57",
       "nugetVersion": "2027.0.1.56",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -523,8 +568,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47477027069",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47484399425",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -536,8 +581,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-economy/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47440171572",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47484403119",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47359314600"
     },
@@ -562,8 +607,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47442301119",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47484407716",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-geopolitics/actions/runs/47359555197"
     },
@@ -583,7 +628,7 @@
     {
       "name": "novolis-http",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.10",
+      "gprVersion": "2027.0.1.11",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -596,13 +641,13 @@
     {
       "name": "novolis-inference",
       "packageCount": 7,
-      "gprVersion": "2027.0.1.9",
+      "gprVersion": "2027.0.1.10",
       "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-inference/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47440187864",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47484413966",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-inference/actions/runs/47359404724"
     },
@@ -635,7 +680,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.87",
+      "gprVersion": "2027.0.1.88",
       "nugetVersion": "2027.0.1.87",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -661,7 +706,7 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.9",
+      "gprVersion": "2027.0.1.10",
       "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -674,7 +719,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.44",
+      "gprVersion": "2027.0.1.45",
       "nugetVersion": "2027.0.1.44",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -687,7 +732,7 @@
     {
       "name": "novolis-machinelearning",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.49",
+      "gprVersion": "2027.0.1.50",
       "nugetVersion": "2027.0.1.49",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
@@ -804,7 +849,7 @@
     {
       "name": "novolis-msbuild",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.26",
+      "gprVersion": "2027.0.1.27",
       "nugetVersion": "2027.0.1.26",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -830,7 +875,7 @@
     {
       "name": "novolis-pdf",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.29",
+      "gprVersion": "2027.0.1.30",
       "nugetVersion": "2027.0.1.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -848,8 +893,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-physics/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47441511261",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47484440669",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-physics/actions/runs/47359285803"
     },
@@ -895,7 +940,7 @@
     {
       "name": "novolis-scheduling",
       "packageCount": 2,
-      "gprVersion": "2027.0.1.16",
+      "gprVersion": "2027.0.1.17",
       "nugetVersion": "2027.0.1.16",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -908,7 +953,7 @@
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.9",
+      "gprVersion": "2027.0.1.10",
       "nugetVersion": "2027.0.1.9",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -921,7 +966,7 @@
     {
       "name": "novolis-security",
       "packageCount": 27,
-      "gprVersion": "2027.0.1.71",
+      "gprVersion": "2027.0.1.72",
       "nugetVersion": "2027.0.1.71",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -986,7 +1031,7 @@
     {
       "name": "novolis-storage",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.64",
+      "gprVersion": "2027.0.1.65",
       "nugetVersion": "2027.0.1.64",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1108,15 +1153,15 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47469623054",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47484465193",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
     {
       "name": "novolis-windows",
       "packageCount": 6,
-      "gprVersion": "2027.0.1.24",
+      "gprVersion": "2027.0.1.25",
       "nugetVersion": "2027.0.1.24",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -1168,7 +1213,7 @@
     {
       "name": "novolis-workspaces",
       "packageCount": 25,
-      "gprVersion": "2027.0.1.56",
+      "gprVersion": "2027.0.1.57",
       "nugetVersion": "2027.0.1.56",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
