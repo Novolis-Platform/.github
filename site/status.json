@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05 14:51 UTC",
+  "generatedAt": "2026-12-06 15:35 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 55,
   "packageCount": 573,
-  "failedCount": 6,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,6 +15,15 @@
       "title": "Keep the Books Writer work board aligned with the issue store.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47532210054",
       "error": "AppsManifest.Unit failed"
+    },
+    {
+      "repo": "novolis-audio",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-05 14:44 UTC",
+      "title": "Move WAV format-chunk parsing into its own type.",
+      "url": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47532214076",
+      "error": "Process completed with exit code 1."
     },
     {
       "repo": "novolis-markup",
@@ -406,12 +415,12 @@
       "name": "novolis-audio",
       "packageCount": 47,
       "gprVersion": "2027.0.1.115",
-      "nugetVersion": "2027.0.1.114",
+      "nugetVersion": "2027.0.1.115",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-audio/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47521658028",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47532214076",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47359486092"
     },
@@ -419,7 +428,7 @@
       "name": "novolis-avalonia",
       "packageCount": 46,
       "gprVersion": "2027.0.1.287",
-      "nugetVersion": "2027.0.1.278",
+      "nugetVersion": "2027.0.1.287",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
@@ -457,7 +466,7 @@
     {
       "name": "novolis-chat",
       "packageCount": 4,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.20",
       "nugetVersion": "2027.0.1.20",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -613,7 +622,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.7",
       "nugetVersion": "2027.0.1.7",
       "releaseTag": "",
       "releasePublished": "",
