@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07 10:55 UTC",
+  "generatedAt": "2026-12-07 17:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-07 10:01 UTC",
-      "title": "Stage the Books Writer work board and keep linked issues beside the e\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47795867292",
+      "when": "2026-12-07 17:55 UTC",
+      "title": "Give Books Mobile the work board and a chapter layout that keeps the \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47884522289",
       "error": "AppsManifest.Unit failed"
     },
     {
@@ -349,13 +349,13 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.46",
+      "gprVersion": "2027.0.1.47",
       "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47521645552",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47884516361",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47359492181"
     },
@@ -381,7 +381,7 @@
       "releasePublished": "2026-12-05 04:26 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.107",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47795867292",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47884522289",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154"
     },
@@ -635,7 +635,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.91",
+      "gprVersion": "2027.0.1.92",
       "nugetVersion": "2027.0.1.91",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -674,7 +674,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.46",
+      "gprVersion": "2027.0.1.47",
       "nugetVersion": "2027.0.1.46",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -700,8 +700,8 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.62",
-      "nugetVersion": "2027.0.1.61",
+      "gprVersion": "2027.0.1.63",
+      "nugetVersion": "2027.0.1.62",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1168,7 +1168,7 @@
     {
       "name": "novolis-workspaces",
       "packageCount": 25,
-      "gprVersion": "2027.0.1.61",
+      "gprVersion": "2027.0.1.62",
       "nugetVersion": "2027.0.1.61",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
