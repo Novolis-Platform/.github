@@ -1,20 +1,38 @@
 {
-  "generatedAt": "2026-12-06 15:35 UTC",
+  "generatedAt": "2026-12-07 10:04 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 54,
   "packageCount": 573,
-  "failedCount": 7,
+  "failedCount": 8,
   "releasedRepoCount": 1,
   "failures": [
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-05 14:44 UTC",
-      "title": "Keep the Books Writer work board aligned with the issue store.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47532210054",
+      "when": "2026-12-07 10:01 UTC",
+      "title": "Stage the Books Writer work board and keep linked issues beside the e\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47795867292",
       "error": "AppsManifest.Unit failed"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-07 10:01 UTC",
+      "title": "Group the work board by stage and surface Markdown preview link clicks.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47795866061",
+      "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-markup",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-07 10:01 UTC",
+      "title": "Apply paragraph and heading spacing when mapping Markdown to paged se\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47795866718",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-audio",
@@ -24,15 +42,6 @@
       "title": "Move WAV format-chunk parsing into its own type.",
       "url": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47532214076",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-markup",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 14:44 UTC",
-      "title": "Fold HTML markup factories back into one type.",
-      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47532214708",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-workflow-engine",
@@ -381,7 +390,7 @@
       "releasePublished": "2026-12-05 04:26 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.107",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47532210054",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47795867292",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154"
     },
@@ -432,8 +441,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47532209990",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47795866061",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -700,7 +709,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.60",
+      "gprVersion": "2027.0.1.61",
       "nugetVersion": "2027.0.1.60",
       "releaseTag": "",
       "releasePublished": "",
@@ -732,7 +741,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47532214708",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47795866718",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
@@ -1038,13 +1047,13 @@
     {
       "name": "novolis-time",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.22",
+      "gprVersion": "2027.0.1.23",
       "nugetVersion": "2027.0.1.22",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-time/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47441535419",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47795867743",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47359344549"
     },
@@ -1168,7 +1177,7 @@
     {
       "name": "novolis-workspaces",
       "packageCount": 25,
-      "gprVersion": "2027.0.1.60",
+      "gprVersion": "2027.0.1.61",
       "nugetVersion": "2027.0.1.60",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
