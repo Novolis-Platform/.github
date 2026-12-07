@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07 10:05 UTC",
+  "generatedAt": "2026-12-07 10:07 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 54,
+  "mergeSuccesses": 55,
   "packageCount": 573,
-  "failedCount": 8,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -24,15 +24,6 @@
       "title": "Group the work board by stage and surface Markdown preview link clicks.",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47795866061",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-markup",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-07 10:01 UTC",
-      "title": "Apply paragraph and heading spacing when mapping Markdown to paged se\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47795866718",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-audio",
@@ -740,8 +731,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47795866718",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47796348225",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
