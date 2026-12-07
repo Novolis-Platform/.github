@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07 17:59 UTC",
+  "generatedAt": "2026-12-07 18:01 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 573,
-  "failedCount": 7,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,15 +15,6 @@
       "title": "Give Books Mobile the work board and a chapter layout that keeps the \u2026",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47884522289",
       "error": "AppsManifest.Unit failed"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-07 10:01 UTC",
-      "title": "Group the work board by stage and surface Markdown preview link clicks.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47795866061",
-      "error": "Process completed with exit code 1."
     },
     {
       "repo": "novolis-audio",
@@ -350,7 +341,7 @@
       "name": "novolis-agent",
       "packageCount": 3,
       "gprVersion": "2027.0.1.47",
-      "nugetVersion": "2027.0.1.46",
+      "nugetVersion": "2027.0.1.47",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
@@ -432,8 +423,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47795866061",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47884503310",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -636,7 +627,7 @@
       "name": "novolis-io",
       "packageCount": 17,
       "gprVersion": "2027.0.1.92",
-      "nugetVersion": "2027.0.1.91",
+      "nugetVersion": "2027.0.1.92",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
