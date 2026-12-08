@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 22:10 UTC",
+  "generatedAt": "2026-12-08 22:12 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -418,7 +418,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.289",
+      "gprVersion": "2027.0.1.290",
       "nugetVersion": "2027.0.1.289",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -697,7 +697,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48071446618",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48172900451",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
