@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-09 00:43 UTC",
+  "generatedAt": "2026-12-09 00:55 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 573,
-  "failedCount": 7,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-manuscript",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-09 00:39 UTC",
-      "title": "Fill the print info box from chapter frontmatter.",
-      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48197911095",
-      "error": "Process completed with exit code 2."
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -705,8 +696,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48197911095",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48199862429",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -727,7 +718,7 @@
       "name": "novolis-markup",
       "packageCount": 11,
       "gprVersion": "2027.0.1.86",
-      "nugetVersion": "2027.0.1.85",
+      "nugetVersion": "2027.0.1.86",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
