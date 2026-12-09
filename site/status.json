@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 15:00 UTC",
+  "generatedAt": "2026-12-09 15:32 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-08 22:08 UTC",
-      "title": "Add chapter numbering and journey chart features to Books Writer Studio",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48172984972",
+      "when": "2026-12-09 15:29 UTC",
+      "title": "Point Books UX capture at the live manuscript checkout.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48336918219",
       "error": "AppsManifest.Unit failed"
     },
     {
@@ -372,7 +372,7 @@
       "releasePublished": "2026-12-05 04:26 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.107",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48172984972",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48336918219",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/47477994154"
     },
@@ -510,7 +510,7 @@
       "name": "novolis-documents",
       "packageCount": 3,
       "gprVersion": "2027.0.1.63",
-      "nugetVersion": "2027.0.1.58",
+      "nugetVersion": "2027.0.1.63",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
