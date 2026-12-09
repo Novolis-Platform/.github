@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 18:13 UTC",
+  "generatedAt": "2026-12-09 18:32 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -510,7 +510,7 @@
       "name": "novolis-documents",
       "packageCount": 3,
       "gprVersion": "2027.0.1.65",
-      "nugetVersion": "2027.0.1.64",
+      "nugetVersion": "2027.0.1.65",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
@@ -697,7 +697,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48360874631",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48374346631",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
