@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08 23:21 UTC",
+  "generatedAt": "2026-12-09 00:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -8,13 +8,13 @@
   "releasedRepoCount": 1,
   "failures": [
     {
-      "repo": "novolis-tools",
+      "repo": "novolis-manuscript",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-08 23:14 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/48184746108",
-      "error": "Token exchange failed (HTTP 401) at https://www.nuget.org/api/v2/token. Make sure you are using the username of the policy creator, not the policy owner: Workflow mismatch for poli\u2026"
+      "when": "2026-12-09 00:39 UTC",
+      "title": "Fill the print info box from chapter frontmatter.",
+      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48197911095",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-apps",
@@ -623,7 +623,7 @@
       "name": "novolis-install",
       "packageCount": 1,
       "gprVersion": "2027.0.2.125",
-      "nugetVersion": "2027.0.1.7",
+      "nugetVersion": "2027.0.2.125",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -701,12 +701,12 @@
       "name": "novolis-manuscript",
       "packageCount": 11,
       "gprVersion": "2027.0.2.125",
-      "nugetVersion": "2027.0.1.66",
+      "nugetVersion": "2027.0.2.125",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48172900451",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48197911095",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -726,13 +726,13 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.85",
+      "gprVersion": "2027.0.1.86",
       "nugetVersion": "2027.0.1.85",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47796348225",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/48197911702",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
@@ -1052,14 +1052,14 @@
       "name": "novolis-tools",
       "packageCount": 31,
       "gprVersion": "2027.0.2.125",
-      "nugetVersion": "2027.0.1.7",
+      "nugetVersion": "2027.0.2.125",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/48184746108",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/48190189882",
       "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/48184296294"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/48190253474"
     },
     {
       "name": "novolis-transports",
