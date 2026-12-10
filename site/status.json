@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09 20:46 UTC",
+  "generatedAt": "2026-12-10 21:47 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -645,7 +645,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/47521708651",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/48654723587",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -925,13 +925,13 @@
     {
       "name": "novolis-ship",
       "packageCount": 6,
-      "gprVersion": "2027.0.1.35",
+      "gprVersion": "2027.0.1.36",
       "nugetVersion": "2027.0.1.35",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-ship/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/47521757099",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/48654677793",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/47359545535"
     },
