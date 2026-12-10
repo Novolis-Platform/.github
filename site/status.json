@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10 21:47 UTC",
+  "generatedAt": "2026-12-10 22:31 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -926,7 +926,7 @@
       "name": "novolis-ship",
       "packageCount": 6,
       "gprVersion": "2027.0.1.36",
-      "nugetVersion": "2027.0.1.35",
+      "nugetVersion": "2027.0.1.36",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-ship/releases/tag/v2027.0.0",
