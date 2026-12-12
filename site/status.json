@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11 23:21 UTC",
+  "generatedAt": "2026-12-12 21:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -9,21 +9,21 @@
   "failures": [
     {
       "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-12 21:42 UTC",
+      "title": "Add expanded stellar cartography workspace",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49029898045",
+      "error": "AppsManifest.Unit failed"
+    },
+    {
+      "repo": "novolis-apps",
       "workflow": "release.yml",
       "conclusion": "failure",
       "when": "2026-12-09 20:26 UTC",
       "title": "Release",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789",
       "error": ""
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-09 15:29 UTC",
-      "title": "Point Books UX capture at the live manuscript checkout.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48336918219",
-      "error": "AppsManifest.Unit failed"
     },
     {
       "repo": "novolis-audio",
@@ -372,7 +372,7 @@
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48336918219",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49029898045",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
@@ -645,7 +645,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/48654723587",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/49011037239",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
