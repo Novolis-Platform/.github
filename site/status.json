@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-12 21:46 UTC",
+  "generatedAt": "2026-12-12 21:54 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 57,
   "packageCount": 573,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-12 21:42 UTC",
-      "title": "Add expanded stellar cartography workspace",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49029898045",
-      "error": "AppsManifest.Unit failed"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -371,8 +362,8 @@
       "releaseTag": "v2027.0.1.108",
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49029898045",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49030876106",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
@@ -393,7 +384,7 @@
       "name": "novolis-astro",
       "packageCount": 7,
       "gprVersion": "2027.0.1.32",
-      "nugetVersion": "2027.0.1.31",
+      "nugetVersion": "2027.0.1.32",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-astro/releases/tag/v2027.0.0",
