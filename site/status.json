@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12 21:54 UTC",
+  "generatedAt": "2026-12-12 22:46 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -363,7 +363,7 @@
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49030876106",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49035699469",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
@@ -409,13 +409,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.290",
+      "gprVersion": "2027.0.1.291",
       "nugetVersion": "2027.0.1.290",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/48172858442",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/49034794128",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
