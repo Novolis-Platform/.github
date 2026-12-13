@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 16:20 UTC",
+  "generatedAt": "2026-12-13 16:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-13 16:18 UTC",
-      "title": "Let Universe orbit the chart, select several stars, and import fictio\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133191359",
+      "when": "2026-12-13 16:24 UTC",
+      "title": "Give Universe a perspective camera, an isometric view, and insets for\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133796667",
       "error": "AppsManifest.Unit failed"
     },
     {
@@ -372,7 +372,7 @@
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133191359",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133796667",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
