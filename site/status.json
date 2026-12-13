@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-12 22:46 UTC",
+  "generatedAt": "2026-12-13 16:06 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 573,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-13 16:03 UTC",
+      "title": "Add the Universe app so stellar decisions can be saved locally and sy\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49131612299",
+      "error": "AppsManifest.Unit failed"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -362,8 +371,8 @@
       "releaseTag": "v2027.0.1.108",
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49035699469",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49131612299",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
@@ -410,7 +419,7 @@
       "name": "novolis-avalonia",
       "packageCount": 46,
       "gprVersion": "2027.0.1.291",
-      "nugetVersion": "2027.0.1.290",
+      "nugetVersion": "2027.0.1.291",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
