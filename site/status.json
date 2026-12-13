@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13 23:12 UTC",
+  "generatedAt": "2026-12-13 23:52 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -10,11 +10,11 @@
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
-      "conclusion": "failure",
-      "when": "2026-12-13 22:50 UTC",
+      "conclusion": "cancelled",
+      "when": "2026-12-13 23:44 UTC",
       "title": "Release",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49174919966",
-      "error": ""
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49180516971",
+      "error": "The run was canceled by @frankhaugen."
     },
     {
       "repo": "novolis-audio",
@@ -360,8 +360,8 @@
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.110",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49176676983",
-      "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49174919966"
+      "releaseConclusion": "cancelled",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49180516971"
     },
     {
       "name": "novolis-aspire",
