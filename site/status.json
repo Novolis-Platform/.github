@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-13 16:26 UTC",
+  "generatedAt": "2026-12-13 19:21 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 58,
   "packageCount": 573,
-  "failedCount": 6,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-13 16:24 UTC",
-      "title": "Give Universe a perspective camera, an isometric view, and insets for\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133796667",
-      "error": "AppsManifest.Unit failed"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -51,15 +42,6 @@
       "title": "Split slate desktop options and the experience view into smaller help\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47521730093",
       "error": "Unable to optimize assemblies for performance: a valid runtime package was not found. Either set the PublishReadyToRun property to false, or use a supported runtime identifier when\u2026"
-    },
-    {
-      "repo": "novolis-analyzers",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 05:32 UTC",
-      "title": "Add a 50-point readability cost for members of a partial type.",
-      "url": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47484368334",
-      "error": "Process completed with exit code 2."
     }
   ],
   "releases": [
@@ -358,8 +340,8 @@
       "releaseTag": "v2027.0.1",
       "releasePublished": "2026-12-04 22:40 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-analyzers/releases/tag/v2027.0.1",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47484368334",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/49152467801",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-analyzers/actions/runs/47440290397"
     },
@@ -371,8 +353,8 @@
       "releaseTag": "v2027.0.1.108",
       "releasePublished": "2026-12-09 20:33 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.108",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49133796667",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49152464740",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/48397626789"
     },
@@ -509,13 +491,13 @@
     {
       "name": "novolis-documents",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.65",
-      "nugetVersion": "2027.0.1.65",
+      "gprVersion": "2027.0.1.66",
+      "nugetVersion": "2027.0.1.66",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/48370493445",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/49134452440",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -697,7 +679,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48374346631",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/49134452732",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -717,13 +699,13 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.87",
-      "nugetVersion": "2027.0.1.87",
+      "gprVersion": "2027.0.1.88",
+      "nugetVersion": "2027.0.1.88",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/48356103057",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/49134452808",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
