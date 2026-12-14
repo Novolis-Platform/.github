@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-14 01:10 UTC",
+  "generatedAt": "2026-12-14 18:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 57,
   "packageCount": 573,
-  "failedCount": 3,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-14 18:55 UTC",
+      "title": "Add Android play and opening haul strategy to Sins",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49366156595",
+      "error": "AppsManifest.Unit failed"
+    },
     {
       "repo": "novolis-audio",
       "workflow": "merge.yml",
@@ -369,8 +378,8 @@
       "releaseTag": "v2027.0.1.112",
       "releasePublished": "2026-12-14 01:08 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.112",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49188177594",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49366156595",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49188194323"
     },
