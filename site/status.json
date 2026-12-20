@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20 18:39 UTC",
+  "generatedAt": "2026-12-20 18:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -704,7 +704,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50660162107",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50664120661",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -730,7 +730,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50501648750",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50664120587",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
