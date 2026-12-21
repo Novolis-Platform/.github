@@ -1,30 +1,12 @@
 {
-  "generatedAt": "2026-12-20 18:59 UTC",
+  "generatedAt": "2026-12-21 11:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 57,
   "packageCount": 573,
-  "failedCount": 6,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-manuscript",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-20 18:54 UTC",
-      "title": "Compile reference outlines from folders and article titles only.",
-      "url": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50666069258",
-      "error": "The best overload for \u0027MarkdownHeader\u0027 does not have a parameter named \u0027includeInOutline\u0027"
-    },
-    {
-      "repo": "novolis-markup",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-20 18:54 UTC",
-      "title": "Keep print lists on line spacing and flatten list and table markup.",
-      "url": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50666069612",
-      "error": "\u0027HeadingBlock\u0027 does not contain a definition for \u0027InOutline\u0027"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -535,7 +517,7 @@
       "name": "novolis-documents",
       "packageCount": 3,
       "gprVersion": "2027.0.1.69",
-      "nugetVersion": "2027.0.1.68",
+      "nugetVersion": "2027.0.1.69",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
@@ -670,7 +652,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50657975801",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50787929354",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -721,8 +703,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50666069258",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50788556979",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -742,13 +724,13 @@
     {
       "name": "novolis-markup",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.91",
-      "nugetVersion": "2027.0.1.91",
+      "gprVersion": "2027.0.1.93",
+      "nugetVersion": "2027.0.1.93",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50666069612",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50667411125",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
