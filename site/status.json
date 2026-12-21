@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-21 13:58 UTC",
+  "generatedAt": "2026-12-21 14:16 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 573,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-21 14:12 UTC",
+      "title": "Blink F_K16 SOS with AlwaysOn blue and red pulses and Morse timing.",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50819303218",
+      "error": "\u0027KeytronLegacySession\u0027 does not contain a definition for \u0027SelectCurrentLedEffect\u0027 and no accessible extension method \u0027SelectCurrentLedEffect\u0027 accepting a first argument of type \u0027Ke\u2026"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -642,13 +651,13 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.95",
-      "nugetVersion": "2027.0.1.94",
+      "gprVersion": "2027.0.1.96",
+      "nugetVersion": "2027.0.1.95",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/50815858324",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/50819296760",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -660,8 +669,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50815865685",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50819303218",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
