@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-21 15:00 UTC",
+  "generatedAt": "2026-12-21 18:49 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
-  "packageCount": 573,
-  "failedCount": 6,
+  "mergeSuccesses": 57,
+  "packageCount": 574,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-21 14:44 UTC",
-      "title": "Blink F_K16 SOS with solid AlwaysOn colors, Off gaps, and a restore t\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50825438103",
-      "error": "\u0027KeytronLegacyLedEffect\u0027 does not contain a definition for \u0027MaxBrightness\u0027"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -468,14 +459,14 @@
     },
     {
       "name": "novolis-cad",
-      "packageCount": 10,
-      "gprVersion": "2027.0.1.66",
+      "packageCount": 11,
+      "gprVersion": "2027.0.1.67",
       "nugetVersion": "2027.0.1.66",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47532210147",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/50872712602",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -669,8 +660,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50825438103",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50842723842",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
