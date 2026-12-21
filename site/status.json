@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 14:49 UTC",
+  "generatedAt": "2026-12-21 15:00 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -652,7 +652,7 @@
       "name": "novolis-io",
       "packageCount": 17,
       "gprVersion": "2027.0.1.97",
-      "nugetVersion": "2027.0.1.96",
+      "nugetVersion": "2027.0.1.97",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
