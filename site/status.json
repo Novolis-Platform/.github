@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 12:23 UTC",
+  "generatedAt": "2026-12-21 12:25 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-21 12:18 UTC",
-      "title": "Open the Earth Fleet battlecruiser page from Buchanan bridge chapters.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50798981107",
-      "error": "verify-apps-manifest.ps1 failed"
+      "when": "2026-12-21 12:22 UTC",
+      "title": "Treat src/Shared as a linked source tree, not a shipped app.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799639140",
+      "error": "AppsManifest.Unit failed"
     },
     {
       "repo": "novolis-audio",
@@ -379,7 +379,7 @@
       "releasePublished": "2026-12-14 01:08 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.112",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50798981107",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799639140",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49188194323"
     },
