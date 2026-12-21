@@ -1,28 +1,19 @@
 {
-  "generatedAt": "2026-12-21 13:16 UTC",
+  "generatedAt": "2026-12-21 13:34 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 57,
   "packageCount": 573,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-21 12:44 UTC",
-      "title": "Turn MacroPadLab into a FeiMa F_K16 configurator with LED map and mac\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50803469225",
-      "error": "The type or namespace name \u0027KeytronLegacyMacroTable\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-21 12:22 UTC",
-      "title": "Treat src/Shared as a linked source tree, not a shipped app.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799639140",
+      "when": "2026-12-21 13:31 UTC",
+      "title": "Retire legacy Calypso Studio samples and point simulation users to Books",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50811758829",
       "error": "AppsManifest.Unit failed"
     },
     {
@@ -397,7 +388,7 @@
       "releasePublished": "2026-12-21 12:34 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.113",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799639140",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50811758829",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799650045"
     },
@@ -652,7 +643,7 @@
       "name": "novolis-io",
       "packageCount": 17,
       "gprVersion": "2027.0.1.94",
-      "nugetVersion": "2027.0.1.93",
+      "nugetVersion": "2027.0.1.94",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
@@ -669,8 +660,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50803469225",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50808460598",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
