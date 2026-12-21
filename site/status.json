@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 11:43 UTC",
+  "generatedAt": "2026-12-21 12:21 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-21 11:39 UTC",
-      "title": "Group Books Writer Studio places by ship, station, world, or site.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50792409285",
+      "when": "2026-12-21 12:18 UTC",
+      "title": "Open the Earth Fleet battlecruiser page from Buchanan bridge chapters.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50798981107",
       "error": "verify-apps-manifest.ps1 failed"
     },
     {
@@ -379,7 +379,7 @@
       "releasePublished": "2026-12-14 01:08 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.112",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50792409285",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50798981107",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/49188194323"
     },
@@ -652,7 +652,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50791763083",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50798880380",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -704,7 +704,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50792385968",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50798981687",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
