@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 14:16 UTC",
+  "generatedAt": "2026-12-21 14:49 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,10 +11,10 @@
       "repo": "novolis-lab",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-21 14:12 UTC",
-      "title": "Blink F_K16 SOS with AlwaysOn blue and red pulses and Morse timing.",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50819303218",
-      "error": "\u0027KeytronLegacySession\u0027 does not contain a definition for \u0027SelectCurrentLedEffect\u0027 and no accessible extension method \u0027SelectCurrentLedEffect\u0027 accepting a first argument of type \u0027Ke\u2026"
+      "when": "2026-12-21 14:44 UTC",
+      "title": "Blink F_K16 SOS with solid AlwaysOn colors, Off gaps, and a restore t\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50825438103",
+      "error": "\u0027KeytronLegacyLedEffect\u0027 does not contain a definition for \u0027MaxBrightness\u0027"
     },
     {
       "repo": "novolis-apps",
@@ -651,13 +651,13 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.96",
-      "nugetVersion": "2027.0.1.95",
+      "gprVersion": "2027.0.1.97",
+      "nugetVersion": "2027.0.1.96",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/50819296760",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/50825428024",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -670,7 +670,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50819303218",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50825438103",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
