@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22 03:08 UTC",
+  "generatedAt": "2026-12-22 03:10 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 575,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,6 +15,15 @@
       "title": "Add Sins mobile navigation, neighborhood routes, and tramp contracts.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50959914093",
       "error": "verify-apps-manifest.ps1 failed"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 03:05 UTC",
+      "title": "Make the Markdown preview follow the system light and dark theme.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/50959888711",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-apps",
@@ -439,8 +448,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/50657970923",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/50959888711",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
