@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-22 16:39 UTC",
+  "generatedAt": "2026-12-22 16:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 55,
   "packageCount": 576,
-  "failedCount": 5,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -33,15 +33,6 @@
       "title": "Disable ReadyToRun for the Android shell publish.",
       "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/51067808729",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "release.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 03:15 UTC",
-      "title": "Release",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813",
-      "error": "Signing secrets for SINS_ANDROID are not set"
     },
     {
       "repo": "novolis-audio",
@@ -454,8 +445,8 @@
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50972507482",
-      "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
+      "releaseConclusion": "",
+      "releaseRunUrl": ""
     },
     {
       "name": "novolis-aspire",
@@ -465,8 +456,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-aspire/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47484374881",
+      "mergeConclusion": "",
+      "mergeUrl": "",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47359367878"
     },
@@ -531,7 +522,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51111042918",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51111578499",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1076,8 +1067,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-template-dotnet/actions/runs/47336814722",
+      "mergeConclusion": "",
+      "mergeUrl": "",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1156,8 +1147,8 @@
       "releaseUrl": "",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47484461558",
-      "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/39344393795"
+      "releaseConclusion": "",
+      "releaseRunUrl": ""
     },
     {
       "name": "novolis-video",
