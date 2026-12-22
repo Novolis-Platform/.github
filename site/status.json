@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 12:56 UTC",
+  "generatedAt": "2026-12-22 13:02 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -522,7 +522,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51062255170",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51063554598",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
