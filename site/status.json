@@ -1,20 +1,38 @@
 {
-  "generatedAt": "2026-12-22 17:56 UTC",
+  "generatedAt": "2026-12-22 22:59 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 55,
   "packageCount": 576,
-  "failedCount": 5,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 22:55 UTC",
+      "title": "Add CadStudio mannequin sit and stand tools.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51191678790",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 22:55 UTC",
+      "title": "Expose CAD mannequin insert, pose, and rig actions in Avalonia.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51191679682",
+      "error": "The type or namespace name \u0027CadMannequinPose\u0027 could not be found (are you missing a using directive or an assembly reference?)"
+    },
     {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-22 17:50 UTC",
-      "title": "Cover the CLI hole plate loop through validate, export, and a second \u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128098774",
-      "error": "Process completed with exit code 2."
+      "when": "2026-12-22 22:55 UTC",
+      "title": "Add CLI mannequin and pose commands with human joint clamps.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51191678490",
+      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027Rig\u0027 and no accessible extension method \u0027Rig\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (are you missing a usin\u2026"
     },
     {
       "repo": "novolis-ship",
@@ -452,8 +470,8 @@
       "releaseTag": "v2027.0.1.114",
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51128116978",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51191678790",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -504,8 +522,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51128108873",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51191679682",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -525,13 +543,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.87",
-      "nugetVersion": "2027.0.1.86",
+      "gprVersion": "2027.0.1.88",
+      "nugetVersion": "2027.0.1.87",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51128092899",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51191678999",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1129,9 +1147,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128098774",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51191678490",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128559556"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51192060652"
     },
     {
       "name": "novolis-transports",
