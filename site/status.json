@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 16:27 UTC",
+  "generatedAt": "2026-12-22 16:37 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-22 15:51 UTC",
-      "title": "Let novolis-cad import and convert OBJ, STEP, and DXF through cadjson.",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101172315",
-      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027ExportStep\u0027 and no accessible extension method \u0027ExportStep\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (are you \u2026"
+      "when": "2026-12-22 16:34 UTC",
+      "title": "Add novolis-cad measure, material, and BOM export commands.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111052591",
+      "error": "The type or namespace name \u0027CadMaterials\u0027 does not exist in the namespace \u0027Novolis.Cad.Primitives\u0027 (are you missing an assembly reference?)"
     },
     {
       "repo": "novolis-ship",
@@ -525,13 +525,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.82",
+      "gprVersion": "2027.0.1.83",
       "nugetVersion": "2027.0.1.81",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51108722130",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51111042918",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1129,9 +1129,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101172315",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111052591",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101620918"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111541676"
     },
     {
       "name": "novolis-transports",
