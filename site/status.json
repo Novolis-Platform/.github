@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 13:23 UTC",
+  "generatedAt": "2026-12-22 13:24 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 59,
@@ -442,7 +442,7 @@
     {
       "name": "novolis-aspire",
       "packageCount": 1,
-      "gprVersion": "2027.0.1.34",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.34",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -481,7 +481,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.295",
+      "gprVersion": "2027.0.1.296",
       "nugetVersion": "2027.0.1.295",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -695,7 +695,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-io/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/50825428024",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/51067810384",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-io/actions/runs/47359438912"
     },
@@ -981,7 +981,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-security/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-security/actions/runs/47484451452",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-security/actions/runs/51067810633",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-security/actions/runs/47359452139"
     },
@@ -1046,7 +1046,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-storage/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47484455197",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/51067811816",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-storage/actions/runs/47359442734"
     },
@@ -1105,7 +1105,7 @@
     {
       "name": "novolis-tools",
       "packageCount": 32,
-      "gprVersion": "2027.0.2.133",
+      "gprVersion": "2027.0.2.134",
       "nugetVersion": "2027.0.2.133",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
