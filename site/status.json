@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21 21:11 UTC",
+  "generatedAt": "2026-12-22 01:10 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -460,13 +460,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.68",
+      "gprVersion": "2027.0.1.69",
       "nugetVersion": "2027.0.1.68",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/50896440735",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/50941493519",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -630,7 +630,7 @@
       "name": "novolis-install",
       "packageCount": 1,
       "gprVersion": "2027.0.2.132",
-      "nugetVersion": "2027.0.2.131",
+      "nugetVersion": "2027.0.2.132",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -661,7 +661,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50874934025",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/50936368916",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -708,7 +708,7 @@
       "name": "novolis-manuscript",
       "packageCount": 11,
       "gprVersion": "2027.0.2.132",
-      "nugetVersion": "2027.0.2.131",
+      "nugetVersion": "2027.0.2.132",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1059,14 +1059,14 @@
       "name": "novolis-tools",
       "packageCount": 32,
       "gprVersion": "2027.0.2.132",
-      "nugetVersion": "2027.0.2.131",
+      "nugetVersion": "2027.0.2.132",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/50898637060",
       "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/50875036329"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/50899667711"
     },
     {
       "name": "novolis-transports",
