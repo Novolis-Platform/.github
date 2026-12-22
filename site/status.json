@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-22 13:02 UTC",
+  "generatedAt": "2026-12-22 13:23 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 59,
   "packageCount": 575,
-  "failedCount": 4,
+  "failedCount": 3,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-mobile-experience",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 13:20 UTC",
+      "title": "Disable ReadyToRun for the Android shell publish.",
+      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/51067808729",
+      "error": "Process completed with exit code 1."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -24,24 +33,6 @@
       "title": "Move WAV format-chunk parsing into its own type.",
       "url": "https://github.com/Novolis-Platform/novolis-audio/actions/runs/47532214076",
       "error": "Process completed with exit code 1."
-    },
-    {
-      "repo": "novolis-workflow-engine",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 12:50 UTC",
-      "title": "Split workflow graph layout and analysis into smaller passes.",
-      "url": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47521778486",
-      "error": "Process completed with exit code 2."
-    },
-    {
-      "repo": "novolis-mobile-experience",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-05 12:49 UTC",
-      "title": "Split slate desktop options and the experience view into smaller help\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47521730093",
-      "error": "Unable to optimize assemblies for performance: a valid runtime package was not found. Either set the PublishReadyToRun property to false, or use a supported runtime identifier when\u2026"
     }
   ],
   "releases": [
@@ -517,7 +508,7 @@
       "name": "novolis-cad",
       "packageCount": 11,
       "gprVersion": "2027.0.1.77",
-      "nugetVersion": "2027.0.1.76",
+      "nugetVersion": "2027.0.1.77",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -698,7 +689,7 @@
     {
       "name": "novolis-io",
       "packageCount": 17,
-      "gprVersion": "2027.0.1.97",
+      "gprVersion": "2027.0.1.98",
       "nugetVersion": "2027.0.1.97",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -847,7 +838,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/47521730093",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/51067808729",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -984,7 +975,7 @@
     {
       "name": "novolis-security",
       "packageCount": 27,
-      "gprVersion": "2027.0.1.72",
+      "gprVersion": "2027.0.1.73",
       "nugetVersion": "2027.0.1.72",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1049,7 +1040,7 @@
     {
       "name": "novolis-storage",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.65",
+      "gprVersion": "2027.0.1.66",
       "nugetVersion": "2027.0.1.65",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1101,13 +1092,13 @@
     {
       "name": "novolis-time",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.23",
+      "gprVersion": "2027.0.1.24",
       "nugetVersion": "2027.0.1.23",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-time/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47795867743",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/51067810344",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-time/actions/runs/47359344549"
     },
@@ -1205,13 +1196,13 @@
     {
       "name": "novolis-workflow-engine",
       "packageCount": 13,
-      "gprVersion": "2027.0.1.29",
+      "gprVersion": "2027.0.1.31",
       "nugetVersion": "2027.0.1.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:58 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-workflow-engine/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/47521778486",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-workflow-engine/actions/runs/51067807918",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
