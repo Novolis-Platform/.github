@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 15:54 UTC",
+  "generatedAt": "2026-12-22 15:56 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -668,7 +668,7 @@
     {
       "name": "novolis-inference",
       "packageCount": 7,
-      "gprVersion": "2027.0.1.10",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -733,7 +733,7 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.10",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -785,7 +785,7 @@
     {
       "name": "novolis-mapping",
       "packageCount": 1,
-      "gprVersion": "2027.0.1.15",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.15",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -863,7 +863,7 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.27",
+      "gprVersion": "2026.1.1.12",
       "nugetVersion": "2027.0.1.27",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -980,7 +980,7 @@
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.10",
+      "gprVersion": "",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
