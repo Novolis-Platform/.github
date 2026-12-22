@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22 16:41 UTC",
+  "generatedAt": "2026-12-22 17:54 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 57,
   "packageCount": 576,
-  "failedCount": 4,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
     {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-22 16:34 UTC",
-      "title": "Add novolis-cad measure, material, and BOM export commands.",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111052591",
-      "error": "The type or namespace name \u0027CadMaterials\u0027 does not exist in the namespace \u0027Novolis.Cad.Primitives\u0027 (are you missing an assembly reference?)"
+      "when": "2026-12-22 17:50 UTC",
+      "title": "Cover the CLI hole plate loop through validate, export, and a second \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128098774",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-ship",
@@ -33,6 +33,15 @@
       "title": "Disable ReadyToRun for the Android shell publish.",
       "url": "https://github.com/Novolis-Platform/novolis-mobile-experience/actions/runs/51067808729",
       "error": "Process completed with exit code 1."
+    },
+    {
+      "repo": "novolis-apps",
+      "workflow": "release.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 03:15 UTC",
+      "title": "Release",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813",
+      "error": "Signing secrets for SINS_ANDROID are not set"
     },
     {
       "repo": "novolis-audio",
@@ -444,9 +453,9 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50972507482",
-      "releaseConclusion": "",
-      "releaseRunUrl": ""
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51128116978",
+      "releaseConclusion": "failure",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
     {
       "name": "novolis-aspire",
@@ -456,8 +465,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-aspire/releases/tag/v2027.0.0",
-      "mergeConclusion": "",
-      "mergeUrl": "",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47484374881",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-aspire/actions/runs/47359367878"
     },
@@ -490,13 +499,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.296",
-      "nugetVersion": "2027.0.1.296",
+      "gprVersion": "2027.0.1.297",
+      "nugetVersion": "2027.0.1.297",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51067810400",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51114503853",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -516,13 +525,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.84",
-      "nugetVersion": "2027.0.1.81",
+      "gprVersion": "2027.0.1.87",
+      "nugetVersion": "2027.0.1.86",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51111578499",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51114189524",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -685,8 +694,8 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.135",
-      "nugetVersion": "2027.0.2.135",
+      "gprVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.140",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -763,8 +772,8 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.135",
-      "nugetVersion": "2027.0.2.135",
+      "gprVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.140",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1067,8 +1076,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "",
-      "mergeUrl": "",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-template-dotnet/actions/runs/47336814722",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1114,15 +1123,15 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.135",
-      "nugetVersion": "2027.0.2.135",
+      "gprVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.140",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111052591",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128098774",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51111541676"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51128559556"
     },
     {
       "name": "novolis-transports",
@@ -1147,8 +1156,8 @@
       "releaseUrl": "",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47484461558",
-      "releaseConclusion": "",
-      "releaseRunUrl": ""
+      "releaseConclusion": "failure",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/39344393795"
     },
     {
       "name": "novolis-video",
