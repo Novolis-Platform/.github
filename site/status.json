@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 02:58 UTC",
+  "generatedAt": "2026-12-22 03:08 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-21 13:31 UTC",
-      "title": "Retire legacy Calypso Studio samples and point simulation users to Books",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50811758829",
-      "error": "AppsManifest.Unit failed"
+      "when": "2026-12-22 03:05 UTC",
+      "title": "Add Sins mobile navigation, neighborhood routes, and tramp contracts.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50959914093",
+      "error": "verify-apps-manifest.ps1 failed"
     },
     {
       "repo": "novolis-apps",
@@ -388,7 +388,7 @@
       "releasePublished": "2026-12-21 12:34 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.113",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50811758829",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50959914093",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50799650045"
     },
@@ -461,7 +461,7 @@
       "name": "novolis-cad",
       "packageCount": 11,
       "gprVersion": "2027.0.1.74",
-      "nugetVersion": "2027.0.1.73",
+      "nugetVersion": "2027.0.1.74",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
