@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 23:00 UTC",
+  "generatedAt": "2026-12-22 23:45 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -8,6 +8,24 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 23:41 UTC",
+      "title": "Apply Avalonia mannequin joint text through CAD authoring.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51200160698",
+      "error": "\u0027CadMannequinAuthoring\u0027 does not contain a definition for \u0027ApplyText\u0027"
+    },
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 23:41 UTC",
+      "title": "Route CLI mannequin joint text through authoring instead of Query Exp\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200161112",
+      "error": "\u0027CadMannequinAuthoring\u0027 does not contain a definition for \u0027ApplyText\u0027"
+    },
+    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,24 +33,6 @@
       "title": "Add CadStudio mannequin sit and stand tools.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51191678790",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 22:55 UTC",
-      "title": "Expose CAD mannequin insert, pose, and rig actions in Avalonia.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51191679682",
-      "error": "The type or namespace name \u0027CadMannequinPose\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 22:55 UTC",
-      "title": "Add CLI mannequin and pose commands with human joint clamps.",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51191678490",
-      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027Rig\u0027 and no accessible extension method \u0027Rig\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (are you missing a usin\u2026"
     },
     {
       "repo": "novolis-ship",
@@ -523,7 +523,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51191679682",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51200160698",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -543,13 +543,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.88",
-      "nugetVersion": "2027.0.1.87",
+      "gprVersion": "2027.0.1.89",
+      "nugetVersion": "2027.0.1.88",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51191678999",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51200158927",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1147,9 +1147,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51191678490",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200161112",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51192060652"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200505701"
     },
     {
       "name": "novolis-transports",
