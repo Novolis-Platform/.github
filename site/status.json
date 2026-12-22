@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 04:17 UTC",
+  "generatedAt": "2026-12-22 04:35 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -421,13 +421,13 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.47",
+      "gprVersion": "2027.0.1.48",
       "nugetVersion": "2027.0.1.47",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47884516361",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/50972748238",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47359492181"
     },
@@ -453,7 +453,7 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50969316664",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50972507482",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -525,13 +525,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.75",
-      "nugetVersion": "2027.0.1.74",
+      "gprVersion": "2027.0.1.76",
+      "nugetVersion": "2027.0.1.75",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/50970149044",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/50972744478",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -746,7 +746,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.47",
+      "gprVersion": "2027.0.1.48",
       "nugetVersion": "2027.0.1.47",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
