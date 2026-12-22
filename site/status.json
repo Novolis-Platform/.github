@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22 15:38 UTC",
+  "generatedAt": "2026-12-22 15:54 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-22 15:51 UTC",
+      "title": "Let novolis-cad import and convert OBJ, STEP, and DXF through cadjson.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101172315",
+      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027ExportStep\u0027 and no accessible extension method \u0027ExportStep\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (are you \u2026"
+    },
+    {
       "repo": "novolis-ship",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Map ship decks, compartments, and hatch tags onto generic CAD classif\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/51097119689",
       "error": "The type or namespace name \u0027CadClassificationFilter\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 15:33 UTC",
-      "title": "Let novolis-cad select, draw, export, and blueprint with layer, space\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51097103980",
-      "error": "The type or namespace name \u0027CadClassificationFilter\u0027 does not exist in the namespace \u0027Novolis.Cad.Primitives\u0027 (are you missing an assembly reference?)"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -525,13 +525,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.80",
+      "gprVersion": "2027.0.1.81",
       "nugetVersion": "2027.0.1.79",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51097096296",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51101163832",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1129,9 +1129,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51097103980",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101172315",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51097569011"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51101620918"
     },
     {
       "name": "novolis-transports",
