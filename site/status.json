@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 19:43 UTC",
+  "generatedAt": "2026-12-23 20:30 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -7,6 +7,15 @@
   "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-23 20:27 UTC",
+      "title": "Merge CadStudio reference catalogue browser",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51430620644",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+    },
     {
       "repo": "novolis-tools",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "Apply Avalonia mannequin joint text through CAD authoring.",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51200160698",
       "error": "\u0027CadMannequinAuthoring\u0027 does not contain a definition for \u0027ApplyText\u0027"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 22:55 UTC",
-      "title": "Add CadStudio mannequin sit and stand tools.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51191678790",
-      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
     },
     {
       "repo": "novolis-ship",
@@ -471,7 +471,7 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51191678790",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51430620644",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -544,7 +544,7 @@
       "name": "novolis-cad",
       "packageCount": 12,
       "gprVersion": "2027.0.1.99",
-      "nugetVersion": "2027.0.1.98",
+      "nugetVersion": "2027.0.1.99",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -744,7 +744,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51421020342",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51430620449",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
