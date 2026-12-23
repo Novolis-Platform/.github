@@ -1,12 +1,30 @@
 {
-  "generatedAt": "2026-12-23 17:01 UTC",
+  "generatedAt": "2026-12-23 17:48 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 54,
   "packageCount": 577,
-  "failedCount": 6,
+  "failedCount": 8,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-23 17:44 UTC",
+      "title": "Calypso: generate cabins from the canonical wet unit.",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51397928040",
+      "error": "The name \u0027CadDocumentMerge\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-23 17:44 UTC",
+      "title": "CLI: add insert and resolve for unit cadjson files.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51397929482",
+      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027ResolveInserts\u0027 and no accessible extension method \u0027ResolveInserts\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (\u2026"
+    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -534,13 +552,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 12,
-      "gprVersion": "2027.0.1.95",
-      "nugetVersion": "2027.0.1.94",
+      "gprVersion": "2027.0.1.96",
+      "nugetVersion": "2027.0.1.95",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51387213882",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51397928253",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -704,7 +722,7 @@
       "name": "novolis-install",
       "packageCount": 1,
       "gprVersion": "2027.0.2.144",
-      "nugetVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.144",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -734,8 +752,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51324984496",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51397928040",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -782,7 +800,7 @@
       "name": "novolis-manuscript",
       "packageCount": 11,
       "gprVersion": "2027.0.2.144",
-      "nugetVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.144",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1133,14 +1151,14 @@
       "name": "novolis-tools",
       "packageCount": 33,
       "gprVersion": "2027.0.2.144",
-      "nugetVersion": "2027.0.2.140",
+      "nugetVersion": "2027.0.2.144",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51387221314",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51397929482",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200505701"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51398351649"
     },
     {
       "name": "novolis-transports",
