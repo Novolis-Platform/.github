@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 17:50 UTC",
+  "generatedAt": "2026-12-23 18:05 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 54,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-23 18:01 UTC",
+      "title": "CLI: render software and Cycles stills from remaining CAD roots.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51401359656",
+      "error": "The name \u0027CadStillRig\u0027 does not exist in the current context"
+    },
+    {
       "repo": "novolis-lab",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Calypso: generate cabins from the canonical wet unit.",
       "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51397928040",
       "error": "The name \u0027CadDocumentMerge\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-23 17:44 UTC",
-      "title": "CLI: add insert and resolve for unit cadjson files.",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51397929482",
-      "error": "\u0027CadSession\u0027 does not contain a definition for \u0027ResolveInserts\u0027 and no accessible extension method \u0027ResolveInserts\u0027 accepting a first argument of type \u0027CadSession\u0027 could be found (\u2026"
     },
     {
       "repo": "novolis-avalonia",
@@ -552,13 +552,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 12,
-      "gprVersion": "2027.0.1.96",
-      "nugetVersion": "2027.0.1.95",
+      "gprVersion": "2027.0.1.97",
+      "nugetVersion": "2027.0.1.96",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51397928253",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51401345111",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1156,9 +1156,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51397929482",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51401359656",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51398351649"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51401780787"
     },
     {
       "name": "novolis-transports",
