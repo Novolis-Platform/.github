@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-23 20:52 UTC",
+  "generatedAt": "2026-12-23 21:16 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 58,
   "packageCount": 577,
-  "failedCount": 5,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-23 20:38 UTC",
-      "title": "Merge",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51432846997",
-      "error": "The type or namespace name \u0027GraphicalProfile\u0027 does not exist in the namespace \u0027Novolis.Avalonia\u0027 (are you missing an assembly reference?)"
-    },
     {
       "repo": "novolis-ship",
       "workflow": "merge.yml",
@@ -452,8 +443,8 @@
       "releaseTag": "v2027.0.1.114",
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51432846997",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51438923890",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -726,7 +717,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51430620449",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51437289010",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
