@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23 16:57 UTC",
+  "generatedAt": "2026-12-23 17:01 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 577,
-  "failedCount": 7,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -14,15 +14,6 @@
       "when": "2026-12-22 23:41 UTC",
       "title": "Apply Avalonia mannequin joint text through CAD authoring.",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51200160698",
-      "error": "\u0027CadMannequinAuthoring\u0027 does not contain a definition for \u0027ApplyText\u0027"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-22 23:41 UTC",
-      "title": "Route CLI mannequin joint text through authoring instead of Query Exp\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200161112",
       "error": "\u0027CadMannequinAuthoring\u0027 does not contain a definition for \u0027ApplyText\u0027"
     },
     {
@@ -712,7 +703,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.140",
+      "gprVersion": "2027.0.2.144",
       "nugetVersion": "2027.0.2.140",
       "releaseTag": "",
       "releasePublished": "",
@@ -790,7 +781,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.140",
+      "gprVersion": "2027.0.2.144",
       "nugetVersion": "2027.0.2.140",
       "releaseTag": "",
       "releasePublished": "",
@@ -1141,13 +1132,13 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.140",
+      "gprVersion": "2027.0.2.144",
       "nugetVersion": "2027.0.2.140",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200161112",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51387221314",
       "releaseConclusion": "skipped",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51200505701"
     },
