@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23 11:46 UTC",
+  "generatedAt": "2026-12-23 11:53 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -543,13 +543,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 12,
-      "gprVersion": "2027.0.1.91",
-      "nugetVersion": "2027.0.1.90",
+      "gprVersion": "2027.0.1.92",
+      "nugetVersion": "2027.0.1.91",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51323679206",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51324985006",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -744,7 +744,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51323018690",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51324984496",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
