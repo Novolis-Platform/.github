@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24 12:44 UTC",
+  "generatedAt": "2026-12-24 13:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -790,7 +790,7 @@
       "name": "novolis-markup",
       "packageCount": 12,
       "gprVersion": "2027.0.1.94",
-      "nugetVersion": "2027.0.1.93",
+      "nugetVersion": "2027.0.1.94",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
