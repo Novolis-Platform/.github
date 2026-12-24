@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24 10:49 UTC",
+  "generatedAt": "2026-12-24 12:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
-  "packageCount": 577,
+  "packageCount": 578,
   "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
@@ -517,7 +517,7 @@
       "name": "novolis-cad",
       "packageCount": 12,
       "gprVersion": "2027.0.1.102",
-      "nugetVersion": "2027.0.1.101",
+      "nugetVersion": "2027.0.1.102",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -788,14 +788,14 @@
     },
     {
       "name": "novolis-markup",
-      "packageCount": 11,
-      "gprVersion": "2027.0.1.93",
+      "packageCount": 12,
+      "gprVersion": "2027.0.1.94",
       "nugetVersion": "2027.0.1.93",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-markup/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/50667411125",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/51587148011",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-markup/actions/runs/47359359920"
     },
