@@ -1,12 +1,30 @@
 {
-  "generatedAt": "2026-12-26 12:54 UTC",
+  "generatedAt": "2026-12-26 23:53 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 59,
+  "mergeSuccesses": 57,
   "packageCount": 578,
-  "failedCount": 3,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-26 23:50 UTC",
+      "title": "CadStudio: finish general CAD chrome, Stage, and working-set workflow\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52027420657",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Sweep\u0027"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-26 23:50 UTC",
+      "title": "CAD: add hierarchy, reshape, oriented cylinders, and sidecar persistence",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52027417826",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -434,8 +452,8 @@
       "releaseTag": "v2027.0.1.114",
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51888119270",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52027420657",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -512,8 +530,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/51885729681",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52027417826",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
