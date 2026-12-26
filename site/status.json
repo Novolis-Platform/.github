@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26 23:53 UTC",
+  "generatedAt": "2026-12-26 23:55 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 578,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,6 +15,15 @@
       "title": "CadStudio: finish general CAD chrome, Stage, and working-set workflow\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52027420657",
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Sweep\u0027"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-26 23:50 UTC",
+      "title": "CAD: add Studio modeling commands, object tree, and agent-driven save",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52027417066",
+      "error": "\u0027CadFeatureAuthoring\u0027 does not contain a definition for \u0027AddLoft\u0027"
     },
     {
       "repo": "novolis-cad",
@@ -504,8 +513,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51887087322",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52027417066",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
