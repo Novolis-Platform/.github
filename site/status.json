@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-26 02:56 UTC",
+  "generatedAt": "2026-12-26 03:03 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 59,
   "packageCount": 578,
-  "failedCount": 4,
+  "failedCount": 3,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-26 02:52 UTC",
-      "title": "CAD: add shaded drafting, materials, selection renders, and editor UX",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51886597886",
-      "error": "Process completed with exit code 2."
-    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -490,13 +481,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.303",
+      "gprVersion": "2027.0.1.305",
       "nugetVersion": "2027.0.1.303",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51886597886",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/51887087322",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
