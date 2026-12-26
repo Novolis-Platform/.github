@@ -1,30 +1,12 @@
 {
-  "generatedAt": "2026-12-26 01:34 UTC",
+  "generatedAt": "2026-12-26 01:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 59,
   "packageCount": 578,
-  "failedCount": 5,
+  "failedCount": 3,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-25 18:37 UTC",
-      "title": "CadStudio: isolate subgraphs and spaces with local coordinates",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51830351261",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027IsolateSubgraph\u0027"
-    },
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-25 18:37 UTC",
-      "title": "CalypsoCad: read CAD stacking index from Level",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51830348880",
-      "error": "\u0027CadEntity\u0027 does not contain a definition for \u0027Level\u0027"
-    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -452,8 +434,8 @@
       "releaseTag": "v2027.0.1.114",
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51830351261",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/51878919801",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -695,7 +677,7 @@
       "name": "novolis-install",
       "packageCount": 1,
       "gprVersion": "2027.0.2.151",
-      "nugetVersion": "2027.0.2.150",
+      "nugetVersion": "2027.0.2.151",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -725,8 +707,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51830348880",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/51878664534",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -773,7 +755,7 @@
       "name": "novolis-manuscript",
       "packageCount": 11,
       "gprVersion": "2027.0.2.151",
-      "nugetVersion": "2027.0.2.150",
+      "nugetVersion": "2027.0.2.151",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1124,14 +1106,14 @@
       "name": "novolis-tools",
       "packageCount": 33,
       "gprVersion": "2027.0.2.151",
-      "nugetVersion": "2027.0.2.150",
+      "nugetVersion": "2027.0.2.151",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51877427889",
       "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51831353418"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51878010352"
     },
     {
       "name": "novolis-transports",
