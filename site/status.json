@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 16:30 UTC",
+  "generatedAt": "2026-12-27 22:24 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -7,6 +7,15 @@
   "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-27 22:21 UTC",
+      "title": "CAD: separate display emission from glare with a matte screen finish",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52180489391",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "CAD: select two named objects from the command bar",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52137283363",
       "error": "The name \u0027CadMeshSectionClip\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 16:24 UTC",
-      "title": "CAD: skip distant faces when splitting boolean polygons",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52137283163",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-mobile-experience",
@@ -540,7 +540,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52137283163",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52180489391",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
