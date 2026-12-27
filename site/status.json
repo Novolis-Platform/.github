@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 22:32 UTC",
+  "generatedAt": "2026-12-27 22:38 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,10 +11,19 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-27 22:26 UTC",
-      "title": "CadStudio: check Simulation and bridge scenes without freezing the UI",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52181067209",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Shell\u0027"
+      "when": "2026-12-27 22:35 UTC",
+      "title": "CadStudio: add Select and Move tools with C4D shortcuts",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52182093470",
+      "error": "\u0027CadEditorSurface\u0027 does not contain a definition for \u0027FeatureTimeline\u0027 and no accessible extension method \u0027FeatureTimeline\u0027 accepting a first argument of type \u0027CadEditorSurface\u0027 co\u2026"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-27 22:35 UTC",
+      "title": "CAD: move live solid graphs including sketches and operands",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52182086047",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-avalonia",
@@ -24,15 +33,6 @@
       "title": "CAD: draw shaded edges with perspective-correct depth",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52181067284",
       "error": "\u0027CadEntity\u0027 does not contain a definition for \u0027RadiusTop\u0027 and no accessible extension method \u0027RadiusTop\u0027 accepting a first argument of type \u0027CadEntity\u0027 could be found (are you miss\u2026"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 22:26 UTC",
-      "title": "CAD: cache evaluated meshes and clone documents for background checks",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52181066777",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -471,7 +471,7 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52181067209",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52182093470",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -549,7 +549,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52181066777",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52182086047",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
