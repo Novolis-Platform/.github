@@ -1,38 +1,47 @@
 {
-  "generatedAt": "2026-12-27 22:24 UTC",
+  "generatedAt": "2026-12-27 22:30 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 55,
   "packageCount": 578,
-  "failedCount": 6,
+  "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 22:21 UTC",
-      "title": "CAD: separate display emission from glare with a matte screen finish",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52180489391",
-      "error": "Process completed with exit code 2."
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-27 16:25 UTC",
-      "title": "CadStudio: keep Simulation findings general to cadspec and geometry",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52137284127",
-      "error": "\u0027StudioCommandBar\u0027 does not contain a definition for \u0027Placeholder\u0027 and no accessible extension method \u0027Placeholder\u0027 accepting a first argument of type \u0027StudioCommandBar\u0027 could be f\u2026"
+      "when": "2026-12-27 22:26 UTC",
+      "title": "CadStudio: check Simulation and bridge scenes without freezing the UI",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52181067209",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Shell\u0027"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-27 16:24 UTC",
-      "title": "CAD: select two named objects from the command bar",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52137283363",
-      "error": "The name \u0027CadMeshSectionClip\u0027 does not exist in the current context"
+      "when": "2026-12-27 22:26 UTC",
+      "title": "CAD: draw shaded edges with perspective-correct depth",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52181067284",
+      "error": "\u0027CadEntity\u0027 does not contain a definition for \u0027RadiusTop\u0027 and no accessible extension method \u0027RadiusTop\u0027 accepting a first argument of type \u0027CadEntity\u0027 could be found (are you miss\u2026"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-27 22:26 UTC",
+      "title": "CAD: cache evaluated meshes and clone documents for background checks",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52181066777",
+      "error": "Process completed with exit code 2."
+    },
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-27 22:26 UTC",
+      "title": "CLI: add joint gap measurement between live solids",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52181067622",
+      "error": "\u0027CadQuery\u0027 does not contain a definition for \u0027Joint\u0027"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -462,7 +471,7 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52137284127",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52181067209",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -514,7 +523,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52137283363",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52181067284",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -540,7 +549,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52180489391",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52181066777",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1137,10 +1146,10 @@
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51888084848",
-      "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51888748197"
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52181067622",
+      "releaseConclusion": "skipped",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52181304995"
     },
     {
       "name": "novolis-transports",
