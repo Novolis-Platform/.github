@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 13:05 UTC",
+  "generatedAt": "2026-12-27 15:08 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,27 +11,27 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-26 23:50 UTC",
-      "title": "CadStudio: finish general CAD chrome, Stage, and working-set workflow\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52027420657",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Sweep\u0027"
+      "when": "2026-12-27 15:05 UTC",
+      "title": "CadStudio: add Rendering and Simulation views and split MainWindow in\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52127342921",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Shell\u0027"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-26 23:50 UTC",
-      "title": "CAD: add Studio modeling commands, object tree, and agent-driven save",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52027417066",
-      "error": "\u0027CadFeatureAuthoring\u0027 does not contain a definition for \u0027AddLoft\u0027"
+      "when": "2026-12-27 15:05 UTC",
+      "title": "CAD: add Studio sketch, loft, boolean, and glass shading commands",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52127341949",
+      "error": "The name \u0027CadCylinderAxis\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-26 23:50 UTC",
-      "title": "CAD: add hierarchy, reshape, oriented cylinders, and sidecar persistence",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52027417826",
+      "when": "2026-12-27 15:05 UTC",
+      "title": "CAD: add tube solids, sketch planes, and hatch work-frame fixes",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52127342868",
       "error": "Process completed with exit code 2."
     },
     {
@@ -462,7 +462,7 @@
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52027420657",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52127342921",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -514,7 +514,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52027417066",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52127341949",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -540,7 +540,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52027417826",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52127342868",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1028,13 +1028,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.33",
+      "gprVersion": "2027.0.1.34",
       "nugetVersion": "2027.0.1.33",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47441527485",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52127342212",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
