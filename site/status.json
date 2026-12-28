@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28 15:01 UTC",
+  "generatedAt": "2026-12-28 15:07 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
-  "packageCount": 579,
-  "failedCount": 6,
+  "mergeSuccesses": 57,
+  "packageCount": 580,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,15 +15,6 @@
       "title": "CAD: edit and preview parametric material finishes in Studio",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52308481278",
       "error": "The type or namespace name \u0027CadResolvedLook\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-28 13:49 UTC",
-      "title": "CAD: resolve parametric transmission, IOR, alpha, and anisotropy",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -533,14 +524,14 @@
     },
     {
       "name": "novolis-cad",
-      "packageCount": 12,
-      "gprVersion": "2027.0.1.112",
+      "packageCount": 13,
+      "gprVersion": "2027.0.1.123",
       "nugetVersion": "2027.0.1.112",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52321528903",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
