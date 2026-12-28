@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 13:56 UTC",
+  "generatedAt": "2026-12-28 15:01 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -23,7 +23,7 @@
       "when": "2026-12-28 13:49 UTC",
       "title": "CAD: resolve parametric transmission, IOR, alpha, and anisotropy",
       "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
-      "error": "\u0027MaterialNode\u0027 does not contain a definition for \u0027Alpha\u0027"
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -938,7 +938,7 @@
       "name": "novolis-raylib",
       "packageCount": 16,
       "gprVersion": "2027.0.1.125",
-      "nugetVersion": "2027.0.1.124",
+      "nugetVersion": "2027.0.1.125",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
