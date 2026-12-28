@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 02:20 UTC",
+  "generatedAt": "2026-12-28 07:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,9 +11,9 @@
       "repo": "novolis-cad",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-28 02:17 UTC",
-      "title": "CAD: resolve catalog coatings and document-relative look artwork",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52208312999",
+      "when": "2026-12-28 07:53 UTC",
+      "title": "CAD: sample look-atlas UVs in image space for Raylib",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52251710839",
       "error": "Process completed with exit code 2."
     },
     {
@@ -549,7 +549,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52208312999",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52251710839",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
