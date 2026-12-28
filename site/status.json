@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27 23:44 UTC",
+  "generatedAt": "2026-12-28 02:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -7,6 +7,15 @@
   "failedCount": 7,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-28 02:17 UTC",
+      "title": "CAD: resolve catalog coatings and document-relative look artwork",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52208312999",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "CAD: author face paint and layered decals in Draft 3D",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52189384651",
       "error": "The type or namespace name \u0027CadFaceLook\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 23:39 UTC",
-      "title": "CAD: separate stock material from face paint and layered decals",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52189380920",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -549,7 +549,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52189380920",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52208312999",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
