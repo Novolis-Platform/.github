@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-28 13:52 UTC",
+  "generatedAt": "2026-12-28 13:54 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
-  "packageCount": 578,
-  "failedCount": 7,
+  "mergeSuccesses": 56,
+  "packageCount": 579,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-28 13:49 UTC",
+      "title": "CAD: edit and preview parametric material finishes in Studio",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52308481278",
+      "error": "The type or namespace name \u0027CadResolvedLook\u0027 could not be found (are you missing a using directive or an assembly reference?)"
+    },
     {
       "repo": "novolis-cad",
       "workflow": "merge.yml",
@@ -15,24 +24,6 @@
       "title": "CAD: resolve parametric transmission, IOR, alpha, and anisotropy",
       "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
       "error": "\u0027MaterialNode\u0027 does not contain a definition for \u0027Alpha\u0027"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 23:39 UTC",
-      "title": "CadStudio: add paint and look reporting to the Materials menu",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52189387818",
-      "error": "\u0027CadEditorSurface\u0027 does not contain a definition for \u0027FeatureTimeline\u0027 and no accessible extension method \u0027FeatureTimeline\u0027 accepting a first argument of type \u0027CadEditorSurface\u0027 co\u2026"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 23:39 UTC",
-      "title": "CAD: author face paint and layered decals in Draft 3D",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52189384651",
-      "error": "The type or namespace name \u0027CadFaceLook\u0027 could not be found (are you missing a using directive or an assembly reference?)"
     },
     {
       "repo": "novolis-tools",
@@ -470,8 +461,8 @@
       "releaseTag": "v2027.0.1.114",
       "releasePublished": "2026-12-22 03:29 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.114",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52189387818",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52308481666",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/50961493813"
     },
@@ -523,7 +514,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52189384651",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52308481278",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -945,14 +936,14 @@
     },
     {
       "name": "novolis-raylib",
-      "packageCount": 15,
+      "packageCount": 16,
       "gprVersion": "2027.0.1.125",
       "nugetVersion": "2027.0.1.124",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47532214981",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/52308481134",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47359479051"
     },
