@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28 15:17 UTC",
+  "generatedAt": "2026-12-28 15:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 58,
   "packageCount": 580,
-  "failedCount": 5,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,15 +15,6 @@
       "title": "CAD: edit and preview parametric material finishes in Studio",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52308481278",
       "error": "The type or namespace name \u0027CadResolvedLook\u0027 could not be found (are you missing a using directive or an assembly reference?)"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-27 23:39 UTC",
-      "title": "CLI: add paint, decal, and looks commands",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52189391753",
-      "error": "\u0027CadQuery\u0027 does not contain a definition for \u0027Joint\u0027"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -609,7 +600,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-economy/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/36491931105",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47532210437",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-economy/actions/runs/47359314600"
     },
@@ -1007,7 +998,7 @@
       "name": "novolis-ship",
       "packageCount": 6,
       "gprVersion": "2027.0.1.39",
-      "nugetVersion": "2027.0.1.38",
+      "nugetVersion": "2027.0.1.39",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-ship/releases/tag/v2027.0.0",
@@ -1128,8 +1119,8 @@
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52189391753",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52323417639",
       "releaseConclusion": "skipped",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52189630638"
     },
