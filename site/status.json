@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28 07:57 UTC",
+  "generatedAt": "2026-12-28 13:52 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,10 +11,10 @@
       "repo": "novolis-cad",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-28 07:53 UTC",
-      "title": "CAD: sample look-atlas UVs in image space for Raylib",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52251710839",
-      "error": "Process completed with exit code 2."
+      "when": "2026-12-28 13:49 UTC",
+      "title": "CAD: resolve parametric transmission, IOR, alpha, and anisotropy",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
+      "error": "\u0027MaterialNode\u0027 does not contain a definition for \u0027Alpha\u0027"
     },
     {
       "repo": "novolis-apps",
@@ -549,7 +549,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52251710839",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52308481024",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -881,13 +881,13 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.27",
+      "gprVersion": "2027.0.1.28",
       "nugetVersion": "2027.0.1.27",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47521733710",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/52308481392",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
@@ -946,7 +946,7 @@
     {
       "name": "novolis-raylib",
       "packageCount": 15,
-      "gprVersion": "2027.0.1.124",
+      "gprVersion": "2027.0.1.125",
       "nugetVersion": "2027.0.1.124",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
