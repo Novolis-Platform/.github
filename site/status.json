@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-29 08:50 UTC",
+  "generatedAt": "2026-12-29 08:55 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 59,
+  "mergeSuccesses": 58,
   "packageCount": 580,
-  "failedCount": 3,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-29 08:52 UTC",
+      "title": "CadStudio: keep one Cinema 4D shell across Plan, Draft 3D, Model, Sta\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52485478940",
+      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "release.yml",
@@ -464,8 +473,8 @@
       "releaseTag": "v2027.0.1.115",
       "releasePublished": "2026-12-28 16:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.115",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52308481666",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52485478940",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52330490135"
     },
@@ -537,8 +546,8 @@
     {
       "name": "novolis-cad",
       "packageCount": 13,
-      "gprVersion": "2027.0.1.131",
-      "nugetVersion": "2027.0.1.130",
+      "gprVersion": "2027.0.1.133",
+      "nugetVersion": "2027.0.1.131",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -706,7 +715,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.158",
+      "gprVersion": "2027.0.2.160",
       "nugetVersion": "2027.0.2.158",
       "releaseTag": "",
       "releasePublished": "",
@@ -784,7 +793,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.158",
+      "gprVersion": "2027.0.2.160",
       "nugetVersion": "2027.0.2.158",
       "releaseTag": "",
       "releasePublished": "",
@@ -941,7 +950,7 @@
       "name": "novolis-raylib",
       "packageCount": 16,
       "gprVersion": "2027.0.1.127",
-      "nugetVersion": "2027.0.1.126",
+      "nugetVersion": "2027.0.1.127",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
@@ -1135,7 +1144,7 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.158",
+      "gprVersion": "2027.0.2.160",
       "nugetVersion": "2027.0.2.158",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
