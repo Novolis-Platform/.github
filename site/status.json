@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 19:05 UTC",
+  "generatedAt": "2026-12-29 19:06 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 56,
   "packageCount": 581,
-  "failedCount": 4,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,6 +15,24 @@
       "title": "Merge pull request #2 from Novolis-Platform/scene-studio-split",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52592093716",
       "error": "AppsManifest.Unit failed"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-29 19:02 UTC",
+      "title": "Merge pull request #3 from Novolis-Platform/scene-studio-split",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52592080454",
+      "error": "The name \u0027CadMeshPreview\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-29 19:02 UTC",
+      "title": "Merge pull request #5 from Novolis-Platform/scene-studio-split",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52591993775",
+      "error": "\u0027MaterialNode\u0027 does not contain a definition for \u0027GrainMm\u0027"
     },
     {
       "repo": "novolis-apps",
@@ -525,8 +543,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52504793519",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52592080454",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -551,8 +569,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52579623734",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52591993775",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
