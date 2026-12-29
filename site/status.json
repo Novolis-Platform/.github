@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 08:22 UTC",
+  "generatedAt": "2026-12-29 08:24 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 59,
@@ -706,7 +706,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.157",
+      "gprVersion": "2027.0.2.158",
       "nugetVersion": "2027.0.2.156",
       "releaseTag": "",
       "releasePublished": "",
@@ -784,7 +784,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.157",
+      "gprVersion": "2027.0.2.158",
       "nugetVersion": "2027.0.2.156",
       "releaseTag": "",
       "releasePublished": "",
@@ -940,7 +940,7 @@
     {
       "name": "novolis-raylib",
       "packageCount": 16,
-      "gprVersion": "2027.0.1.125",
+      "gprVersion": "2027.0.1.126",
       "nugetVersion": "2027.0.1.125",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1135,7 +1135,7 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.157",
+      "gprVersion": "2027.0.2.158",
       "nugetVersion": "2027.0.2.156",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
