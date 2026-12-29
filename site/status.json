@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 08:24 UTC",
+  "generatedAt": "2026-12-29 08:27 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 59,
@@ -538,7 +538,7 @@
       "name": "novolis-cad",
       "packageCount": 13,
       "gprVersion": "2027.0.1.130",
-      "nugetVersion": "2027.0.1.129",
+      "nugetVersion": "2027.0.1.130",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -946,7 +946,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/52308481134",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/52480862456",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-raylib/actions/runs/47359479051"
     },
@@ -1141,7 +1141,7 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52413716562",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52480628330",
       "releaseConclusion": "skipped",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52480702496"
     },
