@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 17:57 UTC",
+  "generatedAt": "2026-12-29 19:05 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-29 10:51 UTC",
-      "title": "CadStudio: sync Model viewport picks back to the CAD selection.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52504793149",
-      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
+      "when": "2026-12-29 19:03 UTC",
+      "title": "Merge pull request #2 from Novolis-Platform/scene-studio-split",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52592093716",
+      "error": "AppsManifest.Unit failed"
     },
     {
       "repo": "novolis-apps",
@@ -442,13 +442,13 @@
     {
       "name": "novolis-agent",
       "packageCount": 3,
-      "gprVersion": "2027.0.1.48",
+      "gprVersion": "2027.0.1.49",
       "nugetVersion": "2027.0.1.48",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/50972748238",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/52591967423",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-agent/actions/runs/47359492181"
     },
@@ -474,7 +474,7 @@
       "releasePublished": "2026-12-28 16:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.115",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52504793149",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52592093716",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52330490135"
     },
@@ -547,7 +547,7 @@
       "name": "novolis-cad",
       "packageCount": 14,
       "gprVersion": "2027.0.1.141",
-      "nugetVersion": "2027.0.1.140",
+      "nugetVersion": "2027.0.1.141",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -747,7 +747,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52323423703",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52592018607",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -767,7 +767,7 @@
     {
       "name": "novolis-logging",
       "packageCount": 8,
-      "gprVersion": "2027.0.1.48",
+      "gprVersion": "2027.0.1.49",
       "nugetVersion": "2027.0.1.48",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -884,13 +884,13 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.28",
+      "gprVersion": "2027.0.1.29",
       "nugetVersion": "2027.0.1.28",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/52308481392",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/52591977385",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
@@ -1196,13 +1196,13 @@
     {
       "name": "novolis-visual",
       "packageCount": 10,
-      "gprVersion": "2027.0.1.16",
+      "gprVersion": "2027.0.1.17",
       "nugetVersion": "",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-visual/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/47521774682",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-visual/actions/runs/52592001475",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
