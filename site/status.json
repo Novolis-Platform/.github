@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 10:05 UTC",
+  "generatedAt": "2026-12-29 10:09 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-29 09:09 UTC",
-      "title": "CadStudio: release cached Raylib stills before movies and on process \u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52488216147",
-      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
+      "when": "2026-12-29 10:06 UTC",
+      "title": "CadStudio: rebridge Model, Stage, and Rendering when the CAD document\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52497559014",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
     },
     {
       "repo": "novolis-avalonia",
@@ -483,7 +483,7 @@
       "releasePublished": "2026-12-28 16:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.115",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52488216147",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52497559014",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52330490135"
     },
@@ -556,7 +556,7 @@
       "name": "novolis-cad",
       "packageCount": 14,
       "gprVersion": "2027.0.1.138",
-      "nugetVersion": "2027.0.1.137",
+      "nugetVersion": "2027.0.1.138",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
