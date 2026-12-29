@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 19:08 UTC",
+  "generatedAt": "2026-12-29 20:13 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 57,
   "packageCount": 581,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -24,15 +24,6 @@
       "title": "Merge pull request #3 from Novolis-Platform/scene-studio-split",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52592080454",
       "error": "The name \u0027CadMeshPreview\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-29 19:02 UTC",
-      "title": "Merge pull request #5 from Novolis-Platform/scene-studio-split",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52591993775",
-      "error": "\u0027MaterialNode\u0027 does not contain a definition for \u0027GrainMm\u0027"
     },
     {
       "repo": "novolis-apps",
@@ -461,7 +452,7 @@
       "name": "novolis-agent",
       "packageCount": 3,
       "gprVersion": "2027.0.1.49",
-      "nugetVersion": "2027.0.1.48",
+      "nugetVersion": "2027.0.1.49",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-agent/releases/tag/v2027.0.0",
@@ -564,13 +555,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.141",
+      "gprVersion": "2027.0.1.143",
       "nugetVersion": "2027.0.1.141",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52591993775",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52603898300",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -786,7 +777,7 @@
       "name": "novolis-logging",
       "packageCount": 8,
       "gprVersion": "2027.0.1.49",
-      "nugetVersion": "2027.0.1.48",
+      "nugetVersion": "2027.0.1.49",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-logging/releases/tag/v2027.0.0",
@@ -903,7 +894,7 @@
       "name": "novolis-modeling",
       "packageCount": 4,
       "gprVersion": "2027.0.1.29",
-      "nugetVersion": "2027.0.1.28",
+      "nugetVersion": "2027.0.1.29",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
