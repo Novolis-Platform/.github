@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29 10:55 UTC",
+  "generatedAt": "2026-12-29 10:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-29 10:27 UTC",
-      "title": "CadStudio: show Model mesh attributes, keep Stage lighting on screen,\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52501013696",
+      "when": "2026-12-29 10:51 UTC",
+      "title": "CadStudio: sync Model viewport picks back to the CAD selection.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52504793149",
       "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
     },
     {
@@ -474,7 +474,7 @@
       "releasePublished": "2026-12-28 16:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.115",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52501013696",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52504793149",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52330490135"
     },
