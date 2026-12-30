@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30 20:34 UTC",
+  "generatedAt": "2026-12-30 20:36 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 582,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -24,15 +24,6 @@
       "title": "Trace the iris gasket path and stop treating crush torque as a closin\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52832429881",
       "error": "\u0027CadMeshClearance\u0027 does not contain a definition for \u0027FacingGap\u0027"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 20:08 UTC",
-      "title": "Keep Draft 3D look libraries and GPU textures when isolating or hidin\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52830292051",
-      "error": "No overload for method \u0027SkipDefaultShade\u0027 takes 4 arguments"
     },
     {
       "repo": "novolis-tools",
@@ -568,8 +559,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52830292051",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52833889865",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
