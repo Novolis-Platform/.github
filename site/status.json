@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 15:14 UTC",
+  "generatedAt": "2026-12-30 15:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-30 15:08 UTC",
-      "title": "Control independent assembly positions and travel in CAD Studio",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52777282501",
-      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+      "when": "2026-12-30 15:17 UTC",
+      "title": "Render Current view as a lit still and save the Draft 3D preview sepa\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52778887695",
+      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
     },
     {
       "repo": "novolis-tools",
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52777282501",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52778887695",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -545,7 +545,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 46,
-      "gprVersion": "2027.0.1.323",
+      "gprVersion": "2027.0.1.324",
       "nugetVersion": "2027.0.1.321",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -616,7 +616,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-codegen/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47440154192",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47486843077",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47359319323"
     },
@@ -1065,13 +1065,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.35",
+      "gprVersion": "2027.0.1.36",
       "nugetVersion": "2027.0.1.35",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52744489684",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52778873121",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
