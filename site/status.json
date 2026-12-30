@@ -1,12 +1,30 @@
 {
-  "generatedAt": "2026-12-30 20:11 UTC",
+  "generatedAt": "2026-12-30 20:33 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 55,
   "packageCount": 582,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 20:29 UTC",
+      "title": "Honor the isolated space overhead clip in Walkabout.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52833891500",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+    },
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 20:20 UTC",
+      "title": "Trace the iris gasket path and stop treating crush torque as a closin\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52832429881",
+      "error": "\u0027CadMeshClearance\u0027 does not contain a definition for \u0027FacingGap\u0027"
+    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -17,22 +35,13 @@
       "error": "No overload for method \u0027SkipDefaultShade\u0027 takes 4 arguments"
     },
     {
-      "repo": "novolis-lab",
+      "repo": "novolis-tools",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-30 19:37 UTC",
-      "title": "Measure tube seals and plates through native CAD gap, contact-path, a\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52825101810",
-      "error": "The name \u0027CadPlateStudy\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 19:25 UTC",
-      "title": "Keep Walkabout on the dressed CADJSON look and document Draft 3D looks.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52823116358",
-      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+      "when": "2026-12-30 15:08 UTC",
+      "title": "Expose assembly positions, sampled validation and posed Raylib stills",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
+      "error": "\u0027CadAssembly\u0027 does not contain a definition for \u0027Movable\u0027"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -508,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52823116358",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52833891500",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -554,7 +563,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.329",
+      "gprVersion": "2027.0.1.332",
       "nugetVersion": "2027.0.1.329",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -580,13 +589,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.154",
-      "nugetVersion": "2027.0.1.153",
+      "gprVersion": "2027.0.1.157",
+      "nugetVersion": "2027.0.1.154",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52830290337",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52833889497",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -781,7 +790,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52825101810",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52832429881",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1183,8 +1192,8 @@
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51877427889",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
       "releaseConclusion": "skipped",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777582684"
     },
