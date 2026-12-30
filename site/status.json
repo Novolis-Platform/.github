@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 15:11 UTC",
+  "generatedAt": "2026-12-30 15:14 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -616,7 +616,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-codegen/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47486843077",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47440154192",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47359319323"
     },
