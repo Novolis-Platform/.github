@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 14:29 UTC",
+  "generatedAt": "2026-12-30 14:36 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 59,
@@ -553,7 +553,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.144",
+      "gprVersion": "2027.0.1.146",
       "nugetVersion": "2027.0.1.143",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -1040,7 +1040,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-ship/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/51830348089",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/52323429326",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-ship/actions/runs/47359545535"
     },
@@ -1053,7 +1053,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52127342212",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52744489684",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
