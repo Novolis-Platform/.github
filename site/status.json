@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2026-12-30 12:12 UTC",
+  "generatedAt": "2026-12-30 13:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 59,
   "packageCount": 581,
-  "failedCount": 3,
+  "failedCount": 2,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "release.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 11:48 UTC",
-      "title": "Release",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52743675567",
-      "error": "Linux publish failed"
-    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -38,340 +29,405 @@
   "releases": [
     {
       "repo": "novolis-apps",
-      "tag": "v2027.0.1.116",
-      "published": "2026-12-30 12:02 UTC",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.116",
-      "channel": "66 release assets",
+      "tag": "v2027.0.1.117",
+      "published": "2026-12-30 13:09 UTC",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
+      "channel": "79 release assets",
       "assets": [
         {
-          "name": "BooksMobile-2027.0.1.116-android.apk",
+          "name": "AssetStudio-2027.0.1.117-linux-x64-setup.run",
+          "size": 53116887,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/AssetStudio-2027.0.1.117-linux-x64-setup.run"
+        },
+        {
+          "name": "AssetStudio-2027.0.1.117-linux-x64.tar.gz",
+          "size": 53113866,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/AssetStudio-2027.0.1.117-linux-x64.tar.gz"
+        },
+        {
+          "name": "AssetStudio-2027.0.1.117-win-x64.zip",
+          "size": 85296232,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/AssetStudio-2027.0.1.117-win-x64.zip"
+        },
+        {
+          "name": "AssetStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 58140117,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/AssetStudioSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "BooksMobile-2027.0.1.117-android.apk",
           "size": 94467970,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/BooksMobile-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/BooksMobile-2027.0.1.117-android.apk"
         },
         {
-          "name": "BooksWriterStudio-2027.0.1.116-linux-x64-setup.run",
-          "size": 95275341,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/BooksWriterStudio-2027.0.1.116-linux-x64-setup.run"
+          "name": "BooksWriterStudio-2027.0.1.117-linux-x64-setup.run",
+          "size": 95276832,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/BooksWriterStudio-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "BooksWriterStudio-2027.0.1.116-linux-x64.tar.gz",
-          "size": 95272281,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/BooksWriterStudio-2027.0.1.116-linux-x64.tar.gz"
+          "name": "BooksWriterStudio-2027.0.1.117-linux-x64.tar.gz",
+          "size": 95273772,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/BooksWriterStudio-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "BooksWriterStudio-2027.0.1.116-win-x64.zip",
-          "size": 130917049,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/BooksWriterStudio-2027.0.1.116-win-x64.zip"
+          "name": "BooksWriterStudio-2027.0.1.117-win-x64.zip",
+          "size": 130917033,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/BooksWriterStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "BooksWriterStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 86837752,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/BooksWriterStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "BooksWriterStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 86836863,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/BooksWriterStudioSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "FrankMoat.Desktop-2027.0.1.116-win-x64.zip",
-          "size": 81617009,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/FrankMoat.Desktop-2027.0.1.116-win-x64.zip"
+          "name": "CadStudio-2027.0.1.117-linux-x64-setup.run",
+          "size": 57825496,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/CadStudio-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "FrankMoatSetup-2027.0.1.116-win-x64.exe",
-          "size": 56036423,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/FrankMoatSetup-2027.0.1.116-win-x64.exe"
+          "name": "CadStudio-2027.0.1.117-linux-x64.tar.gz",
+          "size": 57822455,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/CadStudio-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "HttpStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 54620330,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/HttpStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "CadStudio-2027.0.1.117-win-x64.zip",
+          "size": 92737799,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/CadStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "LiveStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 114630039,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/LiveStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "CadStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 62352008,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/CadStudioSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "Merglyph-2027.0.1.116-android.apk",
+          "name": "FourDStudio-2027.0.1.117-linux-x64-setup.run",
+          "size": 59615749,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FourDStudio-2027.0.1.117-linux-x64-setup.run"
+        },
+        {
+          "name": "FourDStudio-2027.0.1.117-linux-x64.tar.gz",
+          "size": 59612719,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FourDStudio-2027.0.1.117-linux-x64.tar.gz"
+        },
+        {
+          "name": "FourDStudio-2027.0.1.117-win-x64.zip",
+          "size": 91133000,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FourDStudio-2027.0.1.117-win-x64.zip"
+        },
+        {
+          "name": "FourDStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 61604147,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FourDStudioSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "FrankMoat.Desktop-2027.0.1.117-win-x64.zip",
+          "size": 81617028,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FrankMoat.Desktop-2027.0.1.117-win-x64.zip"
+        },
+        {
+          "name": "FrankMoatSetup-2027.0.1.117-win-x64.exe",
+          "size": 56035720,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/FrankMoatSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "HttpStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 54628350,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/HttpStudioSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "LiveStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 114638238,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/LiveStudioSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "Merglyph-2027.0.1.117-android.apk",
           "size": 44331057,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Merglyph-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Merglyph-2027.0.1.117-android.apk"
         },
         {
-          "name": "Merglyph-2027.0.1.116-linux-x64-setup.run",
-          "size": 49593671,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Merglyph-2027.0.1.116-linux-x64-setup.run"
+          "name": "Merglyph-2027.0.1.117-linux-x64-setup.run",
+          "size": 49595974,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Merglyph-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "Merglyph-2027.0.1.116-linux-x64.tar.gz",
-          "size": 49590626,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Merglyph-2027.0.1.116-linux-x64.tar.gz"
+          "name": "Merglyph-2027.0.1.117-linux-x64.tar.gz",
+          "size": 49592929,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Merglyph-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "Merglyph-2027.0.1.116-win-x64.zip",
-          "size": 141972060,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Merglyph-2027.0.1.116-win-x64.zip"
+          "name": "Merglyph-2027.0.1.117-win-x64.zip",
+          "size": 141972046,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Merglyph-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "MerglyphSetup-2027.0.1.116-win-x64.exe",
-          "size": 94454249,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/MerglyphSetup-2027.0.1.116-win-x64.exe"
+          "name": "MerglyphSetup-2027.0.1.117-win-x64.exe",
+          "size": 94452452,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/MerglyphSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "nMule-2027.0.1.116-android.apk",
+          "name": "nMule-2027.0.1.117-android.apk",
           "size": 28327611,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/nMule-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/nMule-2027.0.1.117-android.apk"
         },
         {
-          "name": "nMuleSetup-2027.0.1.116-win-x64.exe",
-          "size": 69193550,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/nMuleSetup-2027.0.1.116-win-x64.exe"
+          "name": "nMuleSetup-2027.0.1.117-win-x64.exe",
+          "size": 69197388,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/nMuleSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "Novolis.Audio.Live.Studio-2027.0.1.116-win-x64.zip",
-          "size": 167015408,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.Audio.Live.Studio-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.Audio.Live.Studio-2027.0.1.117-win-x64.zip",
+          "size": 167015672,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.Audio.Live.Studio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.HttpStudio-2027.0.1.116-win-x64.zip",
-          "size": 78948804,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.HttpStudio-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.HttpStudio-2027.0.1.117-win-x64.zip",
+          "size": 78948810,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.HttpStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.nMule-2027.0.1.116-win-x64.zip",
-          "size": 102169689,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.nMule-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.nMule-2027.0.1.117-win-x64.zip",
+          "size": 102169691,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.nMule-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.QueryStudio-2027.0.1.116-win-x64.zip",
-          "size": 81845923,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.QueryStudio-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.QueryStudio-2027.0.1.117-win-x64.zip",
+          "size": 81845925,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.QueryStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.Reach.Client.Windows-2027.0.1.116-win-x64.zip",
-          "size": 116494356,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.Reach.Client.Windows-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.Reach.Client.Windows-2027.0.1.117-win-x64.zip",
+          "size": 116494364,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.Reach.Client.Windows-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.RoboSharpStudio-2027.0.1.116-win-x64.zip",
-          "size": 78404972,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.RoboSharpStudio-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.RoboSharpStudio-2027.0.1.117-win-x64.zip",
+          "size": 78404973,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.RoboSharpStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.Sudoku-2027.0.1.116-win-x64.zip",
-          "size": 79418810,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.Sudoku-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.Sudoku-2027.0.1.117-win-x64.zip",
+          "size": 79418809,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.Sudoku-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "Novolis.Torrent-2027.0.1.116-win-x64.zip",
-          "size": 102343290,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.Torrent-2027.0.1.116-win-x64.zip"
+          "name": "Novolis.Torrent-2027.0.1.117-win-x64.zip",
+          "size": 102343280,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.Torrent-2027.0.1.117-win-x64.zip"
         },
         {
           "name": "Novolis.Update.json",
-          "size": 35165,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Novolis.Update.json"
+          "size": 38534,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Novolis.Update.json"
         },
         {
-          "name": "NovolisMaps-2027.0.1.116-android.apk",
+          "name": "NovolisMaps-2027.0.1.117-android.apk",
           "size": 53187257,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisMaps-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisMaps-2027.0.1.117-android.apk"
         },
         {
-          "name": "NovolisMaps-2027.0.1.116-win-x64.zip",
+          "name": "NovolisMaps-2027.0.1.117-win-x64.zip",
           "size": 86424550,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisMaps-2027.0.1.116-win-x64.zip"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisMaps-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "NovolisMapsSetup-2027.0.1.116-win-x64.exe",
-          "size": 58513579,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisMapsSetup-2027.0.1.116-win-x64.exe"
+          "name": "NovolisMapsSetup-2027.0.1.117-win-x64.exe",
+          "size": 58509215,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisMapsSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "NovolisNdjsonViewer-2027.0.1.116-android.apk",
+          "name": "NovolisNdjsonViewer-2027.0.1.117-android.apk",
           "size": 28114646,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisNdjsonViewer-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisNdjsonViewer-2027.0.1.117-android.apk"
         },
         {
-          "name": "NovolisPdfReader-2027.0.1.116-android.apk",
+          "name": "NovolisPdfReader-2027.0.1.117-android.apk",
           "size": 40107926,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisPdfReader-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisPdfReader-2027.0.1.117-android.apk"
         },
         {
-          "name": "NovolisPdfReader-2027.0.1.116-linux-x64-setup.run",
-          "size": 46863941,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisPdfReader-2027.0.1.116-linux-x64-setup.run"
+          "name": "NovolisPdfReader-2027.0.1.117-linux-x64-setup.run",
+          "size": 46863922,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisPdfReader-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "NovolisPdfReader-2027.0.1.116-linux-x64.tar.gz",
-          "size": 46860876,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisPdfReader-2027.0.1.116-linux-x64.tar.gz"
+          "name": "NovolisPdfReader-2027.0.1.117-linux-x64.tar.gz",
+          "size": 46860857,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisPdfReader-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "NovolisPdfReader-2027.0.1.116-win-x64.zip",
-          "size": 132884302,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisPdfReader-2027.0.1.116-win-x64.zip"
+          "name": "NovolisPdfReader-2027.0.1.117-win-x64.zip",
+          "size": 132884299,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisPdfReader-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "NovolisPdfReaderSetup-2027.0.1.116-win-x64.exe",
-          "size": 88603161,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisPdfReaderSetup-2027.0.1.116-win-x64.exe"
+          "name": "NovolisPdfReaderSetup-2027.0.1.117-win-x64.exe",
+          "size": 88586905,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisPdfReaderSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "NovolisQuietVideo-2027.0.1.116-android.apk",
+          "name": "NovolisQuietVideo-2027.0.1.117-android.apk",
           "size": 14826134,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisQuietVideo-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisQuietVideo-2027.0.1.117-android.apk"
         },
         {
-          "name": "NovolisTorrent-2027.0.1.116-android.apk",
+          "name": "NovolisTorrent-2027.0.1.117-android.apk",
           "size": 29339323,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisTorrent-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisTorrent-2027.0.1.117-android.apk"
         },
         {
-          "name": "NovolisTorrentSetup-2027.0.1.116-win-x64.exe",
-          "size": 69383599,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/NovolisTorrentSetup-2027.0.1.116-win-x64.exe"
+          "name": "NovolisTorrentSetup-2027.0.1.117-win-x64.exe",
+          "size": 69379247,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/NovolisTorrentSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "PresenceLedger-2027.0.1.116-android.apk",
+          "name": "PresenceLedger-2027.0.1.117-android.apk",
           "size": 55026440,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/PresenceLedger-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/PresenceLedger-2027.0.1.117-android.apk"
         },
         {
-          "name": "PresenceLedger-2027.0.1.116-win-x64.zip",
-          "size": 86815295,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/PresenceLedger-2027.0.1.116-win-x64.zip"
+          "name": "PresenceLedger-2027.0.1.117-win-x64.zip",
+          "size": 86815305,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/PresenceLedger-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "PresenceLedgerSetup-2027.0.1.116-win-x64.exe",
-          "size": 58638620,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/PresenceLedgerSetup-2027.0.1.116-win-x64.exe"
+          "name": "PresenceLedgerSetup-2027.0.1.117-win-x64.exe",
+          "size": 58631389,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/PresenceLedgerSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "QueryStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 56565231,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/QueryStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "QueryStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 56548753,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/QueryStudioSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "Reach-2027.0.1.116-android.apk",
+          "name": "Reach-2027.0.1.117-android.apk",
           "size": 59306681,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Reach-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Reach-2027.0.1.117-android.apk"
         },
         {
-          "name": "Reach-2027.0.1.116-linux-x64-setup.run",
-          "size": 48309998,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Reach-2027.0.1.116-linux-x64-setup.run"
+          "name": "Reach-2027.0.1.117-linux-x64-setup.run",
+          "size": 48293912,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Reach-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "Reach-2027.0.1.116-linux-x64.tar.gz",
-          "size": 48306955,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Reach-2027.0.1.116-linux-x64.tar.gz"
+          "name": "Reach-2027.0.1.117-linux-x64.tar.gz",
+          "size": 48290869,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Reach-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "ReachSetup-2027.0.1.116-win-x64.exe",
-          "size": 77860540,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/ReachSetup-2027.0.1.116-win-x64.exe"
+          "name": "ReachSetup-2027.0.1.117-win-x64.exe",
+          "size": 77856996,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/ReachSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "ReadAloud-2027.0.1.116-android.apk",
+          "name": "ReadAloud-2027.0.1.117-android.apk",
           "size": 73991826,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/ReadAloud-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/ReadAloud-2027.0.1.117-android.apk"
         },
         {
-          "name": "ReadAloud-2027.0.1.116-win-x64.zip",
-          "size": 106535386,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/ReadAloud-2027.0.1.116-win-x64.zip"
+          "name": "ReadAloud-2027.0.1.117-win-x64.zip",
+          "size": 106535383,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/ReadAloud-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "ReadAloudSetup-2027.0.1.116-win-x64.exe",
-          "size": 71464051,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/ReadAloudSetup-2027.0.1.116-win-x64.exe"
+          "name": "ReadAloudSetup-2027.0.1.117-win-x64.exe",
+          "size": 71466250,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/ReadAloudSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "RoboSharpStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 54324801,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/RoboSharpStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "RoboSharpStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 54346187,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/RoboSharpStudioSetup-2027.0.1.117-win-x64.exe"
         },
         {
           "name": "SHA256SUMS.txt",
-          "size": 7015,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SHA256SUMS.txt"
+          "size": 8412,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SHA256SUMS.txt"
         },
         {
-          "name": "SinsOfACapitalismTycoon-2027.0.1.116-linux-x64-setup.run",
-          "size": 86072461,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SinsOfACapitalismTycoon-2027.0.1.116-linux-x64-setup.run"
+          "name": "SinsOfACapitalismTycoon-2027.0.1.117-android.apk",
+          "size": 126808761,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SinsOfACapitalismTycoon-2027.0.1.117-android.apk"
         },
         {
-          "name": "SinsOfACapitalismTycoon-2027.0.1.116-linux-x64.tar.gz",
-          "size": 86069374,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SinsOfACapitalismTycoon-2027.0.1.116-linux-x64.tar.gz"
+          "name": "SinsOfACapitalismTycoon-2027.0.1.117-linux-x64-setup.run",
+          "size": 86056976,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SinsOfACapitalismTycoon-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "SinsOfACapitalismTycoon-2027.0.1.116-win-x64.zip",
-          "size": 117920762,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SinsOfACapitalismTycoon-2027.0.1.116-win-x64.zip"
+          "name": "SinsOfACapitalismTycoon-2027.0.1.117-linux-x64.tar.gz",
+          "size": 86053889,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SinsOfACapitalismTycoon-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "SinsOfACapitalismTycoonSetup-2027.0.1.116-win-x64.exe",
-          "size": 79157384,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SinsOfACapitalismTycoonSetup-2027.0.1.116-win-x64.exe"
+          "name": "SinsOfACapitalismTycoon-2027.0.1.117-win-x64.zip",
+          "size": 117921023,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SinsOfACapitalismTycoon-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "SketchStudio-2027.0.1.116-android.apk",
+          "name": "SinsOfACapitalismTycoonSetup-2027.0.1.117-win-x64.exe",
+          "size": 79142113,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SinsOfACapitalismTycoonSetup-2027.0.1.117-win-x64.exe"
+        },
+        {
+          "name": "SketchStudio-2027.0.1.117-android.apk",
           "size": 50930361,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SketchStudio-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SketchStudio-2027.0.1.117-android.apk"
         },
         {
-          "name": "SketchStudio-2027.0.1.116-linux-x64-setup.run",
-          "size": 47830607,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SketchStudio-2027.0.1.116-linux-x64-setup.run"
+          "name": "SketchStudio-2027.0.1.117-linux-x64-setup.run",
+          "size": 47815220,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SketchStudio-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "SketchStudio-2027.0.1.116-linux-x64.tar.gz",
-          "size": 47827582,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SketchStudio-2027.0.1.116-linux-x64.tar.gz"
+          "name": "SketchStudio-2027.0.1.117-linux-x64.tar.gz",
+          "size": 47812195,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SketchStudio-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "SketchStudio-2027.0.1.116-win-x64.zip",
-          "size": 80361182,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SketchStudio-2027.0.1.116-win-x64.zip"
+          "name": "SketchStudio-2027.0.1.117-win-x64.zip",
+          "size": 80361441,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SketchStudio-2027.0.1.117-win-x64.zip"
         },
         {
-          "name": "SketchStudioSetup-2027.0.1.116-win-x64.exe",
-          "size": 55528168,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SketchStudioSetup-2027.0.1.116-win-x64.exe"
+          "name": "SketchStudioSetup-2027.0.1.117-win-x64.exe",
+          "size": 55530132,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SketchStudioSetup-2027.0.1.117-win-x64.exe"
         },
         {
-          "name": "StellarCartography-2027.0.1.116-android.apk",
-          "size": 118599933,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/StellarCartography-2027.0.1.116-android.apk"
+          "name": "StellarCartography-2027.0.1.117-android.apk",
+          "size": 118522109,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/StellarCartography-2027.0.1.117-android.apk"
         },
         {
-          "name": "StellarCartography-2027.0.1.116-linux-x64-setup.run",
-          "size": 84747707,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/StellarCartography-2027.0.1.116-linux-x64-setup.run"
+          "name": "StellarCartography-2027.0.1.117-linux-x64-setup.run",
+          "size": 84747446,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/StellarCartography-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "StellarCartography-2027.0.1.116-linux-x64.tar.gz",
-          "size": 84744671,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/StellarCartography-2027.0.1.116-linux-x64.tar.gz"
+          "name": "StellarCartography-2027.0.1.117-linux-x64.tar.gz",
+          "size": 84744410,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/StellarCartography-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "Sudoku-2027.0.1.116-android.apk",
+          "name": "Sudoku-2027.0.1.117-android.apk",
           "size": 48132514,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Sudoku-2027.0.1.116-android.apk"
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Sudoku-2027.0.1.117-android.apk"
         },
         {
-          "name": "Sudoku-2027.0.1.116-linux-x64-setup.run",
-          "size": 46875191,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Sudoku-2027.0.1.116-linux-x64-setup.run"
+          "name": "Sudoku-2027.0.1.117-linux-x64-setup.run",
+          "size": 46875006,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Sudoku-2027.0.1.117-linux-x64-setup.run"
         },
         {
-          "name": "Sudoku-2027.0.1.116-linux-x64.tar.gz",
-          "size": 46872163,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/Sudoku-2027.0.1.116-linux-x64.tar.gz"
+          "name": "Sudoku-2027.0.1.117-linux-x64.tar.gz",
+          "size": 46871978,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/Sudoku-2027.0.1.117-linux-x64.tar.gz"
         },
         {
-          "name": "SudokuSetup-2027.0.1.116-win-x64.exe",
-          "size": 54723148,
-          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.116/SudokuSetup-2027.0.1.116-win-x64.exe"
+          "name": "SudokuSetup-2027.0.1.117-win-x64.exe",
+          "size": 54723735,
+          "url": "https://github.com/Novolis-Platform/novolis-apps/releases/download/v2027.0.1.117/SudokuSetup-2027.0.1.117-win-x64.exe"
         }
       ]
     }
@@ -421,13 +477,13 @@
       "packageCount": 0,
       "gprVersion": "",
       "nugetVersion": "",
-      "releaseTag": "v2027.0.1.116",
-      "releasePublished": "2026-12-30 12:02 UTC",
-      "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.116",
+      "releaseTag": "v2027.0.1.117",
+      "releasePublished": "2026-12-30 13:09 UTC",
+      "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "success",
       "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52743093443",
-      "releaseConclusion": "failure",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52743675567"
+      "releaseConclusion": "success",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
     {
       "name": "novolis-aspire",
@@ -472,7 +528,7 @@
       "name": "novolis-avalonia",
       "packageCount": 46,
       "gprVersion": "2027.0.1.321",
-      "nugetVersion": "2027.0.1.317",
+      "nugetVersion": "2027.0.1.321",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
@@ -601,7 +657,7 @@
     {
       "name": "novolis-geopolitics",
       "packageCount": 7,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.38",
       "nugetVersion": "2027.0.1.38",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -666,7 +722,7 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.2.163",
       "nugetVersion": "2027.0.2.163",
       "releaseTag": "",
       "releasePublished": "",
@@ -705,7 +761,7 @@
     {
       "name": "novolis-language",
       "packageCount": 5,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.10",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -744,7 +800,7 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.1.78",
+      "gprVersion": "2027.0.2.163",
       "nugetVersion": "2027.0.2.163",
       "releaseTag": "",
       "releasePublished": "",
@@ -757,7 +813,7 @@
     {
       "name": "novolis-mapping",
       "packageCount": 1,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.15",
       "nugetVersion": "2027.0.1.15",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -939,7 +995,7 @@
     {
       "name": "novolis-scheduling",
       "packageCount": 2,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.17",
       "nugetVersion": "2027.0.1.17",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
@@ -952,7 +1008,7 @@
     {
       "name": "novolis-scripting",
       "packageCount": 3,
-      "gprVersion": "",
+      "gprVersion": "2027.0.1.10",
       "nugetVersion": "2027.0.1.10",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
