@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-30 19:31 UTC",
+  "generatedAt": "2026-12-30 19:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 55,
   "packageCount": 582,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 19:37 UTC",
+      "title": "Measure tube seals and plates through native CAD gap, contact-path, a\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52825101810",
+      "error": "The name \u0027CadPlateStudy\u0027 does not exist in the current context"
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -580,13 +589,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.152",
-      "nugetVersion": "2027.0.1.151",
+      "gprVersion": "2027.0.1.153",
+      "nugetVersion": "2027.0.1.152",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52823100978",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52825102549",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -780,8 +789,8 @@
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52820817002",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52825101810",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1075,7 +1084,7 @@
       "name": "novolis-silk",
       "packageCount": 5,
       "gprVersion": "2027.0.1.37",
-      "nugetVersion": "2027.0.1.36",
+      "nugetVersion": "2027.0.1.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
