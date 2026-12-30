@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29 20:20 UTC",
+  "generatedAt": "2026-12-30 11:47 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 58,
   "packageCount": 581,
-  "failedCount": 5,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,15 +15,6 @@
       "title": "Keep Asset Studio Raylib previews in sync with emission color and the\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52604484566",
       "error": "\u0027SceneMaterial\u0027 does not contain a definition for \u0027EmissionColor\u0027"
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-29 19:03 UTC",
-      "title": "Merge pull request #2 from Novolis-Platform/scene-studio-split",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52592093716",
-      "error": "AppsManifest.Unit failed"
     },
     {
       "repo": "novolis-apps",
@@ -482,8 +473,8 @@
       "releaseTag": "v2027.0.1.115",
       "releasePublished": "2026-12-28 16:14 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.115",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52592093716",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52743093443",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52330490135"
     },
@@ -600,7 +591,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-codegen/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47440154192",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47486843077",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-codegen/actions/runs/47359319323"
     },
@@ -626,7 +617,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/50666069937",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/49134452440",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -724,8 +715,8 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.162",
-      "nugetVersion": "2027.0.2.161",
+      "gprVersion": "2027.0.2.163",
+      "nugetVersion": "2027.0.2.163",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -802,8 +793,8 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.162",
-      "nugetVersion": "2027.0.2.161",
+      "gprVersion": "2027.0.2.163",
+      "nugetVersion": "2027.0.2.163",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -959,7 +950,7 @@
       "name": "novolis-raylib",
       "packageCount": 16,
       "gprVersion": "2027.0.1.129",
-      "nugetVersion": "2027.0.1.128",
+      "nugetVersion": "2027.0.1.129",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-raylib/releases/tag/v2027.0.0",
@@ -1153,15 +1144,15 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.162",
-      "nugetVersion": "2027.0.2.161",
+      "gprVersion": "2027.0.2.163",
+      "nugetVersion": "2027.0.2.163",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52604274646",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52607985678",
       "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52499048649"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52608886264"
     },
     {
       "name": "novolis-transports",
