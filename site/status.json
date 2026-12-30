@@ -1,20 +1,29 @@
 {
-  "generatedAt": "2026-12-30 17:17 UTC",
+  "generatedAt": "2026-12-30 19:29 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 582,
-  "failedCount": 4,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-30 17:11 UTC",
-      "title": "Open Walkabout in its own window and leave Draft 3D in place.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52799501089",
+      "when": "2026-12-30 19:25 UTC",
+      "title": "Keep Walkabout on the dressed CADJSON look and document Draft 3D looks.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52823116358",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 19:25 UTC",
+      "title": "Honor CADJSON look atlases in Draft 3D and keep walkabout handedness.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52823109357",
+      "error": "\u0027GlCommands\u0027 does not contain a definition for \u0027BindTexture2D\u0027 and no accessible extension method \u0027BindTexture2D\u0027 accepting a first argument of type \u0027GlCommands\u0027 could be found (ar\u2026"
     },
     {
       "repo": "novolis-tools",
@@ -499,7 +508,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52799501089",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52823116358",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -546,12 +555,12 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.329",
-      "nugetVersion": "2027.0.1.328",
+      "nugetVersion": "2027.0.1.329",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52799493639",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52823109357",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -571,13 +580,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.151",
+      "gprVersion": "2027.0.1.152",
       "nugetVersion": "2027.0.1.151",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52793956298",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52823100978",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -772,7 +781,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52795994957",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52820817002",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -1065,13 +1074,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.36",
+      "gprVersion": "2027.0.1.37",
       "nugetVersion": "2027.0.1.36",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52778873121",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52823092747",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
