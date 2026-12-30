@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2026-12-30 19:41 UTC",
+  "generatedAt": "2026-12-30 20:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 582,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 20:08 UTC",
+      "title": "Keep Draft 3D look libraries and GPU textures when isolating or hidin\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52830292051",
+      "error": "No overload for method \u0027SkipDefaultShade\u0027 takes 4 arguments"
+    },
     {
       "repo": "novolis-lab",
       "workflow": "merge.yml",
@@ -24,24 +33,6 @@
       "title": "Keep Walkabout on the dressed CADJSON look and document Draft 3D looks.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52823116358",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 19:25 UTC",
-      "title": "Honor CADJSON look atlases in Draft 3D and keep walkabout handedness.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52823109357",
-      "error": "\u0027GlCommands\u0027 does not contain a definition for \u0027BindTexture2D\u0027 and no accessible extension method \u0027BindTexture2D\u0027 accepting a first argument of type \u0027GlCommands\u0027 could be found (ar\u2026"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 15:08 UTC",
-      "title": "Expose assembly positions, sampled validation and posed Raylib stills",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
-      "error": "\u0027CadAssembly\u0027 does not contain a definition for \u0027Movable\u0027"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -569,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52823109357",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52830292051",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -589,13 +580,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.153",
-      "nugetVersion": "2027.0.1.152",
+      "gprVersion": "2027.0.1.154",
+      "nugetVersion": "2027.0.1.153",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52825102549",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52830290337",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1192,8 +1183,8 @@
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/51877427889",
       "releaseConclusion": "skipped",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777582684"
     },
