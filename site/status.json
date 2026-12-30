@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 16:34 UTC",
+  "generatedAt": "2026-12-30 16:43 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-30 16:28 UTC",
-      "title": "Render Current view from the live Draft 3D camera on every engine.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52791894871",
-      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
+      "when": "2026-12-30 16:40 UTC",
+      "title": "Apply render presets globally, add ambient still lighting, and restor\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52793961344",
+      "error": "\u0027CadModelRenderer\u0027 does not contain a definition for \u0027Walk\u0027 and no accessible extension method \u0027Walk\u0027 accepting a first argument of type \u0027CadModelRenderer\u0027 could be found (are you \u2026"
     },
     {
       "repo": "novolis-tools",
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52791894871",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52793961344",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -571,8 +571,8 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.150",
-      "nugetVersion": "2027.0.1.149",
+      "gprVersion": "2027.0.1.151",
+      "nugetVersion": "2027.0.1.150",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
@@ -772,7 +772,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52592018607",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52792339358",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
@@ -824,7 +824,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/50798981687",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-manuscript/actions/runs/48374346631",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
