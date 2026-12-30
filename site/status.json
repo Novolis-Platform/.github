@@ -1,12 +1,30 @@
 {
-  "generatedAt": "2026-12-30 15:04 UTC",
+  "generatedAt": "2026-12-30 15:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 57,
   "packageCount": 581,
-  "failedCount": 2,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 15:08 UTC",
+      "title": "Control independent assembly positions and travel in CAD Studio",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52777282501",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+    },
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-30 15:08 UTC",
+      "title": "Expose assembly positions, sampled validation and posed Raylib stills",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
+      "error": "\u0027CadAssembly\u0027 does not contain a definition for \u0027Movable\u0027"
+    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -480,8 +498,8 @@
       "releaseTag": "v2027.0.1.117",
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52743093443",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52777282501",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -553,13 +571,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.147",
-      "nugetVersion": "2027.0.1.144",
+      "gprVersion": "2027.0.1.148",
+      "nugetVersion": "2027.0.1.146",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52774136728",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52777267679",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -584,8 +602,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-civics/releases/tag/v2027.0.0",
-      "mergeConclusion": "",
-      "mergeUrl": "",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47521687038",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-civics/actions/runs/47359338707"
     },
@@ -715,7 +733,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-inspection/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47332993256",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47440197791",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-inspection/actions/runs/47359409702"
     },
@@ -1156,10 +1174,10 @@
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52607985678",
-      "releaseConclusion": "success",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52608886264"
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
+      "releaseConclusion": "skipped",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777582684"
     },
     {
       "name": "novolis-transports",
@@ -1183,7 +1201,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/42271005972",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/47484461558",
       "releaseConclusion": "failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-utilities/actions/runs/39344393795"
     },
