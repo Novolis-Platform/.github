@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 11:47 UTC",
+  "generatedAt": "2026-12-30 11:56 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -617,7 +617,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-documents/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/49134452440",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/50666069937",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-documents/actions/runs/47359355273"
     },
@@ -1040,13 +1040,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.34",
+      "gprVersion": "2027.0.1.35",
       "nugetVersion": "2027.0.1.34",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52127342212",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52744489684",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
