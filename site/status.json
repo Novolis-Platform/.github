@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 15:45 UTC",
+  "generatedAt": "2026-12-31 15:47 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-31 14:22 UTC",
-      "title": "Connect CAD Studio to Ship, 4D Studio, and Asset Studio, and finish S\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52980951627",
-      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
+      "when": "2026-12-31 15:42 UTC",
+      "title": "Make CAD Studio undo, reload, resize, and share the preview camera wi\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52992850354",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Reload\u0027"
     },
     {
       "repo": "novolis-tools",
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52980951627",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52992850354",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -545,7 +545,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.335",
+      "gprVersion": "2027.0.1.336",
       "nugetVersion": "2027.0.1.335",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
