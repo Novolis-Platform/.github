@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 20:36 UTC",
+  "generatedAt": "2026-12-31 10:06 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-lab",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2026-12-31 10:02 UTC",
+      "title": "Measure iris plan exposure and cantilever screening through native CA\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52944510330",
+      "error": "\u0027CadQuery\u0027 does not contain a definition for \u0027PlanArea\u0027"
+    },
+    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Honor the isolated space overhead clip in Walkabout.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52833891500",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
-    },
-    {
-      "repo": "novolis-lab",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 20:20 UTC",
-      "title": "Trace the iris gasket path and stop treating crush torque as a closin\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52832429881",
-      "error": "\u0027CadMeshClearance\u0027 does not contain a definition for \u0027FacingGap\u0027"
     },
     {
       "repo": "novolis-tools",
@@ -555,7 +555,7 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.332",
-      "nugetVersion": "2027.0.1.329",
+      "nugetVersion": "2027.0.1.332",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
@@ -580,13 +580,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.157",
-      "nugetVersion": "2027.0.1.154",
+      "gprVersion": "2027.0.1.158",
+      "nugetVersion": "2027.0.1.157",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52833889497",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52944497807",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -781,7 +781,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52832429881",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52944510330",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
