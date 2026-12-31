@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 18:08 UTC",
+  "generatedAt": "2026-12-31 18:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-31 16:41 UTC",
-      "title": "Make Walkabout render at window resolution and present only the lates\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53001601176",
+      "when": "2026-12-31 18:07 UTC",
+      "title": "Prefetch Walkabout solids and present the first frame before lighting\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53014109071",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
     },
     {
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53001601176",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53014109071",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -546,12 +546,12 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.338",
-      "nugetVersion": "2027.0.1.337",
+      "nugetVersion": "2027.0.1.338",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52995896273",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53013345021",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -571,7 +571,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.161",
+      "gprVersion": "2027.0.1.162",
       "nugetVersion": "2027.0.1.161",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
