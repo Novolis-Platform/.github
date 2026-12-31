@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 14:26 UTC",
+  "generatedAt": "2026-12-31 14:28 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -551,7 +551,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52947973850",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52980945823",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
