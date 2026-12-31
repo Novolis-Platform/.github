@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 15:48 UTC",
+  "generatedAt": "2026-12-31 16:45 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-31 15:42 UTC",
-      "title": "Make CAD Studio undo, reload, resize, and share the preview camera wi\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52992850354",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Reload\u0027"
+      "when": "2026-12-31 16:41 UTC",
+      "title": "Make Walkabout render at window resolution and present only the lates\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53001601176",
+      "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
     },
     {
       "repo": "novolis-tools",
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52992850354",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53001601176",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -545,13 +545,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.336",
-      "nugetVersion": "2027.0.1.335",
+      "gprVersion": "2027.0.1.337",
+      "nugetVersion": "2027.0.1.337",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52992843533",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/52995896273",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -571,13 +571,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.160",
+      "gprVersion": "2027.0.1.161",
       "nugetVersion": "2027.0.1.160",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52990032573",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53001595512",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
