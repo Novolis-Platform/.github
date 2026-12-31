@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 14:24 UTC",
+  "generatedAt": "2026-12-31 14:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2026-12-30 20:29 UTC",
-      "title": "Honor the isolated space overhead clip in Walkabout.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52833891500",
+      "when": "2026-12-31 14:22 UTC",
+      "title": "Connect CAD Studio to Ship, 4D Studio, and Asset Studio, and finish S\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52980951627",
       "error": "Build failed for src/CadStudio/CadStudio.Linux.slnx"
     },
     {
@@ -499,7 +499,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52833891500",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52980951627",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -545,7 +545,7 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.334",
+      "gprVersion": "2027.0.1.335",
       "nugetVersion": "2027.0.1.334",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
