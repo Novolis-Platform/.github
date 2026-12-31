@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 14:28 UTC",
+  "generatedAt": "2026-12-31 15:27 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -546,7 +546,7 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.335",
-      "nugetVersion": "2027.0.1.334",
+      "nugetVersion": "2027.0.1.335",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
@@ -571,13 +571,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.159",
+      "gprVersion": "2027.0.1.160",
       "nugetVersion": "2027.0.1.159",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52947956514",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/52990032573",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -772,7 +772,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52976190648",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52989686664",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
