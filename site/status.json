@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 14:39 UTC",
+  "generatedAt": "2027-01-01 14:41 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -17,6 +17,15 @@
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027IsolateObjects\u0027"
     },
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 14:36 UTC",
+      "title": "Make Objects drag-drop, group, and reorder like the Cinema 4D Object \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53152842679",
+      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
+    },
+    {
       "repo": "novolis-cad",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -24,15 +33,6 @@
       "title": "Keep Objects hierarchy order and nest user-parented children for drag\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53152837557",
       "error": "Process completed with exit code 2."
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 14:17 UTC",
-      "title": "Add isolation, live CADJSON references, layer manager, and move-align\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53150609494",
-      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-tools",
@@ -569,7 +569,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53150609494",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53152842679",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
