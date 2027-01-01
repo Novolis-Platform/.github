@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 18:31 UTC",
+  "generatedAt": "2027-01-01 18:45 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 58,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 16:18 UTC",
-      "title": "Put Object, Point, Edge, and Face selection on the CAD Studio view bar.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
+      "when": "2027-01-01 18:42 UTC",
+      "title": "Rebuild CadStudio against the published Avalonia.Cad studio APIs.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53182331572",
+      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -490,7 +490,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53182331572",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -537,12 +537,12 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.352",
-      "nugetVersion": "2027.0.1.339",
+      "nugetVersion": "2027.0.1.352",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53179482867",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53180325781",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -763,7 +763,7 @@
       "releasePublished": "",
       "releaseUrl": "",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/52990579101",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-lab/actions/runs/53182331397",
       "releaseConclusion": "",
       "releaseRunUrl": ""
     },
