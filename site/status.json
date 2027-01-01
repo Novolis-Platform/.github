@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 02:53 UTC",
+  "generatedAt": "2027-01-01 03:04 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 02:45 UTC",
-      "title": "Reopen the last CAD document, keep Draft 3D after Open, and fit the v\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53077841177",
-      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
+      "when": "2027-01-01 03:00 UTC",
+      "title": "Remove the CAD Studio Ship view and add an All views Draft 3D preview.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53079372098",
+      "error": "The name \u0027CadDraft3DLayout\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
@@ -508,7 +508,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53077841177",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53079372098",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -555,7 +555,7 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.339",
-      "nugetVersion": "2027.0.1.338",
+      "nugetVersion": "2027.0.1.339",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
@@ -1074,13 +1074,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.37",
+      "gprVersion": "2027.0.1.38",
       "nugetVersion": "2027.0.1.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52823092747",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53079363848",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
