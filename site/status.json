@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2027-01-01 18:45 UTC",
+  "generatedAt": "2027-01-01 19:12 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 58,
+  "mergeSuccesses": 59,
   "packageCount": 582,
-  "failedCount": 3,
+  "failedCount": 2,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 18:42 UTC",
-      "title": "Rebuild CadStudio against the published Avalonia.Cad studio APIs.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53182331572",
-      "error": "Tests failed for tests/CadStudio.Unit/CadStudio.Unit.csproj"
-    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -489,8 +480,8 @@
       "releaseTag": "v2027.0.1.117",
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53182331572",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185552040",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -562,13 +553,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.172",
+      "gprVersion": "2027.0.1.173",
       "nugetVersion": "2027.0.1.172",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53175512741",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53185541471",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
