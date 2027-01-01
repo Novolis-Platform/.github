@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2027-01-01 22:42 UTC",
+  "generatedAt": "2027-01-01 22:44 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 59,
+  "mergeSuccesses": 58,
   "packageCount": 582,
-  "failedCount": 2,
+  "failedCount": 3,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 22:41 UTC",
+      "title": "Make 4D Studio a staging and rendering host for linked CAD models.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53210961788",
+      "error": "\u0027CadSceneBridgeOptions\u0027 does not contain a definition for \u0027IncludeFixtureLights\u0027"
+    },
     {
       "repo": "novolis-mobile-experience",
       "workflow": "merge.yml",
@@ -480,8 +489,8 @@
       "releaseTag": "v2027.0.1.118",
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185552040",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53210961788",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -553,13 +562,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.175",
-      "nugetVersion": "2027.0.1.174",
+      "gprVersion": "2027.0.1.176",
+      "nugetVersion": "2027.0.1.175",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53210616827",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53210960681",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -891,13 +900,13 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.31",
+      "gprVersion": "2027.0.1.32",
       "nugetVersion": "2027.0.1.31",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/52992837382",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/53210960180",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
