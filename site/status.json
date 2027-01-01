@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 14:22 UTC",
+  "generatedAt": "2027-01-01 14:39 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,10 +11,19 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 14:17 UTC",
-      "title": "Clarify CAD Studio isolation language and add reference, layer, and d\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53150614032",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027EndIsolateObjects\u0027"
+      "when": "2027-01-01 14:36 UTC",
+      "title": "Add CAD Studio Objects hierarchy tools and Cinema 4D group shortcuts.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53152846151",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027IsolateObjects\u0027"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 14:36 UTC",
+      "title": "Keep Objects hierarchy order and nest user-parented children for drag\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53152837557",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-avalonia",
@@ -24,15 +33,6 @@
       "title": "Add isolation, live CADJSON references, layer manager, and move-align\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53150609494",
       "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 14:17 UTC",
-      "title": "Keep CADJSON inserts live for display and strip resolved members on s\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53150605422",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -517,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53150614032",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53152846151",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -595,7 +595,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53150605422",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53152837557",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
