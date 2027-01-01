@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 17:26 UTC",
+  "generatedAt": "2027-01-01 17:30 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -7,6 +7,15 @@
   "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-tools",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 17:27 UTC",
+      "title": "Render sibling cameras as one still batch.",
+      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53173232647",
+      "error": "\u0027CadPreview\u0027 does not contain a definition for \u0027WritePngs\u0027"
+    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "Put Object, Point, Edge, and Face selection on the CAD Studio view bar.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
-    },
-    {
-      "repo": "novolis-tools",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2026-12-30 15:08 UTC",
-      "title": "Expose assembly positions, sampled validation and posed Raylib stills",
-      "url": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
-      "error": "\u0027CadAssembly\u0027 does not contain a definition for \u0027Movable\u0027"
     },
     {
       "repo": "novolis-mobile-experience",
@@ -1184,9 +1184,9 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777275612",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53173232647",
       "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/52777582684"
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53173422355"
     },
     {
       "name": "novolis-transports",
