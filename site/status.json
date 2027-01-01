@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2027-01-01 17:45 UTC",
+  "generatedAt": "2027-01-01 18:31 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 58,
   "packageCount": 582,
-  "failedCount": 4,
+  "failedCount": 3,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 16:33 UTC",
-      "title": "Move selected Draft 3D points, edges, and faces instead of the whole \u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53166606042",
-      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
-    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -545,13 +536,13 @@
     {
       "name": "novolis-avalonia",
       "packageCount": 47,
-      "gprVersion": "2027.0.1.339",
+      "gprVersion": "2027.0.1.352",
       "nugetVersion": "2027.0.1.339",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53166606042",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53179482867",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -571,13 +562,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.171",
-      "nugetVersion": "2027.0.1.171",
+      "gprVersion": "2027.0.1.172",
+      "nugetVersion": "2027.0.1.172",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53173855904",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53175512741",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -740,8 +731,8 @@
     {
       "name": "novolis-install",
       "packageCount": 1,
-      "gprVersion": "2027.0.2.165",
-      "nugetVersion": "2027.0.2.163",
+      "gprVersion": "2027.0.2.166",
+      "nugetVersion": "2027.0.2.166",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -818,8 +809,8 @@
     {
       "name": "novolis-manuscript",
       "packageCount": 11,
-      "gprVersion": "2027.0.2.165",
-      "nugetVersion": "2027.0.2.163",
+      "gprVersion": "2027.0.2.166",
+      "nugetVersion": "2027.0.2.166",
       "releaseTag": "",
       "releasePublished": "",
       "releaseUrl": "",
@@ -1169,15 +1160,15 @@
     {
       "name": "novolis-tools",
       "packageCount": 33,
-      "gprVersion": "2027.0.2.165",
-      "nugetVersion": "2027.0.2.163",
+      "gprVersion": "2027.0.2.166",
+      "nugetVersion": "2027.0.2.166",
       "releaseTag": "v2027.0.2",
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53173232647",
-      "releaseConclusion": "skipped",
-      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53173422355"
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53178685274",
+      "releaseConclusion": "success",
+      "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53179460514"
     },
     {
       "name": "novolis-transports",
