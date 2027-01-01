@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 15:02 UTC",
+  "generatedAt": "2027-01-01 15:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -7,6 +7,15 @@
   "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 15:18 UTC",
+      "title": "Overwrite the live publication tree instead of copying a stage direct\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53157604707",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "Keep the Objects hierarchy readable with a taller tree and clearer to\u2026",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53155143289",
       "error": "The name \u0027CadHierarchyEdit\u0027 does not exist in the current context"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 14:36 UTC",
-      "title": "Keep Objects hierarchy order and nest user-parented children for drag\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53152837557",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -595,7 +595,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53152837557",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53157604707",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
