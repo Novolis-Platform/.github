@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 16:23 UTC",
+  "generatedAt": "2027-01-01 16:37 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 16:33 UTC",
+      "title": "Move selected Draft 3D points, edges, and faces instead of the whole \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53166606042",
+      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
+    },
+    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Put Object, Point, Edge, and Face selection on the CAD Studio view bar.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 16:18 UTC",
-      "title": "Add Draft 3D point, edge, and face selection for modify and decals.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53164777552",
-      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
@@ -569,7 +569,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53164777552",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53166606042",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
