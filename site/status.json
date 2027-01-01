@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 15:20 UTC",
+  "generatedAt": "2027-01-01 16:21 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -8,31 +8,31 @@
   "releasedRepoCount": 1,
   "failures": [
     {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 15:18 UTC",
-      "title": "Overwrite the live publication tree instead of copying a stage direct\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53157604707",
-      "error": "Process completed with exit code 2."
-    },
-    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 14:57 UTC",
-      "title": "Give CAD Studio Objects most of the right column so the hierarchy sta\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53155148317",
+      "when": "2027-01-01 16:18 UTC",
+      "title": "Put Object, Point, Edge, and Face selection on the CAD Studio view bar.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 14:57 UTC",
-      "title": "Keep the Objects hierarchy readable with a taller tree and clearer to\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53155143289",
-      "error": "The name \u0027CadHierarchyEdit\u0027 does not exist in the current context"
+      "when": "2027-01-01 16:18 UTC",
+      "title": "Add Draft 3D point, edge, and face selection for modify and decals.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53164777552",
+      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
+    },
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 16:18 UTC",
+      "title": "Match a named CAD face from a hit point and surface normal.",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53164773624",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -517,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53155148317",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -569,7 +569,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53155143289",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53164777552",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -595,7 +595,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53157604707",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53164773624",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
