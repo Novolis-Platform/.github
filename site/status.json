@@ -1,21 +1,12 @@
 {
-  "generatedAt": "2027-01-01 17:12 UTC",
+  "generatedAt": "2027-01-01 17:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 55,
+  "mergeSuccesses": 56,
   "packageCount": 582,
-  "failedCount": 6,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 17:10 UTC",
-      "title": "Load sibling still cameras once per render batch.",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53171048376",
-      "error": "Process completed with exit code 2."
-    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -594,8 +585,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53171048376",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53172671000",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
