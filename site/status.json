@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 14:41 UTC",
+  "generatedAt": "2027-01-01 15:00 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,19 +11,19 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 14:36 UTC",
-      "title": "Add CAD Studio Objects hierarchy tools and Cinema 4D group shortcuts.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53152846151",
-      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027IsolateObjects\u0027"
+      "when": "2027-01-01 14:57 UTC",
+      "title": "Give CAD Studio Objects most of the right column so the hierarchy sta\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53155148317",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 14:36 UTC",
-      "title": "Make Objects drag-drop, group, and reorder like the Cinema 4D Object \u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53152842679",
-      "error": "The name \u0027CadInsertDisplay\u0027 does not exist in the current context"
+      "when": "2027-01-01 14:57 UTC",
+      "title": "Keep the Objects hierarchy readable with a taller tree and clearer to\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53155143289",
+      "error": "The name \u0027CadHierarchyEdit\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
@@ -517,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53152846151",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53155148317",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -569,7 +569,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53152842679",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53155143289",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
