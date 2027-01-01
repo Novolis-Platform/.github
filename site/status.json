@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 12:21 UTC",
+  "generatedAt": "2027-01-01 12:51 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -8,6 +8,15 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-apps",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 12:47 UTC",
+      "title": "Add Simple shade to CAD Studio and document directional Draft 3D views.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53140639061",
+      "error": "\u0027CadDraftDisplayMode\u0027 does not contain a definition for \u0027Simple\u0027"
+    },
+    {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
@@ -15,15 +24,6 @@
       "title": "Show a quiet axis triad and view caption on Plan and Draft 3D viewports.",
       "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53137087704",
       "error": "Process completed with exit code 2."
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 03:16 UTC",
-      "title": "Expose AutoCAD and Cinema 4D modeling tools in CAD Studio Create and \u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53081023502",
-      "error": "The name \u0027CadDraft3DLayout\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
@@ -517,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53081023502",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53140639061",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
