@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 12:53 UTC",
+  "generatedAt": "2027-01-01 13:43 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 12:47 UTC",
-      "title": "Add Simple shade to CAD Studio and document directional Draft 3D views.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53140639061",
-      "error": "\u0027CadDraftDisplayMode\u0027 does not contain a definition for \u0027Simple\u0027"
+      "when": "2027-01-01 13:40 UTC",
+      "title": "Document the Draft 3D view rendering chip in CAD Studio.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53146400115",
+      "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Rotate\u0027"
     },
     {
       "repo": "novolis-avalonia",
@@ -517,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53140639061",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53146400115",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
