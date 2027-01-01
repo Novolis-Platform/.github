@@ -1,28 +1,37 @@
 {
-  "generatedAt": "2027-01-01 03:04 UTC",
+  "generatedAt": "2027-01-01 12:21 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 55,
   "packageCount": 582,
-  "failedCount": 5,
+  "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 12:15 UTC",
+      "title": "Show a quiet axis triad and view caption on Plan and Draft 3D viewports.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53137087704",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 03:00 UTC",
-      "title": "Remove the CAD Studio Ship view and add an All views Draft 3D preview.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53079372098",
+      "when": "2027-01-01 03:16 UTC",
+      "title": "Expose AutoCAD and Cinema 4D modeling tools in CAD Studio Create and \u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53081023502",
       "error": "The name \u0027CadDraft3DLayout\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-cad",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 02:45 UTC",
-      "title": "Keep atlas crop holds from dropping other parts, and treat leafless o\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53077841181",
+      "when": "2027-01-01 03:16 UTC",
+      "title": "Tessellate CAD arcs from start and end angles so plan and Draft 3D ca\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53081022429",
       "error": "Process completed with exit code 2."
     },
     {
@@ -508,7 +517,7 @@
       "releasePublished": "2026-12-30 13:09 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.117",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53079372098",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53081023502",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/52753671509"
     },
@@ -559,8 +568,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53077841060",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53137087704",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -586,7 +595,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53077841181",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53081022429",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1075,7 +1084,7 @@
       "name": "novolis-silk",
       "packageCount": 5,
       "gprVersion": "2027.0.1.38",
-      "nugetVersion": "2027.0.1.37",
+      "nugetVersion": "2027.0.1.38",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
