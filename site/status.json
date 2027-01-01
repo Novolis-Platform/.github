@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 16:37 UTC",
+  "generatedAt": "2027-01-01 17:12 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 55,
@@ -7,6 +7,15 @@
   "failedCount": 6,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-cad",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-01 17:10 UTC",
+      "title": "Load sibling still cameras once per render batch.",
+      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53171048376",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
@@ -24,15 +33,6 @@
       "title": "Put Object, Point, Edge, and Face selection on the CAD Studio view bar.",
       "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53164782612",
       "error": "\u0027CadSessionActionIds\u0027 does not contain a definition for \u0027Align\u0027"
-    },
-    {
-      "repo": "novolis-cad",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-01 16:18 UTC",
-      "title": "Match a named CAD face from a hit point and surface normal.",
-      "url": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53164773624",
-      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-tools",
@@ -595,7 +595,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53164773624",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53171048376",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
