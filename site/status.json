@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 03:54 UTC",
+  "generatedAt": "2027-01-02 04:43 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -8,22 +8,22 @@
   "releasedRepoCount": 1,
   "failures": [
     {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-02 03:49 UTC",
-      "title": "Show ship classification tags in CAD Studio attributes.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53244320454",
-      "error": "\u0027CadClassificationAxes\u0027 does not contain a definition for \u0027ClassificationTagsOf\u0027"
-    },
-    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 03:40 UTC",
-      "title": "Reload publication export when linked model states change.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53243335775",
-      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
+      "when": "2027-01-02 04:20 UTC",
+      "title": "Keep 4D Studio responsive while opening, seeking, and playing a linke\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53247396861",
+      "error": "\u0027CadGpuRenderer\u0027 does not contain a definition for \u0027SetSkybox\u0027 and no accessible extension method \u0027SetSkybox\u0027 accepting a first argument of type \u0027CadGpuRenderer\u0027 could be found (ar\u2026"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-02 04:20 UTC",
+      "title": "Draw the stage skybox and upload shaded meshes in slices.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53247392707",
+      "error": "The best overload for \u0027TexImageRgba\u0027 does not have a parameter named \u0027wrapRepeatS\u0027"
     },
     {
       "repo": "novolis-rendering",
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53243335775",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53247396861",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -560,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53244320454",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53247392707",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -580,13 +580,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.184",
-      "nugetVersion": "2027.0.1.183",
+      "gprVersion": "2027.0.1.186",
+      "nugetVersion": "2027.0.1.185",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53244319907",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53249383360",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -918,13 +918,13 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.36",
-      "nugetVersion": "2027.0.1.36",
+      "gprVersion": "2027.0.1.37",
+      "nugetVersion": "2027.0.1.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/53231196827",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/53247377849",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
@@ -1074,13 +1074,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.39",
-      "nugetVersion": "2027.0.1.39",
+      "gprVersion": "2027.0.1.40",
+      "nugetVersion": "2027.0.1.40",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53234336279",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53247383189",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
