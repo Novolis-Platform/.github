@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 02:18 UTC",
+  "generatedAt": "2027-01-02 02:20 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -8,21 +8,21 @@
   "releasedRepoCount": 1,
   "failures": [
     {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-02 02:14 UTC",
+      "title": "Keep CAD Studio Objects filters, managers, and tree from overlapping.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53234419206",
+      "error": "\u0027CadClassificationAxes\u0027 does not contain a definition for \u0027FindManagedSpace\u0027"
+    },
+    {
       "repo": "novolis-rendering",
       "workflow": "merge.yml",
       "conclusion": "failure",
       "when": "2027-01-02 02:13 UTC",
       "title": "Brighten path-trace sky so studio stills keep a visible background.",
       "url": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/53234339758",
-      "error": "Process completed with exit code 2."
-    },
-    {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-02 01:43 UTC",
-      "title": "Keep shaded 4D preview from redrawing the hidden wire viewport.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53231199913",
       "error": "Process completed with exit code 2."
     },
     {
@@ -551,7 +551,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53231199913",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53234419206",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -577,7 +577,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53227402095",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53234415239",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
