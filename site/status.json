@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 09:13 UTC",
+  "generatedAt": "2027-01-02 09:26 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,10 +11,10 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 09:07 UTC",
-      "title": "Export every linked 4D model and keep action cameras on the ship.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53276248224",
-      "error": "\u0027SceneSessionService\u0027 does not contain a definition for \u0027NotifyChanged\u0027 and no accessible extension method \u0027NotifyChanged\u0027 accepting a first argument of type \u0027SceneSessionService\u0027 \u2026"
+      "when": "2027-01-02 09:22 UTC",
+      "title": "Make 4D Studio preview, export, and stage editing behave like a finis\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53277855523",
+      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
     },
     {
       "repo": "novolis-avalonia",
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53276248224",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53277855523",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -1184,7 +1184,7 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53178685274",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53193798761",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53194495024"
     },
