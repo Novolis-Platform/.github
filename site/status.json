@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 09:09 UTC",
+  "generatedAt": "2027-01-02 09:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -20,9 +20,9 @@
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 06:05 UTC",
-      "title": "Draw and author stage particle emitters in the shaded viewport.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53257880174",
+      "when": "2027-01-02 09:07 UTC",
+      "title": "Keep stage emitters editable and expose camera look-at follow.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53276244196",
       "error": "Process completed with exit code 2."
     },
     {
@@ -560,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53257880174",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53276244196",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -586,7 +586,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53259490014",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53276238546",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1184,7 +1184,7 @@
       "releasePublished": "2026-12-08 23:12 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-tools/releases/tag/v2027.0.2",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53193798761",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53178685274",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-tools/actions/runs/53194495024"
     },
