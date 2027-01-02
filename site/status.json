@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 01:46 UTC",
+  "generatedAt": "2027-01-02 01:48 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -8,22 +8,22 @@
   "releasedRepoCount": 1,
   "failures": [
     {
-      "repo": "novolis-avalonia",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-02 01:08 UTC",
-      "title": "Show ship layers, volume spaces, and specific tags in CAD Studio.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53227402687",
-      "error": "The name \u0027CadClassificationAxes\u0027 does not exist in the current context"
-    },
-    {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 23:14 UTC",
-      "title": "Make 4D Studio treat linked CAD as one placed object with scene states.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53214775559",
-      "error": "Build failed for src/FourDStudio/FourDStudio.Linux.slnx"
+      "when": "2027-01-02 01:43 UTC",
+      "title": "Make 4D Studio seek, play, dump, and export without rebuilding the st\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53231203833",
+      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
+    },
+    {
+      "repo": "novolis-avalonia",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-02 01:43 UTC",
+      "title": "Keep shaded 4D preview from redrawing the hidden wire viewport.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53231199913",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-mobile-experience",
@@ -499,7 +499,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53214775559",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53231203833",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -551,7 +551,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53227402687",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53231199913",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
