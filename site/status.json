@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 04:59 UTC",
+  "generatedAt": "2027-01-02 05:16 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -918,13 +918,13 @@
     {
       "name": "novolis-modeling",
       "packageCount": 4,
-      "gprVersion": "2027.0.1.37",
+      "gprVersion": "2027.0.1.38",
       "nugetVersion": "2027.0.1.37",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/53247377849",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/53252775399",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-modeling/actions/runs/47359332213"
     },
