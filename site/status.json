@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01 23:59 UTC",
+  "generatedAt": "2027-01-02 01:12 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 57,
@@ -11,10 +11,10 @@
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-01 23:42 UTC",
-      "title": "Delete or isolate a placement as a whole.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53217953154",
-      "error": "\u0027CadAssembly\u0027 does not contain a definition for \u0027DropPlacementsTouching\u0027"
+      "when": "2027-01-02 01:08 UTC",
+      "title": "Show ship layers, volume spaces, and specific tags in CAD Studio.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53227402687",
+      "error": "The name \u0027CadClassificationAxes\u0027 does not exist in the current context"
     },
     {
       "repo": "novolis-apps",
@@ -546,12 +546,12 @@
       "name": "novolis-avalonia",
       "packageCount": 47,
       "gprVersion": "2027.0.1.357",
-      "nugetVersion": "2027.0.1.355",
+      "nugetVersion": "2027.0.1.357",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53217953154",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53227402687",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -571,13 +571,13 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.179",
+      "gprVersion": "2027.0.1.180",
       "nugetVersion": "2027.0.1.179",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53219097828",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53227402095",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
