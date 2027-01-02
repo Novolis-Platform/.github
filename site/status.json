@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02 02:16 UTC",
+  "generatedAt": "2027-01-02 02:18 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 56,
+  "mergeSuccesses": 57,
   "packageCount": 582,
-  "failedCount": 5,
+  "failedCount": 4,
   "releasedRepoCount": 1,
   "failures": [
     {
@@ -15,15 +15,6 @@
       "title": "Brighten path-trace sky so studio stills keep a visible background.",
       "url": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/53234339758",
       "error": "Process completed with exit code 2."
-    },
-    {
-      "repo": "novolis-apps",
-      "workflow": "merge.yml",
-      "conclusion": "failure",
-      "when": "2027-01-02 01:43 UTC",
-      "title": "Make 4D Studio seek, play, dump, and export without rebuilding the st\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53231203833",
-      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
     },
     {
       "repo": "novolis-avalonia",
@@ -507,8 +498,8 @@
       "releaseTag": "v2027.0.1.118",
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
-      "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53231203833",
+      "mergeConclusion": "success",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53234422419",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
