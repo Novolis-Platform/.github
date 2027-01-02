@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 06:08 UTC",
+  "generatedAt": "2027-01-02 06:10 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,19 +11,19 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 05:54 UTC",
-      "title": "Keep linked 4D models independent when CAD hierarchy ids collide.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53256756095",
-      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
+      "when": "2027-01-02 06:05 UTC",
+      "title": "Attach engine burns to linked model nozzles on the 4D stage.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53257883156",
+      "error": "Build failed for src/FourDStudio/FourDStudio.csproj"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 05:13 UTC",
-      "title": "Expose the follow rail spline in the inspector and setfollow.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53252777648",
-      "error": "\u0027SceneNode\u0027 does not contain a definition for \u0027FollowRailSplineId\u0027 and no accessible extension method \u0027FollowRailSplineId\u0027 accepting a first argument of type \u0027SceneNode\u0027 could be f\u2026"
+      "when": "2027-01-02 06:05 UTC",
+      "title": "Draw and author stage particle emitters in the shaded viewport.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53257880174",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-rendering",
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53256756095",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53257883156",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -560,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53252777648",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53257880174",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -586,7 +586,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53254749899",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/53257876525",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-cad/actions/runs/47359539667"
     },
@@ -1080,7 +1080,7 @@
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/52823092747",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53257872600",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
