@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 09:26 UTC",
+  "generatedAt": "2027-01-02 12:11 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,18 +11,18 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 09:22 UTC",
-      "title": "Make 4D Studio preview, export, and stage editing behave like a finis\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53277855523",
-      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
+      "when": "2027-01-02 12:07 UTC",
+      "title": "Finish 4D window dumps, spaced launch paths, and unit-test UI dispatch.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53295156945",
+      "error": "\u0027SceneSessionService\u0027 does not contain a definition for \u0027IsTimeTick\u0027 and no accessible extension method \u0027IsTimeTick\u0027 accepting a first argument of type \u0027SceneSessionService\u0027 could \u2026"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 09:07 UTC",
-      "title": "Keep stage emitters editable and expose camera look-at follow.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53276244196",
+      "when": "2027-01-02 12:07 UTC",
+      "title": "Paint the live OpenGL viewport into window dumps and wrap the scene t\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53295152629",
       "error": "Process completed with exit code 2."
     },
     {
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53277855523",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53295156945",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -560,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53276244196",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53295152629",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
