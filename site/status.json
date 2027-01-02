@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 05:37 UTC",
+  "generatedAt": "2027-01-02 05:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,9 +11,9 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 05:13 UTC",
-      "title": "Put a 4D model on a path rail and an optional bank rail.",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53252781542",
+      "when": "2027-01-02 05:54 UTC",
+      "title": "Keep linked 4D models independent when CAD hierarchy ids collide.",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53256756095",
       "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
     },
     {
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53252781542",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53256756095",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -581,7 +581,7 @@
       "name": "novolis-cad",
       "packageCount": 14,
       "gprVersion": "2027.0.1.187",
-      "nugetVersion": "2027.0.1.186",
+      "nugetVersion": "2027.0.1.187",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
