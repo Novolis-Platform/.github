@@ -1,12 +1,21 @@
 {
-  "generatedAt": "2027-01-02 01:48 UTC",
+  "generatedAt": "2027-01-02 02:16 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
-  "mergeSuccesses": 57,
+  "mergeSuccesses": 56,
   "packageCount": 582,
-  "failedCount": 4,
+  "failedCount": 5,
   "releasedRepoCount": 1,
   "failures": [
+    {
+      "repo": "novolis-rendering",
+      "workflow": "merge.yml",
+      "conclusion": "failure",
+      "when": "2027-01-02 02:13 UTC",
+      "title": "Brighten path-trace sky so studio stills keep a visible background.",
+      "url": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/53234339758",
+      "error": "Process completed with exit code 2."
+    },
     {
       "repo": "novolis-apps",
       "workflow": "merge.yml",
@@ -571,7 +580,7 @@
     {
       "name": "novolis-cad",
       "packageCount": 14,
-      "gprVersion": "2027.0.1.180",
+      "gprVersion": "2027.0.1.181",
       "nugetVersion": "2027.0.1.180",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
@@ -910,7 +919,7 @@
       "name": "novolis-modeling",
       "packageCount": 4,
       "gprVersion": "2027.0.1.36",
-      "nugetVersion": "2027.0.1.35",
+      "nugetVersion": "2027.0.1.36",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-modeling/releases/tag/v2027.0.0",
@@ -1005,8 +1014,8 @@
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-rendering/releases/tag/v2027.0.0",
-      "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47532218963",
+      "mergeConclusion": "failure",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/53234339758",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-rendering/actions/runs/47359470835"
     },
@@ -1065,13 +1074,13 @@
     {
       "name": "novolis-silk",
       "packageCount": 5,
-      "gprVersion": "2027.0.1.38",
+      "gprVersion": "2027.0.1.39",
       "nugetVersion": "2027.0.1.38",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:56 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-silk/releases/tag/v2027.0.0",
       "mergeConclusion": "success",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53079363848",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/53234336279",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-silk/actions/runs/47359297142"
     },
