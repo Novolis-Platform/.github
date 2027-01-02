@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 04:43 UTC",
+  "generatedAt": "2027-01-02 04:57 UTC",
   "org": "Novolis-Platform",
   "repoCount": 65,
   "mergeSuccesses": 56,
@@ -11,19 +11,19 @@
       "repo": "novolis-apps",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 04:20 UTC",
-      "title": "Keep 4D Studio responsive while opening, seeking, and playing a linke\u2026",
-      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53247396861",
-      "error": "\u0027CadGpuRenderer\u0027 does not contain a definition for \u0027SetSkybox\u0027 and no accessible extension method \u0027SetSkybox\u0027 accepting a first argument of type \u0027CadGpuRenderer\u0027 could be found (ar\u2026"
+      "when": "2027-01-02 04:53 UTC",
+      "title": "Link a second CAD model onto a 4D stage and keep pause from leaving p\u2026",
+      "url": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53250732569",
+      "error": "\u0027SceneRenderSettings\u0027 does not contain a definition for \u0027ShowEditorGizmos\u0027 and no accessible extension method \u0027ShowEditorGizmos\u0027 accepting a first argument of type \u0027SceneRenderSett\u2026"
     },
     {
       "repo": "novolis-avalonia",
       "workflow": "merge.yml",
       "conclusion": "failure",
-      "when": "2027-01-02 04:20 UTC",
-      "title": "Draw the stage skybox and upload shaded meshes in slices.",
-      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53247392707",
-      "error": "The best overload for \u0027TexImageRgba\u0027 does not have a parameter named \u0027wrapRepeatS\u0027"
+      "when": "2027-01-02 04:53 UTC",
+      "title": "Keep shaded mesh upload running and wait for it before a viewport dump.",
+      "url": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53250725829",
+      "error": "Process completed with exit code 2."
     },
     {
       "repo": "novolis-rendering",
@@ -508,7 +508,7 @@
       "releasePublished": "2027-01-01 19:24 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-apps/releases/tag/v2027.0.1.118",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53247396861",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53250732569",
       "releaseConclusion": "success",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-apps/actions/runs/53185830850"
     },
@@ -560,7 +560,7 @@
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-avalonia/releases/tag/v2027.0.0",
       "mergeConclusion": "failure",
-      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53247392707",
+      "mergeUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/53250725829",
       "releaseConclusion": "startup_failure",
       "releaseRunUrl": "https://github.com/Novolis-Platform/novolis-avalonia/actions/runs/47359513951"
     },
@@ -581,7 +581,7 @@
       "name": "novolis-cad",
       "packageCount": 14,
       "gprVersion": "2027.0.1.186",
-      "nugetVersion": "2027.0.1.185",
+      "nugetVersion": "2027.0.1.186",
       "releaseTag": "v2027.0.0",
       "releasePublished": "2026-12-04 14:57 UTC",
       "releaseUrl": "https://github.com/Novolis-Platform/novolis-cad/releases/tag/v2027.0.0",
